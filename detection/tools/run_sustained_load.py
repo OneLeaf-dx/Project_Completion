@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 r"""持續負載量測與判定（v12.3 計畫 §2 的條件 S）。
 
-判準登記於 docs/v12.3_計畫_高階裝置即時辨識門檻.md（commit e15e916），
+判準登記於 docs/v12.3_plan_highend_realtime_threshold.md（commit e15e916），
 **早於任何平台 2 的量測**。常數寫死在這裡，與 judge_deploy_stoploss.py 同一個用意。
 
   協定  單一組合連續 BLOCKS=10 段。每段 CPU-only、4 threads、num_runs=25，
@@ -210,7 +210,7 @@ def main() -> None:
         "protocol": {"blocks": BLOCKS, "last_n": LAST_N, "limit_ms": LAT_LIMIT_MS,
                      "reserve_ms": reserve, "setting": SETTING, "threads": THREADS,
                      "num_runs": NUM_RUNS, "block_flags": BLOCK_FLAGS,
-                     "registered_in": "docs/v12.3_計畫_高階裝置即時辨識門檻.md (e15e916)"},
+                     "registered_in": "docs/v12.3_plan_highend_realtime_threshold.md (e15e916)"},
         "cooldown": cool, "blocks": blocks,
         "verdict": verdict, "worst_last_n_ms": worst,
     }, ensure_ascii=False, indent=1), encoding="utf-8")

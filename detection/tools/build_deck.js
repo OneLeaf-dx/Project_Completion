@@ -1,5 +1,5 @@
 // 柑橘病蟲害辨識 — 口頭報告簡報產生器
-// 數據來源：docs/v12.1_報告_口頭簡報.md、docs/v12.1_報告_階段性進度週報.md §9
+// 數據來源：docs/v12.1_report_oral_presentation.md、docs/v12.1_report_weekly_progress.md §9
 const pptxgen = require("pptxgenjs");
 
 // ---- 調色盤：柑橘園（深葉綠主導 + 果橙點綴）------------------------------

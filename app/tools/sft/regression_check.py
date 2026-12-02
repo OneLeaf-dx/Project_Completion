@@ -8,7 +8,7 @@
       → runs/<名稱>/items.jsonl（每輪一筆，含自動評分）、judge_items.jsonl（給 judge_agy.py）
   python judge_agy.py runs/<名稱>                     → judge_agy_out.jsonl（Gemini，全部陳述有根據才算）
   （Claude 逐則判讀寫在 runs/<名稱>/claude_judge.json：{key: {usable, misleading, note}}）
-  python regression_check.py report runs/<名稱>        → 印出並寫 runs/<名稱>/結果.md
+  python regression_check.py report runs/<名稱>        → 印出並寫 runs/<名稱>/results.md
   換模型時（例如 Gemma 4 E2B）標題會註明模型，有 0.8.9 打字題時另列三個題組；跨模型比較見 model_compare.py。
 
 平均正確率沿用 0.8.9 手機實測的定義：自動評分、Claude、Gemini（全部陳述有根據）三者判定可直接用的比例取平均。
@@ -273,7 +273,7 @@ def report(run):
     if model in (None, DEFAULT_MODEL):
         lines += compare_089(rows, '這台')
     text = '\n'.join(lines) + '\n'
-    open(os.path.join(run, '結果.md'), 'w', encoding='utf-8', newline='\n').write(text)
+    open(os.path.join(run, 'results.md'), 'w', encoding='utf-8', newline='\n').write(text)
     print(text)
 
 

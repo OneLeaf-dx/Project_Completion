@@ -5,12 +5,12 @@
 
   1. **Scale_Insect 全面重標**（來源改到 `Datasets_YOLO26_v5.5/Pests/Scale_Insect_v5.5.yolo26`，
      1,119→251 張、15,379→1,179 框）。池內近重複已查驗為 0 組
-     （`docs/v5r_記錄_近重複影像跨split洩漏查驗.md`），洩漏問題從根源解決。
+     （`docs/v5r_log_near_duplicate_split_leakage_check.md`），洩漏問題從根源解決。
      連帶移除 v5r 的 `downsample_scale()` 特例——重標後這一類不再獨佔 raw pool
      （71.2%→15.5%），沒有理由再保留特殊處理，改走與其他類別相同的標準增強路徑。
   2. **Canker 全面重標**（來源改到 `Datasets_YOLO26_v5.5/Diseases/Canker`）。
      標註格式由幾乎全多邊形改為 100% 矩形，對應
-     `docs/v9_說明_P3定位精度改善與測試流程.md` §2.4 的建議
+     `docs/v9_notes_p3_localization_and_test_flow.md` §2.4 的建議
      （「重標時直接畫矩形，不要走多邊形，否則沿黃暈畫的外接矩形會系統性偏大」）。
   3. **Thrips 依來源子類拆成兩個輸出類別**：`Thrips`（僅 `Thysanoptera` 蟲體）／
      `Thrips_Damage`（僅 `thirps_leaf_damage` 葉害，新增類別 id 8）。
@@ -107,7 +107,7 @@ BACKGROUND_SOURCES = [
 # Thrips 與 Thrips_Damage 來自同一批來源檔案、只是依子類分流，增強配額必須合併計算
 # 再依 raw 張數等比分配。各自獨立套 min(4×raw,1200) 會讓葉害子域的樣本權重從
 # 1200 漲到 1884，等於同時改了類別定義與子域比重，無法歸因
-#（見 docs/v9_說明_P3定位精度改善與測試流程.md §2.3 約束 B）。
+#（見 docs/v9_notes_p3_localization_and_test_flow.md §2.3 約束 B）。
 LINKED_QUOTA_GROUPS = [("Thrips", "Thrips_Damage")]
 
 
@@ -200,14 +200,14 @@ def move_duplicate_clusters_to_train(pool: dict[str, list[dict]],
                                      threshold: int = DUP_THRESHOLD) -> int:
     """把近重複影像群組整群移進 train，就地修改 `pool`，回傳搬移張數。
 
-    `docs/v5r_記錄_近重複影像跨split洩漏查驗.md` 查到的洩漏，全部來自同一場景的
+    `docs/v5r_log_near_duplicate_split_leakage_check.md` 查到的洩漏，全部來自同一場景的
     連拍相鄰影格或同一張原圖的重複匯出被隨機切分到不同 split。這裡不刪除任何影像，
     只是把**同一個近重複群組（≥2 張）的成員全部集中到 train**：
 
       * train 裡出現重複只是輕微冗餘，模型不會因此看到評估集的答案；
       * valid/test 只保留在該類別中沒有任何近重複的影像，模型不可能「抄解答」；
       * 順帶消除 valid↔test 之間的重複——本專案用「valid 與 test 同號」當顯著性
-        的實務判準（見 docs/v9_說明_P3定位精度改善與測試流程.md §3.1），
+        的實務判準（見 docs/v9_notes_p3_localization_and_test_flow.md §3.1），
         兩個評估集若共用近重複影像，一致性會被虛假墊高。
 
     以群組（連通分量）而非單一配對為單位，是為了處理連拍序列這種 3 張以上的情況：

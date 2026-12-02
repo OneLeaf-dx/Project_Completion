@@ -7,7 +7,7 @@
   python regression_compare.py baseline <A33 匯出資料夾> <Xiaomi 匯出資料夾>
       → runs/v61/device_089_scores.jsonl（0.8.9 逐則的自動評分、Claude、Gemini 判定；不含姓名與回答）
   python regression_compare.py report [runs/<名稱> ...]
-      → 印出並寫 runs/regression_compare/結果.md（預設比較 runs/regression_100*）
+      → 印出並寫 runs/regression_compare/results.md（預設比較 runs/regression_100*）
 
 baseline 的來源：自動評分用 regression_check.gather 重算（需要 opencc）；Gemini 是 runs/v61/judge_agy_out.jsonl
 的 device|0.8.9 判定；Claude 是 2026-10-07 人工判讀（CLAUDE_BAD_089 以外都可用）。Xiaomi 重做的 03 不列入，
@@ -28,7 +28,7 @@ CLAUDE_BAD_089 = {  # 0.8.9 人工判讀有錯的 7 則（README 已知問題 13
     'A33': {'01|1', '03|1', '11|2'},
     'Xiaomi': {'03|1', '04|1', '05|1', '11|2'},
 }
-OUT = os.path.join(HERE, 'runs', 'regression_compare', '結果.md')
+OUT = os.path.join(HERE, 'runs', 'regression_compare', 'results.md')
 
 
 def baseline(a33, xiaomi):
@@ -99,7 +99,7 @@ def report(runs):
              '0.8.9 每張只點「用藥要注意什麼」，02、07 另打「要用什麼藥？」「採收前多久要停藥？」；1.0.0 每張點 4 張卡片，'
              '再打字追問「獨立 1」「獨立 2」。兩次的語言模型（citrus-slm v6.1 Q8_0）與知識庫相同，題組不同，'
              '所以除了原本的評分，另外比同題型（自動提問、「用藥要注意什麼」、11 號背景圖的兩張卡片）。'
-             '各台的差距說明在各自的 `結果.md`。', '',
+             '各台的差距說明在各自的 `results.md`。', '',
              '平均正確率＝自動評分、Claude、Gemini（全部陳述有根據）三者判定可直接用的比例取平均。括號是則數。', '',
              '| 範圍 | 則數 | 自動評分 | Claude | Gemini | 平均正確率 |', '| --- | ---: | ---: | ---: | ---: | ---: |']
     groups = list(sets.items()) + ([('1.0.0 兩台合計', pooled)] if len(runs) > 1 else [])

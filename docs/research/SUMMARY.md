@@ -20,7 +20,7 @@
 | 知識庫與檢索 | 知識庫 v2.2：34 筆切片、61 個來源；0.8.10 之後暫停更新 | Hit Rate@2 88.2%，固定題 95.7% |
 | App | 1.0.0：正式簽章、兩種安裝檔、歷史紀錄與繼續追問、平板雙欄 | 1.0 回歸（天璣 8300 平板、OPPO 手機）9 項驗收 8 項通過，問答未達 80%；組員手機待測 |
 
-來源：〈[柑橘病蟲害辨識階段性進度週報（2026-09-13）](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%E6%A8%A1%E5%9E%8B/20260913_weekly_report.md)〉§7；〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E9%9A%8E%E6%AE%B5%E6%80%A7%E5%A0%B1%E5%91%8A/20261014_weekly_report.md)〉§1；〈[一葉知病階段性進度報告（2026-10-18）：App 0.9.5 至 1.0.0 交付](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E9%9A%8E%E6%AE%B5%E6%80%A7%E5%A0%B1%E5%91%8A/20261018_weekly_report.md)〉§1
+來源：〈[柑橘病蟲害辨識階段性進度週報（2026-09-13）](citrus-pest-recognition/detection_model/20260913_weekly_report.md)〉§7；〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](citrus-pest-recognition/progress_reports/20261014_weekly_report.md)〉§1；〈[一葉知病階段性進度報告（2026-10-18）：App 0.9.5 至 1.0.0 交付](citrus-pest-recognition/progress_reports/20261018_weekly_report.md)〉§1
 
 ## 2. 影像辨識模型
 
@@ -40,7 +40,7 @@
 
 > 交付模型 v13 在 v5.7 資料集（新的標註約定）上，九類 test mAP50 為 0.861。此數字與 v5.6 資料集以前不可比，因為 `Thrips_Damage` 換了框定義；在標註未變動的八類上，v13 與 v11.5 的表現相同。
 
-來源：〈[柑橘病蟲害 YOLO26-nano-P2 v13 訓練評估與交付報告](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%E6%A8%A1%E5%9E%8B/20260913_yolo26n_p2_training_report.md)〉§1、§3.5
+來源：〈[柑橘病蟲害 YOLO26-nano-P2 v13 訓練評估與交付報告](citrus-pest-recognition/detection_model/20260913_yolo26n_p2_training_report.md)〉§1、§3.5
 
 ## 3. 資料集
 
@@ -49,7 +49,7 @@
 - **新約定是量出來的**：兩位標註者各自標同樣 20 張，舊約定的中位 IoU 為 0.746，未達預先登記的 0.85；改為一葉一框後升到 0.899。
 - **評估集的量尺**：九類 pooled ±2SE 全部 ≤ 0.10（最差 `Citrus_Leaf_Miner` 0.099），全類別跨 split 近重複 0 組。
 
-來源：〈[Datasets_YOLO26_v5.7 資料集統計與標註一致性報告](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E8%B3%87%E6%96%99%E9%9B%86%E5%88%86%E6%9E%90/yolo26_v5-7_dataset_stats.md)〉§1
+來源：〈[Datasets_YOLO26_v5.7 資料集統計與標註一致性報告](citrus-pest-recognition/dataset_analysis/yolo26_v5-7_dataset_stats.md)〉§1
 
 ## 4. 行動端部署與實測
 
@@ -59,7 +59,7 @@
 - **五個登記組合的延遲全部過線（28.5 至 38.0 ms），精度全部未過**：test mAP50 最高 0.709，門檻 0.764。
 - **根因是延遲與精度沒有重疊的解析度**：fp32 要降到 224 才進得了 40 ms，但精度在 288 以下斷崖式下滑。
 
-來源：〈[YOLO26-nano-P2 即時辨識採用門檻實機測試報告](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E7%B3%BB%E7%B5%B1%E6%B8%AC%E8%A9%A6%E8%88%87%E8%A9%95%E4%BC%B0/yolo26n_p2_realtime_gate_benchmark.md)〉§1
+來源：〈[YOLO26-nano-P2 即時辨識採用門檻實機測試報告](citrus-pest-recognition/system_testing/yolo26n_p2_realtime_gate_benchmark.md)〉§1
 
 ### 4.2 三平台對照（2026-09-14）
 
@@ -79,7 +79,7 @@
 
 FPS 是模型推論本身的上限，不含相機取像、前處理、後處理與畫面繪製；門檻 40 ms 相當於 25 FPS。天璣 8300 的 `fp32@416`（end2end 關）為 2026-09-15 補量；mAP50 依 end2end 開或關分別列出。以上實機數字屬於 v11.5（v5.6 資料集）權重的匯出檔；交付模型 v13 尚未重新匯出 TFLite，延遲不受影響（架構與輸入尺寸相同）。
 
-來源：〈[YOLO26-nano-P2 三平台即時辨識實機測試整合報告](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E7%B3%BB%E7%B5%B1%E6%B8%AC%E8%A9%A6%E8%88%87%E8%A9%95%E4%BC%B0/yolo26n_p2_three_platforms_benchmark.md)〉§1；權重說明取自〈[柑橘病蟲害 YOLO26-nano-P2 v13 訓練評估與交付報告](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%E6%A8%A1%E5%9E%8B/20260913_yolo26n_p2_training_report.md)〉§4
+來源：〈[YOLO26-nano-P2 三平台即時辨識實機測試整合報告](citrus-pest-recognition/system_testing/yolo26n_p2_three_platforms_benchmark.md)〉§1；權重說明取自〈[柑橘病蟲害 YOLO26-nano-P2 v13 訓練評估與交付報告](citrus-pest-recognition/detection_model/20260913_yolo26n_p2_training_report.md)〉§4
 
 ### 4.3 App 的拍照辨識延遲
 
@@ -90,7 +90,7 @@ FPS 是模型推論本身的上限，不含相機取像、前處理、後處理�
 
 舊流程是開發前以 12MP 照片所做的估算，現行流程是 App 0.4 開發者模式的實測，兩者口徑不同，只能比較量級。App 0.2.0 起偵測模型換成 v13 `fp32@640`。
 
-來源：〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E9%9A%8E%E6%AE%B5%E6%80%A7%E5%A0%B1%E5%91%8A/20261014_weekly_report.md)〉§3.1、§3.2
+來源：〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](citrus-pest-recognition/progress_reports/20261014_weekly_report.md)〉§3.1、§3.2
 
 ## 5. 語言模型與 RAG
 
@@ -117,7 +117,7 @@ FPS 是模型推論本身的上限，不含相機取像、前處理、後處理�
 
 平均正確率是自動評分、Claude、Gemini 三者判定「可直接用」比例的平均。
 
-來源：〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E9%9A%8E%E6%AE%B5%E6%80%A7%E5%A0%B1%E5%91%8A/20261014_weekly_report.md)〉§4.1、§4.2、§4.3；完整數據見〈[Qwen2.5-0.5B SFT v6.1 Q8_0 與 RAG 檢索階段性評測報告](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E7%B3%BB%E7%B5%B1%E6%B8%AC%E8%A9%A6%E8%88%87%E8%A9%95%E4%BC%B0/qwen25_05b_sft_v61_q8_benchmark.md)〉§3.1
+來源：〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](citrus-pest-recognition/progress_reports/20261014_weekly_report.md)〉§4.1、§4.2、§4.3；完整數據見〈[Qwen2.5-0.5B SFT v6.1 Q8_0 與 RAG 檢索階段性評測報告](citrus-pest-recognition/system_testing/qwen25_05b_sft_v61_q8_benchmark.md)〉§3.1
 
 ### 5.2 知識庫與檢索
 
@@ -131,14 +131,14 @@ FPS 是模型推論本身的上限，不含相機取像、前處理、後處理�
 | 新問法（打字） | 37 | 26 | 84.6% |
 | 問別種病蟲害 | 4 | 4 | 25.0% |
 
-來源：〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E9%9A%8E%E6%AE%B5%E6%80%A7%E5%A0%B1%E5%91%8A/20261014_weekly_report.md)〉§5.1、§5.2、§5.4
+來源：〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](citrus-pest-recognition/progress_reports/20261014_weekly_report.md)〉§5.1、§5.2、§5.4
 
 ### 5.3 追問記憶
 
 - **打字追問維持不帶上一輪的問答**：帶最近一輪時，指代題可直接用 12 → 11／30，可能誤導用藥 11 → 19 則。
 - **帶記憶時常照抄上一輪**，連錯誤一起抄；先登記的 5 項判準 4 項不成立。
 
-來源：〈[Qwen2.5-0.5B SFT v6.1 Q8_0 追問不帶記憶與帶最近一輪比較報告](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E7%B3%BB%E7%B5%B1%E6%B8%AC%E8%A9%A6%E8%88%87%E8%A9%95%E4%BC%B0/qwen25_05b_sft_v61_q8_no_memory_vs_last_turn_comparison.md)〉§1
+來源：〈[Qwen2.5-0.5B SFT v6.1 Q8_0 追問不帶記憶與帶最近一輪比較報告](citrus-pest-recognition/system_testing/qwen25_05b_sft_v61_q8_no_memory_vs_last_turn_comparison.md)〉§1
 
 ## 6. App
 
@@ -156,7 +156,7 @@ FPS 是模型推論本身的上限，不含相機取像、前處理、後處理�
 | 0.12.0 | 新的 App 圖示與主題色、平板雙欄 |
 | 1.0.0 | 文件改寫、交付前回歸測試 |
 
-來源：〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E9%9A%8E%E6%AE%B5%E6%80%A7%E5%A0%B1%E5%91%8A/20261014_weekly_report.md)〉表 3-1；〈[一葉知病階段性進度報告（2026-10-18）：App 0.9.5 至 1.0.0 交付](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E9%9A%8E%E6%AE%B5%E6%80%A7%E5%A0%B1%E5%91%8A/20261018_weekly_report.md)〉表 3-1
+來源：〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](citrus-pest-recognition/progress_reports/20261014_weekly_report.md)〉表 3-1；〈[一葉知病階段性進度報告（2026-10-18）：App 0.9.5 至 1.0.0 交付](citrus-pest-recognition/progress_reports/20261018_weekly_report.md)〉表 3-1
 
 ### 6.2 1.0 交付前回歸
 
@@ -175,7 +175,7 @@ FPS 是模型推論本身的上限，不含相機取像、前處理、後處理�
 
 兩次題組不同，只比同題型（自動提問、「用藥要注意什麼」、11 號背景圖的「日常栽培管理」「平時怎麼預防」）：0.8.9 兩支手機 44 則的平均正確率為 82.6%，1.0.0 兩台合計 44 則為 80.3%，差 2.3 點。
 
-來源：〈[一葉知病階段性進度報告（2026-10-18）：App 0.9.5 至 1.0.0 交付](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E9%9A%8E%E6%AE%B5%E6%80%A7%E5%A0%B1%E5%91%8A/20261018_weekly_report.md)〉§4.2；完整數據見〈[OneLeaf App 1.0.0（Qwen2.5-0.5B SFT v6.1 Q8_0）交付前回歸實機測試報告](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E7%B3%BB%E7%B5%B1%E6%B8%AC%E8%A9%A6%E8%88%87%E8%A9%95%E4%BC%B0/qwen25_05b_sft_v61_q8_app_v1_regression_benchmark.md)〉§3.2；手機見〈[OneLeaf App 1.0.0（Qwen2.5-0.5B SFT v6.1 Q8_0）Snapdragon 662 手機回歸實機測試報告](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E7%B3%BB%E7%B5%B1%E6%B8%AC%E8%A9%A6%E8%88%87%E8%A9%95%E4%BC%B0/qwen25_05b_sft_v61_q8_app_v1_snapdragon662_benchmark.md)〉§1、§3
+來源：〈[一葉知病階段性進度報告（2026-10-18）：App 0.9.5 至 1.0.0 交付](citrus-pest-recognition/progress_reports/20261018_weekly_report.md)〉§4.2；完整數據見〈[OneLeaf App 1.0.0（Qwen2.5-0.5B SFT v6.1 Q8_0）交付前回歸實機測試報告](citrus-pest-recognition/system_testing/qwen25_05b_sft_v61_q8_app_v1_regression_benchmark.md)〉§3.2；手機見〈[OneLeaf App 1.0.0（Qwen2.5-0.5B SFT v6.1 Q8_0）Snapdragon 662 手機回歸實機測試報告](citrus-pest-recognition/system_testing/qwen25_05b_sft_v61_q8_app_v1_snapdragon662_benchmark.md)〉§1、§3
 
 ## 7. 還開著的問題
 
@@ -191,8 +191,8 @@ FPS 是模型推論本身的上限，不含相機取像、前處理、後處理�
 
 前一版列的「拍照模式用哪一個組合」「v13 的行動端匯出」：App 0.2.0 起偵測模型換成 v13 `fp32@640`。「內含模型安裝檔的首次啟動」「簽章仍是 debug 金鑰」已在 App 0.9.5、0.10.0 處理。
 
-來源：〈[一葉知病階段性進度報告（2026-10-18）：App 0.9.5 至 1.0.0 交付](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E9%9A%8E%E6%AE%B5%E6%80%A7%E5%A0%B1%E5%91%8A/20261018_weekly_report.md)〉§5.2；〈[柑橘病蟲害辨識階段性進度週報（2026-09-13）](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%E6%A8%A1%E5%9E%8B/20260913_weekly_report.md)〉§6.3；〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/%E9%9A%8E%E6%AE%B5%E6%80%A7%E5%A0%B1%E5%91%8A/20261014_weekly_report.md)〉表 3-2
+來源：〈[一葉知病階段性進度報告（2026-10-18）：App 0.9.5 至 1.0.0 交付](citrus-pest-recognition/progress_reports/20261018_weekly_report.md)〉§5.2；〈[柑橘病蟲害辨識階段性進度週報（2026-09-13）](citrus-pest-recognition/detection_model/20260913_weekly_report.md)〉§6.3；〈[一葉知病階段性進度報告（2026-10-14）：LLM、RAG 與 App](citrus-pest-recognition/progress_reports/20261014_weekly_report.md)〉表 3-2
 
 ## 8. 完整報告
 
-各章的章旨與全部子篇見〈[研究報告總覽](%E6%A4%8D%E7%89%A9%E7%97%85%E8%9F%B2%E5%AE%B3%E8%BE%A8%E8%AD%98%20%28115%E8%B3%87%E5%B7%A5%E5%9B%9BA%29/README.md)〉。
+各章的章旨與全部子篇見〈[研究報告總覽](citrus-pest-recognition/README.md)〉。

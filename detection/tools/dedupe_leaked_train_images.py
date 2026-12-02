@@ -2,7 +2,7 @@
 
 修法選擇：**只動 train，不動 valid/test。**
 
-`docs/v5r_記錄_近重複影像跨split洩漏查驗.md` 找到的洩漏都是「train 裡有一張影像，
+`docs/v5r_log_near_duplicate_split_leakage_check.md` 找到的洩漏都是「train 裡有一張影像，
 與 valid 或 test 裡的某張影像近乎相同」。有兩種修法：
 
   A. 重新分群切分（group-aware re-split）：把近重複的影像群組視為一個單位，

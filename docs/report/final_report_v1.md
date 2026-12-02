@@ -230,9 +230,9 @@ S~ij~ 是裁判 j 判讀第 i 題回答時拆出的陳述，S^supp^ 是其中找
 | 知識庫、出處表與 RAG 評測 | 儲存庫 `rag/knowledge-base-eval/`；整合進 App 前的端側 RAG 獨立版本在 `rag/mobile-prototype/` |
 | 偵測模型管理、資料集分析與驗證評估工具（網頁介面） | 儲存庫 `tools/result-viewer/` |
 | 研究紀錄（需求、架構、測試報告） | 儲存庫 `docs/research/` |
-| LLM 模型檔 citrus-slm-v6.1 Q8_0（531 MB） | 雲端硬碟「02_模型」與 GitHub Release；SHA-256 ef8e0a52…c633869 |
-| App 安裝檔（內含模型約 600 MB、不含模型約 69 MB） | 雲端硬碟「04_App安裝檔」與 GitHub Release |
-| 資料集 Datasets_YOLO26_v5.7（4.5 GB）與 11 張 App 測試圖 | 雲端硬碟「03_資料集_限制存取」，需申請權限 |
+| LLM 模型檔 citrus-slm-v6.1 Q8_0（531 MB） | 雲端硬碟「02_models」與 GitHub Release；SHA-256 ef8e0a52…c633869 |
+| App 安裝檔（內含模型約 600 MB、不含模型約 69 MB） | 雲端硬碟「04_app_apk」與 GitHub Release |
+| 資料集 Datasets_YOLO26_v5.7（4.5 GB）與 11 張 App 測試圖 | 雲端硬碟「03_dataset_restricted」，需申請權限 |
 
 # 13　團隊分工
 

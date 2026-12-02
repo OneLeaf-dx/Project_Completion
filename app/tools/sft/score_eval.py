@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """v5／v6 回答自動評分（不需要標準答案，只看回答和參考切片）。
 
-  python score_eval.py runs/<名稱>          → 印出摘要，寫出 runs/<名稱>/評測比較.xlsx
+  python score_eval.py runs/<名稱>          → 印出摘要，寫出 runs/<名稱>/eval_comparison.xlsx
   python score_eval.py --calibrate <逐則標記.csv>
       → 用 2026-10-04 人工標記的 65 則 v5 實機回答（D:/Downloads/APP回答品質診斷-20261004/逐則標記.csv），檢查自動評分抓不抓得到
 
@@ -89,7 +89,7 @@ def run(run_dir, focus=None):
     print('\n'.join(lines))
     notes_path = os.path.join(run_dir, 'claude_notes.json')
     notes = json.load(open(notes_path, encoding='utf-8')) if os.path.exists(notes_path) else {}
-    write_xlsx(prompts, models, scored, lines, os.path.join(run_dir, '評測比較.xlsx'), notes, focus)
+    write_xlsx(prompts, models, scored, lines, os.path.join(run_dir, 'eval_comparison.xlsx'), notes, focus)
 
 
 def fmt(flags):

@@ -2,7 +2,7 @@
 
 擷取邏輯移植自 `Train Code/v9/RESUME.ipynb` 的 Step.7（cell 12），該版本已在 Kaggle 上
 驗證過六個消融臂與三次長跑。此處只做三處改動：路徑改本機、split 參數化、加上
-四象限與 Macro/Micro 統計（公式見 docs/archive/v8_報告_模型訓練評估.md §4.2）。
+四象限與 Macro/Micro 統計（公式見 docs/archive/v8_report_training_evaluation.md §4.2）。
 
 只用標準庫 ＋ ultralytics，不依賴 pandas（本機 venv 沒裝）。
 

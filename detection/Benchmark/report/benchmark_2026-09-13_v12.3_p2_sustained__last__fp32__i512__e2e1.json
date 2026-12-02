@@ -18,7 +18,7 @@
   "threads": 4,
   "num_runs": 25,
   "block_flags": "--min_secs=30 --max_secs=32",
-  "registered_in": "docs/v12.3_計畫_高階裝置即時辨識門檻.md (e15e916)"
+  "registered_in": "docs/v12.3_plan_highend_realtime_threshold.md (e15e916)"
  },
  "cooldown": {
   "thermal_status": 2,

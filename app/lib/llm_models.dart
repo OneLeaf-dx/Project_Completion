@@ -43,7 +43,7 @@ enum LlmModel {
   ),
   // 0.9.3 平板測試用的候選（只在開發者模式切換）：競賽禁用 Qwen 底模型，改用 Gemma 4 E2B 以同一份
   // train_v61.jsonl 微調；88 題評測平均正確率 v6.1 Q8_0 75.0% → 85.2%，但檔案 3.4 GB、Colab CPU 上慢 3 倍
-  // （tools/sft/runs/gemma/結果.md）。對話格式是 Gemma 4 的回合標記，不是 ChatML
+  // （tools/sft/runs/gemma/results.md）。對話格式是 Gemma 4 的回合標記，不是 ChatML
   citrusGemma4E2b(
     'citrus-slm-gemma4-e2b-q4_k_m.gguf',
     'citrus-slm Gemma 4 E2B（候選）',

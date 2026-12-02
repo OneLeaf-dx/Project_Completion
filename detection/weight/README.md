@@ -31,7 +31,7 @@
 檔名 `<版本>__<variant>__i<imgsz>__e2e1`：`e2e1` 表示保留 NMS-free 輸出（模型直接吐最終框）。
 
 - **各版本的 mAP 不能互比。** 評估用的資料集不同；v13 在 v5.7 上的 0.861 與 v5.6 以前不可比，
-  因為 `Thrips_Damage` 換了框定義（見 [docs/v13_報告_最終交付與週會決議.md](../docs/v13_報告_最終交付與週會決議.md) §2.2）。
+  因為 `Thrips_Damage` 換了框定義（見 [docs/v13_report_final_delivery_and_decisions.md](../docs/v13_report_final_delivery_and_decisions.md) §2.2）。
   每個檔案的 mAP 與評估資料集記在 `manifest.json`
 - 只有 v11.5 與 v13 匯出過 ONNX／TFLite。其他版本要用時，以 `tools/export_tflite.py`、`tools/export_other_formats.py` 在匯出容器裡轉（見 [Benchmark/export/README.md](../Benchmark/export/README.md)）
 - ONNX／TFLite 只收標準組合；v12.1 掃描用的其他組合（int8、w8a16、224–512、`max_det` 等）留在 `Benchmark/Model/`

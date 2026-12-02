@@ -11,18 +11,18 @@
 ## 一、v5r／v9 時期（2026-08 ～ 09-04）
 
 這七份已經**併成一份總結**：
-[../v9_報告_v10之前的技術總結.md](../v9_報告_v10之前的技術總結.md)。
+[../v9_report_technical_summary_before_v10.md](../v9_report_technical_summary_before_v10.md)。
 先讀那一份；只有需要過程、原始數據或被推翻的推導時，才回來翻這裡。
 
 | 檔案 | 是什麼 | 還能用在哪 |
 | --- | --- | --- |
-| [v9_報告_最終技術評估.md](v9_報告_最終技術評估.md) | v9 的正式交付報告，八章 | **交付文件的格式範本**；逐類指標與超參數的原始出處 |
-| [v9_記錄_實驗重整與六臂消融.md](v9_記錄_實驗重整與六臂消融.md) | 1,140 行的完整工程紀錄：程式審查 → 六臂設計 → 逐臂結果 → 三次長跑 | 要複查「某個判定當初是怎麼下的」時的唯一出處；續跑 bug 的完整追查過程也在這裡 |
-| [v9_結果_最終評估_valid與test.md](v9_結果_最終評估_valid與test.md) | 交付權重在兩個 split 上的完整數據 | 混淆矩陣 8×8、四象限原始表、conf 掃描曲線 |
-| [v9_報告_階段性進度週報.md](v9_報告_階段性進度週報.md) | 同樣的成果，濃縮成會議現場展示的版本，含四張圖表與白話版說明 | **要對外簡報時直接用這一份**，不需要重寫 |
-| [v9_說明_P3定位精度改善與測試流程.md](v9_說明_P3定位精度改善與測試流程.md) | P3 的重新定義：推翻「小目標」歸因，給出三套方案與四臂測試流程 | **附錄 A 的三個 bug（EXIF 方向、多邊形、[0,1] 夾取）**——任何要逐框比對 GT 與預測的工具都會踩到 |
-| [v5r_說明_資料集建置與標註重整.md](v5r_說明_資料集建置與標註重整.md) | `Datasets_YOLO26_v5r` 怎麼從 v5 重建 | ρ = −0.976 的推導；「為什麼 `<20px` 過濾不可全域套用」的完整論證 |
-| [v5r_記錄_近重複影像跨split洩漏查驗.md](v5r_記錄_近重複影像跨split洩漏查驗.md) | 洩漏的查驗、量化與修法全紀錄 | 三種洩漏機制的**像素級驗證範例**（用來交叉確認 dHash 的判斷不是巧合） |
+| [v9_report_final_technical_evaluation.md](v9_report_final_technical_evaluation.md) | v9 的正式交付報告，八章 | **交付文件的格式範本**；逐類指標與超參數的原始出處 |
+| [v9_log_experiment_cleanup_six_arm_ablation.md](v9_log_experiment_cleanup_six_arm_ablation.md) | 1,140 行的完整工程紀錄：程式審查 → 六臂設計 → 逐臂結果 → 三次長跑 | 要複查「某個判定當初是怎麼下的」時的唯一出處；續跑 bug 的完整追查過程也在這裡 |
+| [v9_results_final_eval_valid_test.md](v9_results_final_eval_valid_test.md) | 交付權重在兩個 split 上的完整數據 | 混淆矩陣 8×8、四象限原始表、conf 掃描曲線 |
+| [v9_report_weekly_progress.md](v9_report_weekly_progress.md) | 同樣的成果，濃縮成會議現場展示的版本，含四張圖表與白話版說明 | **要對外簡報時直接用這一份**，不需要重寫 |
+| [v9_notes_p3_localization_and_test_flow.md](v9_notes_p3_localization_and_test_flow.md) | P3 的重新定義：推翻「小目標」歸因，給出三套方案與四臂測試流程 | **附錄 A 的三個 bug（EXIF 方向、多邊形、[0,1] 夾取）**——任何要逐框比對 GT 與預測的工具都會踩到 |
+| [v5r_notes_dataset_build_and_relabeling.md](v5r_notes_dataset_build_and_relabeling.md) | `Datasets_YOLO26_v5r` 怎麼從 v5 重建 | ρ = −0.976 的推導；「為什麼 `<20px` 過濾不可全域套用」的完整論證 |
+| [v5r_log_near_duplicate_split_leakage_check.md](v5r_log_near_duplicate_split_leakage_check.md) | 洩漏的查驗、量化與修法全紀錄 | 三種洩漏機制的**像素級驗證範例**（用來交叉確認 dHash 的判斷不是巧合） |
 
 ---
 
@@ -30,9 +30,9 @@
 
 | 檔案 | 是什麼 | 為什麼封存 | 還能用在哪 |
 | --- | --- | --- | --- |
-| [v8_報告_模型訓練評估.md](v8_報告_模型訓練評估.md) | `YOLO26n_P2_Citrus_MuSGD_v8` 在 `Datasets_YOLO26_v5` 上的訓練評估報告 | 數字與現行完全不可比（見下） | ① 最終技術報告的**格式範本**（六章節結構）<br>② 混淆矩陣與四象限的 TN 約定沿用自其 §4.2 |
-| [v5_說明_資料集建置技術摘要.md](v5_說明_資料集建置技術摘要.md) | `Datasets_YOLO26_v5` 的建置方法 | v5 已被 v5r 取代，內文分佈數字均為 v5 的 | 方法論仍然有效——「先切分後增強」與命名規則一路沿用到 v5.6 |
-| [v5.5_記錄_Antigravity交辦提示.md](v5.5_記錄_Antigravity交辦提示.md) | 準備把 v5.5 的標註重整外包時寫的交辦提示 | **從未執行**，後來改為自己處理 | 要再把資料集工作交辦出去時的提示範本：它把「只能用資料夾名稱與 yaml 判斷類別」這類約束寫得很完整 |
+| [v8_report_training_evaluation.md](v8_report_training_evaluation.md) | `YOLO26n_P2_Citrus_MuSGD_v8` 在 `Datasets_YOLO26_v5` 上的訓練評估報告 | 數字與現行完全不可比（見下） | ① 最終技術報告的**格式範本**（六章節結構）<br>② 混淆矩陣與四象限的 TN 約定沿用自其 §4.2 |
+| [v5_notes_dataset_build_summary.md](v5_notes_dataset_build_summary.md) | `Datasets_YOLO26_v5` 的建置方法 | v5 已被 v5r 取代，內文分佈數字均為 v5 的 | 方法論仍然有效——「先切分後增強」與命名規則一路沿用到 v5.6 |
+| [v5.5_log_antigravity_task_prompt.md](v5.5_log_antigravity_task_prompt.md) | 準備把 v5.5 的標註重整外包時寫的交辦提示 | **從未執行**，後來改為自己處理 | 要再把資料集工作交辦出去時的提示範本：它把「只能用資料夾名稱與 yaml 判斷類別」這類約束寫得很完整 |
 
 ---
 
@@ -50,4 +50,4 @@
    不是能力估計。
 
 現行專案唯一合法的對照基準是重訓的 A0。
-完整說明見 [../v9_報告_v10之前的技術總結.md](../v9_報告_v10之前的技術總結.md) §8。
+完整說明見 [../v9_report_technical_summary_before_v10.md](../v9_report_technical_summary_before_v10.md) §8。

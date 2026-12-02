@@ -42,7 +42,7 @@
 > IoU ≥ 0.5 就算命中——框愈大愈容易達標。那 +0.05 幾乎全來自這一類。
 > **標註未變動的八類平均是 0.85268 → 0.85082（−0.002），等於沒變。**
 > 跨版本比較一律用八類平均。詳見
-> [docs/v5.7_報告_交付與研究限制.md](docs/v5.7_報告_交付與研究限制.md) §2。
+> [docs/v5.7_report_delivery_and_limitations.md](docs/v5.7_report_delivery_and_limitations.md) §2。
 
 **換到 v5.7 的理由不是模型變好，是數字終於有解釋力。** `Thrips_Damage` 在 v5.6
 的框彼此矛盾（兩人中位 IoU 只有 0.746），那個類別的 AP 量的是標註噪聲；
@@ -61,7 +61,7 @@ v5.7 的框照一份驗證過 **0.899** 的書面約定重畫，per-class 數字
 
 **在不新拍照片的前提下，工程手段已經用盡。** 兩個「有效」的都是讓數字變得可信，
 沒有一個讓模型變好。每一項的判準與實測數字見
-**[docs/通用_參考_已否決方向與依據.md](docs/通用_參考_已否決方向與依據.md)**。
+**[docs/general_reference_rejected_directions.md](docs/general_reference_rejected_directions.md)**。
 
 剩下有依據的下一步只有兩件：量 `Scale_Insect` 的框一致性（它接手成為最弱的一類，
 pooled 0.632，且 valid/test 落差在同一份資料上會從 0.04 跳到 0.17）、或補拍同域照片。
@@ -125,15 +125,15 @@ pooled 0.632，且 valid/test 落差在同一份資料上會從 0.04 跳到 0.17
 
 | 想知道什麼 | 讀這份 |
 | --- | --- |
-| **專案現況與下一步** | [v5.6_計畫_無新拍攝的資料強化.md](docs/v5.6_計畫_無新拍攝的資料強化.md) |
-| **最新一輪的訓練結果** | [v12s_結果_模型容量探索.md](docs/v12s_結果_模型容量探索.md) |
-| **要口頭／面對面報告** | [v12.1_報告_口頭簡報.md](docs/v12.1_報告_口頭簡報.md)（重點版，約 8 分鐘，附備答） |
-| 要查依據或存檔紀錄 | [v12.1_報告_階段性進度週報.md](docs/v12.1_報告_階段性進度週報.md)（詳細版，**§0 是全案盤點**） |
-| **查歷史數字／確認能不能比較** | [通用_參考_歷史訓練與資料集紀錄.md](docs/通用_參考_歷史訓練與資料集紀錄.md) |
-| **v10 之前的全部成果與教訓** | [v9_報告_v10之前的技術總結.md](docs/v9_報告_v10之前的技術總結.md)（由七份封存文件併成） |
-| 要動資料集之前 | [v5.6_結果_資料集分析與驗收.md](docs/v5.6_結果_資料集分析與驗收.md) |
-| 要發派標註工作 | [v5.6_說明_人工標註需求.md](docs/v5.6_說明_人工標註需求.md) |
-| 寫報告要列公式 | [通用_參考_評估指標與公式.md](docs/通用_參考_評估指標與公式.md) |
+| **專案現況與下一步** | [v5.6_plan_data_enhancement_without_new_photos.md](docs/v5.6_plan_data_enhancement_without_new_photos.md) |
+| **最新一輪的訓練結果** | [v12s_results_model_capacity.md](docs/v12s_results_model_capacity.md) |
+| **要口頭／面對面報告** | [v12.1_report_oral_presentation.md](docs/v12.1_report_oral_presentation.md)（重點版，約 8 分鐘，附備答） |
+| 要查依據或存檔紀錄 | [v12.1_report_weekly_progress.md](docs/v12.1_report_weekly_progress.md)（詳細版，**§0 是全案盤點**） |
+| **查歷史數字／確認能不能比較** | [general_reference_training_and_dataset_history.md](docs/general_reference_training_and_dataset_history.md) |
+| **v10 之前的全部成果與教訓** | [v9_report_technical_summary_before_v10.md](docs/v9_report_technical_summary_before_v10.md)（由七份封存文件併成） |
+| 要動資料集之前 | [v5.6_results_dataset_analysis_and_acceptance.md](docs/v5.6_results_dataset_analysis_and_acceptance.md) |
+| 要發派標註工作 | [v5.6_notes_manual_annotation_requirements.md](docs/v5.6_notes_manual_annotation_requirements.md) |
+| 寫報告要列公式 | [general_reference_metrics_and_formulas.md](docs/general_reference_metrics_and_formulas.md) |
 
 完整清單與命名規則見 **[docs/README.md](docs/README.md)**。
 檔名格式是 `{範疇}_{類型}_{主題}.md`，不帶日期（日期寫在內文表頭）。
@@ -196,7 +196,7 @@ Skill 本體在 `.claude/skills/tflite_mobile_benchmark/`（對 Claude Code 說
 | 檔案 | 用途 |
 | --- | --- |
 | `export_tflite.py` | `.pt` → `.tflite` 的四軸掃描（量化 × 解析度 × end2end × max_det），含逐框比對與完整 mAP。**只能在 `Benchmark/export/` 的容器裡跑**——ultralytics 的 LiteRT 匯出在 Windows 被平台斷言擋住 |
-| `judge_deploy_stoploss.py` | 即時辨識功能的採用門檻＝部署線的止損判準（[v12.2 計畫](docs/v12.2_計畫_部署線止損標準.md)），**門檻寫死在程式裡**。精度讀匯出報告、延遲讀 `run_mobile_benchmark.py` 的 JSON（唯一會交錯重跑取最小值的入口），自動判過線、第二階段准入與期限 |
+| `judge_deploy_stoploss.py` | 即時辨識功能的採用門檻＝部署線的止損判準（[v12.2 計畫](docs/v12.2_plan_deployment_stop_loss_criteria.md)），**門檻寫死在程式裡**。精度讀匯出報告、延遲讀 `run_mobile_benchmark.py` 的 JSON（唯一會交錯重跑取最小值的入口），自動判過線、第二階段准入與期限 |
 
 **人工標註流程**
 
@@ -258,7 +258,7 @@ Skill 本體在 `.claude/skills/tflite_mobile_benchmark/`（對 Claude Code 說
 
 2. **紅燈只有兩種處置：要嘛資料真的有問題（就重建），要嘛量法有問題（就改量法）。**
    不因為看起來刺眼就調寬門檻放行。v5.6 的驗收過程兩種都發生過，
-   記錄在 [v5.6_結果](docs/v5.6_結果_資料集分析與驗收.md) §4。
+   記錄在 [v5.6_結果](docs/v5.6_results_dataset_analysis_and_acceptance.md) §4。
 
 3. **對外報告一律同時列 `best.pt` 與平台期平均。** `best.pt` 是在數十個
    檢查點裡挑最大值，帶有選擇偏誤——v10 實測高出平台期 2.8σ。

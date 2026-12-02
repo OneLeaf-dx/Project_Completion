@@ -191,7 +191,7 @@ def singleton_flags(items: list[dict], threshold: int = DUP_THRESHOLD) -> list[b
 
     只有這些影像可以被提拔進評估集：把近重複群組的成員放進 valid/test，
     模型就有機會在 train 看到幾乎一樣的圖，等於抄解答
-    （見 docs/v5r_記錄_近重複影像跨split洩漏查驗.md）。
+    （見 docs/v5r_log_near_duplicate_split_leakage_check.md）。
     """
     if len(items) < 2:
         return [True] * len(items)

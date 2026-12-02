@@ -17,7 +17,7 @@
 距離 <= 閾值且分屬不同 split 的配對即為疑似洩漏。
 
 閾值 6（64 bit 中）是近重複影像偵測的常見保守閾值；本檔案的 docstring 與
-`docs/v5r_記錄_近重複影像跨split洩漏查驗.md` 附有以像素平均絕對誤差（MAE）驗證過的
+`docs/v5r_log_near_duplicate_split_leakage_check.md` 附有以像素平均絕對誤差（MAE）驗證過的
 範例，供交叉確認 dHash 的判斷不是巧合。
 
 用法：

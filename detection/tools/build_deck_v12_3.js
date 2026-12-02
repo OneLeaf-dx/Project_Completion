@@ -1,8 +1,8 @@
 // 柑橘病蟲害辨識 — 口頭報告簡報產生器（v12.3，09-15 週會）
-// 數據來源：docs/v12.3_報告_口頭簡報.md（09-14 含 662 補量版）、docs/v12.3_報告_階段性進度週報.md、
-//          docs/v12.3_結果_三平台Benchmark整合.md、docs/v12.3_結果_天璣8300即時辨識門檻.md、
-//          docs/v12.3_結果_Snapdragon8Gen2即時辨識門檻.md、docs/v5.7_結果_兩臂訓練評估.md §3、
-//          docs/v5.7_報告_交付與研究限制.md §1、docs/v5.7_結果_資料集分析與驗收.md §2.2、docs/v5.6_結果_資料集分析與驗收.md §1–2
+// 數據來源：docs/v12.3_report_oral_presentation.md（09-14 含 662 補量版）、docs/v12.3_report_weekly_progress.md、
+//          docs/v12.3_results_three_platform_benchmark.md、docs/v12.3_results_realtime_threshold_dimensity8300.md、
+//          docs/v12.3_results_realtime_threshold_snapdragon8gen2.md、docs/v5.7_results_two_arm_training.md §3、
+//          docs/v5.7_report_delivery_and_limitations.md §1、docs/v5.7_results_dataset_analysis_and_acceptance.md §2.2、docs/v5.6_results_dataset_analysis_and_acceptance.md §1–2
 // 樣式沿用 tools/build_deck.js（v12.1）；上週的產生器不動，以便重建上週的簡報。
 const pptxgen = require("pptxgenjs");
 
@@ -551,7 +551,7 @@ function quietChart(extra) {
     { text: "口徑：", options: { bold: true, color: C.clay } },
     { text: "九類 test mAP50 0.861 不可與上一版（v5.6 資料集）的 0.810 相比（薊馬葉害換了框定義）；標註沒變的八類平均 0.853 → 0.851，等於沒變。手機上的 TFLite 仍是 v11.5（v5.6 資料集）權重匯出，v13 尚未匯出。", options: { color: C.ink } },
   ], { x: M + 0.3, y: 6.06, w: CW - 0.6, h: 0.66, isTextBox: true, margin: 0, fontFace: F, fontSize: 12.5, valign: "middle" });
-  pageNote(s, "Precision／Recall 取自 ultralytics val()（conf 0.001）；Jaccard 與 TP／FP／FN 取自混淆矩陣（conf 0.25），兩者不在同一工作點　·　來源 docs/v5.7_報告_交付與研究限制.md §1");
+  pageNote(s, "Precision／Recall 取自 ultralytics val()（conf 0.001）；Jaccard 與 TP／FP／FN 取自混淆矩陣（conf 0.25），兩者不在同一工作點　·　來源 docs/v5.7_report_delivery_and_limitations.md §1");
   s.addNotes("被問「模型現在幾分」時翻這頁。先講口徑那一行，再報數字：test mAP50 0.861，但不能跟上週的 0.810 比。");
 }
 

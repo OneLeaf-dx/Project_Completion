@@ -417,7 +417,7 @@ ARMS: dict = {
 
 # C0 存在的理由：目前所有 σ 都是「單次執行、epoch 內」的變異，run 間變異完全未知。
 # 沒有 C0 就無法判斷 C1 的差異是資料改動造成的，還是換一次執行的運氣。
-# 判準見 docs/v9_說明_P3定位精度改善與測試流程.md §3.1（主判準是固定子集的中位 IoU）。
+# 判準見 docs/v9_notes_p3_localization_and_test_flow.md §3.1（主判準是固定子集的中位 IoU）。
 
 # A1 / A1b 的 box 是刻意校準的：Wise-Inner-MPDIoU 的損失量級隨 ratio 而不同
 # （本機實測微小框：ratio=0.70 為 CIoU 的 2.17x、ratio=1.25 為 1.93x），

@@ -12,7 +12,7 @@
 | [`paraphrases.json`](paraphrases.json) | 自己打的問題的換句話說；App 撈到的切片和原題相同才沿用原題的回答 |
 | [`eval_questions.json`](eval_questions.json) | 評測用、訓練沒看過的問法 |
 | [`dump_prompts_test.dart`](dump_prompts_test.dart) | 用 App 的 `RagTopic`、`RagQuestion`、`retrieveForTopic`／`retrieveFollowUp`、`RagPrompt` 與護欄產生 prompt（以 `flutter test` 執行） |
-| [`寫作準則.md`](寫作準則.md) | 標準回答的寫法（只用切片、保留否定、藥名倍數照抄、天數方向、誠實說找不到…），審查也照這份 |
+| [`writing_guidelines.md`](writing_guidelines.md) | 標準回答的寫法（只用切片、保留否定、藥名倍數照抄、天數方向、誠實說找不到…），審查也照這份 |
 | `data/prompts.jsonl` | 162 題 prompt |
 | `data/answers_part1.json`、`answers_part2.json` | 162 題的標準回答（草擬） |
 | `data/review_v6.xlsx`、`review_overrides.json` | 2026-10-05 組員審查結果（27 題重點審查，改 2 題）與依審查意見改寫的回答 |
@@ -42,12 +42,12 @@
 | `runs/v6/` | v6 的評測回答、Claude 判讀與比較表（模型檔不進版控） |
 | `runs/v61/` | v6.1 候選的評測回答、比較表與比較圖、Claude 逐題判定（`claude_judge.json`）、兩個 NLI 裁判的輸入與輸出 |
 | [`run_metrics_items.py`](run_metrics_items.py)、[`run_metrics.py`](run_metrics.py) | 對一次 `pipeline.sh` 評測（加上平板匯出）重算階段性評測的生成端指標：整理三位裁判與端到端的輸入（`colab/metrics.sh` 會略過沒有題目的指標），再彙整成 `run_metrics.json` 與圖；檢索類與 Context Recall 不隨語言模型改變，從 `runs/stage_0810` 帶入 |
-| `runs/gemma/` | Gemma 3 1B／Gemma 4 E2B 加測：評測回答、三位裁判（忠實度、回答相關性）、Claude 逐題判定（`claude_judge.json` 可直接用、`claude_answers.tsv` 忠實度與回答相關性）、端到端指標、App 0.9.3 平板實測的指標（`run_metrics.json`、`fig/`），說明在 `結果.md` |
+| `runs/gemma/` | Gemma 3 1B／Gemma 4 E2B 加測：評測回答、三位裁判（忠實度、回答相關性）、Claude 逐題判定（`claude_judge.json` 可直接用、`claude_answers.tsv` 忠實度與回答相關性）、端到端指標、App 0.9.3 平板實測的指標（`run_metrics.json`、`fig/`），說明在 `results.md` |
 | `runs/stage_0810/` | App 0.8.10 階段性評測：檢索排序、三位裁判的輸入與輸出（Claude 的判定在 `claude_answers.tsv`、`claude_relevance_rules.py`、`rec_claude_out.jsonl`）、`stage_metrics.json` 與圖 |
-| [`followup_memory.py`](followup_memory.py)、`runs/followup_memory_0110/` | App 0.11.0 追問記憶實測（不帶 vs 帶最近一輪）：整理平板匯出、Claude 與 Gemini 判讀、先登記的 5 項判準，結果在 `結果.md` |
-| [`regression_check.py`](regression_check.py)、`runs/regression_100/`（天璣 8300 平板）、`runs/regression_100_oppo/`（OPPO CPH2641） | App 1.0.0 回歸：整理 11 張固定測試圖的問答（照片依內容對回 `testing/images`）（自動提問、卡片、打字追問），算平均正確率（自動評分、Claude、Gemini 三者平均），結果在 `結果.md`（原本的評分之後，另附和 0.8.9 手機實測同題型的比較與差距說明） |
+| [`followup_memory.py`](followup_memory.py)、`runs/followup_memory_0110/` | App 0.11.0 追問記憶實測（不帶 vs 帶最近一輪）：整理平板匯出、Claude 與 Gemini 判讀、先登記的 5 項判準，結果在 `results.md` |
+| [`regression_check.py`](regression_check.py)、`runs/regression_100/`（天璣 8300 平板）、`runs/regression_100_oppo/`（OPPO CPH2641） | App 1.0.0 回歸：整理 11 張固定測試圖的問答（照片依內容對回 `testing/images`）（自動提問、卡片、打字追問），算平均正確率（自動評分、Claude、Gemini 三者平均），結果在 `results.md`（原本的評分之後，另附和 0.8.9 手機實測同題型的比較與差距說明） |
 | [`regression_compare.py`](regression_compare.py)、`runs/v61/device_089_scores.jsonl`、`runs/regression_compare/` | 0.8.9 和 1.0 的題組不同，把兩邊切成同題型（自動提問、「用藥要注意什麼」、11 號背景圖的兩張卡片）重算平均正確率，並把差距拆成題組不同與同題型變化兩部分（原本的評分不變）；`baseline` 從 0.8.9 匯出產生逐則判定（不含姓名與回答），`report` 寫出比較表 |
-| [`model_compare.py`](model_compare.py)、`runs/gemma_e2b_tablet/`、`runs/v61_typed089_tablet/`、`runs/model_compare/` | App 1.0.0 天璣 8300 平板加測 Gemma 4 E2B Q4_K_M：同一流程跑 1.0 題組＋0.8.9 題組才有的 4 則打字題（02、07 的「要用什麼藥？」「採收前多久要停藥？」，由人在平板上輸入）共 77 則；v6.1 Q8_0 補打同樣 4 則。0.8.9 題組（26 則）、1.0 題組（73 則）、兩組合計（77 則）分開算平均正確率，結果在 `runs/model_compare/結果.md` |
+| [`model_compare.py`](model_compare.py)、`runs/gemma_e2b_tablet/`、`runs/v61_typed089_tablet/`、`runs/model_compare/` | App 1.0.0 天璣 8300 平板加測 Gemma 4 E2B Q4_K_M：同一流程跑 1.0 題組＋0.8.9 題組才有的 4 則打字題（02、07 的「要用什麼藥？」「採收前多久要停藥？」，由人在平板上輸入）共 77 則；v6.1 Q8_0 補打同樣 4 則。0.8.9 題組（26 則）、1.0 題組（73 則）、兩組合計（77 則）分開算平均正確率，結果在 `runs/model_compare/results.md` |
 
 上游 `validate_kb.py` 從同一層的 `citrus-ragas-eval` 讀取（`../../../citrus-ragas-eval/scripts`）。Python 套件：`openpyxl`、`opencc-python-reimplemented`。
 
@@ -61,7 +61,7 @@
 | 4. 產生訓練資料 | 開發者 | 5 分 | 換句話說：`python build_dataset.py flat` 後，以 `SFT_QUESTIONS=tools/sft/data/para_questions.json SFT_OUT=tools/sft/data/para_prompts.jsonl` 再跑步驟 1 的 dart；然後 `python build_dataset.py build <審查表.xlsx>`。審查欄只寫了「怎麼改」的題目，改好的回答放 `data/review_overrides.json` |
 | 5. 訓練與評測 | 開發者 | 約 20～35 分 | `wsl -d Ubuntu -- bash "/mnt/d/Claude Code/OneLeaf/APP/tools/sft/colab/pipeline.sh" <名稱>`；訓練資料、對照模型與候選用環境變數 `TRAIN_FILE`、`BASE_GGUF`／`BASE_LABEL`／`BASE_SHA256`、`CANDIDATES` 指定（說明在 `pipeline.sh` 開頭） |
 | 6. 自動評分 | 開發者 | 2 分 | `python score_eval.py runs/<名稱>`；讀過每題紅字，把判讀寫進 `runs/<名稱>/claude_notes.json` 再跑一次 |
-| 7. 看比較表 | 組員 | 15 分 | `runs/<名稱>/評測比較.xlsx` 只看 v6 欄紅色的題目 |
+| 7. 看比較表 | 組員 | 15 分 | `runs/<名稱>/eval_comparison.xlsx` 只看 v6 欄紅色的題目 |
 | 8. 接進 App | 開發者 | 15 分 | `lib/llm_models.dart` 加模型（檔名、sha256、大小），發版 |
 
 手機實測回來後：`python score_exports.py <解壓後的資料夾>... -o 手機回答評分.xlsx`，例如把 0.8.4（v5）和 0.8.8（v6）的資料夾一起丟進去，「並排」分頁就是同一張照片、同一個問題的兩版回答。
@@ -76,19 +76,19 @@
 
 - 訓練：A100、LoRA r=16／alpha 32、3 輪（loss 0.68 → 0.27 → 0.14），只對回答算 loss；整個 Colab 流程 18 分、約 1.6 運算單元。
 - 評測 88 題（自動提問與卡片 47 題、訓練沒看過的問法 41 題）可直接用：v5 4 題 → v6 63 題；新問法 v5 0/41 → v6 27/41；逐題比較變好 61、變差 2。
-- 人工讀過 v6 被標出的 25 題：誤報 5、只有簡體字 2、輕微 4、真的錯 14（5 題可能誤導用藥）。細節在 `runs/v6/評測比較.xlsx`。
+- 人工讀過 v6 被標出的 25 題：誤報 5、只有簡體字 2、輕微 4、真的錯 14（5 題可能誤導用藥）。細節在 `runs/v6/eval_comparison.xlsx`。
 
 ## v6.1 結果（2026-10-06）
 
 - 訓練資料：改寫 13 題（潰瘍病、煤煙病用藥卡片第一句寫明主角與否定；薊馬「克凡派要避免開花期使用」獨立成句；蚜蟲萌芽期寫成完整句），47 個 App 固定 prompt 重複 3 次，共 386 題。
 - 指令：`TRAIN_FILE=data/train_v61.jsonl BASE_GGUF=<v6 模型> BASE_LABEL=v6 CANDIDATES="v6.1:Qwen/Qwen2.5-0.5B-Instruct:Q4_K_M,Q8_0 v6.1-qwen3:Qwen/Qwen3-0.6B:Q4_K_M" bash colab/pipeline.sh v61`，34 分、2.7 運算單元。
 - 88 題可直接用（自動評分／Claude 逐題判定）：v6 65／66、v6.1 Q4_K_M 58／59、v6.1 Q8_0 63／74、v6.1 Qwen3-0.6B 74／73；可能誤導用藥或管理各 3／4／4／4 題（App 固定題上 2／1／1／3）。0.8.8 手機重現的錯在固定題上 v6 5/16 → 0～1。Qwen3 在自動提問 9 題只有 4 題可用。
-- 比較圖：`python plot_runs.py runs/v61 --extra runs/v6:v5 --train v6=data/train.jsonl --train v6.1=data/train_v61.jsonl --train v6.1-q8_0=data/train_v61.jsonl --train v6.1-qwen3=data/train_v61.jsonl --human <逐則標記.csv> -o runs/v61/比較圖_裁判.png`。
-- 完整說明見 report 庫〈系統測試與評估/qwen25_05b_sft_v6_vs_v61_comparison.md〉。
+- 比較圖：`python plot_runs.py runs/v61 --extra runs/v6:v5 --train v6=data/train.jsonl --train v6.1=data/train_v61.jsonl --train v6.1-q8_0=data/train_v61.jsonl --train v6.1-qwen3=data/train_v61.jsonl --human <逐則標記.csv> -o runs/v61/judge_comparison.png`。
+- 完整說明見 report 庫〈system_testing/qwen25_05b_sft_v6_vs_v61_comparison.md〉。
 
 ## v6.1 Q8_0 驗收（2026-10-06）
 
-固定題 47 題 × 5 個種子（`colab/reeval.sh`，`runs/v61_seeds/`），v6 對 Q8_0：該用的藥寫成不要用 0／0、0.8.8 已知錯誤 16/80 → 2/80、自動評分可直接用 74% → 82%，但可能誤導用藥或管理 7 → 8 則（Q8_0 集中在煤煙病「用藥要注意什麼」編藥名），事先訂的標準 B3 未通過。依使用者指示暫時放棄改進，採用平均正確率最高、固定題沒有在手機重現嚴重錯誤的 v6.1 Q8_0。標準、逐項結果與決定見 [`runs/v61_seeds/驗收.md`](runs/v61_seeds/驗收.md)；人工確認在 `runs/v61_seeds/claude_severe.json`，統計：`python score_seeds.py runs/v61_seeds summary`。
+固定題 47 題 × 5 個種子（`colab/reeval.sh`，`runs/v61_seeds/`），v6 對 Q8_0：該用的藥寫成不要用 0／0、0.8.8 已知錯誤 16/80 → 2/80、自動評分可直接用 74% → 82%，但可能誤導用藥或管理 7 → 8 則（Q8_0 集中在煤煙病「用藥要注意什麼」編藥名），事先訂的標準 B3 未通過。依使用者指示暫時放棄改進，採用平均正確率最高、固定題沒有在手機重現嚴重錯誤的 v6.1 Q8_0。標準、逐項結果與決定見 [`runs/v61_seeds/acceptance.md`](runs/v61_seeds/acceptance.md)；人工確認在 `runs/v61_seeds/claude_severe.json`，統計：`python score_seeds.py runs/v61_seeds summary`。
 
 ## Qwen3 嚴重錯誤的查證（2026-10-06）
 
@@ -101,7 +101,7 @@ v6.1 Qwen3 在電腦評測與平板都寫出潰瘍病「不要用登記銅劑」
 
 ## Gemma 3 1B／Gemma 4 E2B 加測（2026-10-08）
 
-競賽簡章禁用 Qwen 與 DeepSeek 模型，緊急用同一份訓練資料（`data/train_v61.jsonl`）、同樣的 LoRA 設定與 88 題評測加測兩款 Gemma，對照 App 現行預設 v6.1 Q8_0。結果與限制見 [`runs/gemma/結果.md`](runs/gemma/結果.md)。
+競賽簡章禁用 Qwen 與 DeepSeek 模型，緊急用同一份訓練資料（`data/train_v61.jsonl`）、同樣的 LoRA 設定與 88 題評測加測兩款 Gemma，對照 App 現行預設 v6.1 Q8_0。結果與限制見 [`runs/gemma/results.md`](runs/gemma/results.md)。
 
 ## NLI 裁判
 

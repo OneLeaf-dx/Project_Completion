@@ -1,8 +1,8 @@
 """量化近重複洩漏對 P3 分層指標的實際影響。
 
-`docs/v5r_記錄_近重複影像跨split洩漏查驗.md` 已確認 Scale_Insect / Thrips / Aphid 的
+`docs/v5r_log_near_duplicate_split_leakage_check.md` 已確認 Scale_Insect / Thrips / Aphid 的
 valid/test 有 13.4% 影像與 train 存在近重複，但當時沒有量化這對
-`docs/v9_說明_P3定位精度改善與測試流程.md` §1.3 的分層指標（中位 IoU、AP50-95、R@0.75）
+`docs/v9_notes_p3_localization_and_test_flow.md` §1.3 的分層指標（中位 IoU、AP50-95、R@0.75）
 造成多大偏差。
 
 做法：把每個 valid/test 影像標記成「洩漏」（與某張 train 影像 dHash 距離 ≤ 6）或

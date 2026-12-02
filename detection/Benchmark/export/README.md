@@ -129,7 +129,7 @@ if fmt == "litert" and self.args.quantize in {8, "w8a16"}:
 fp32 的 mAP50 反而比 PyTorch 高 0.0066。
 
 要回答「這對部署有沒有影響」，必須跑完整的 `val()`。
-數字與方法見 [`docs/v12_結果_TFLite基準量測.md`](../../docs/v12_結果_TFLite基準量測.md) §2.1。
+數字與方法見 [`docs/v12_results_tflite_baseline.md`](../../docs/v12_results_tflite_baseline.md) §2.1。
 
 ### 兩個常見的誤判（都踩過）
 

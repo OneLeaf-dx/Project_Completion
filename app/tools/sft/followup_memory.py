@@ -8,7 +8,7 @@
       → runs/<名稱>/items.jsonl（每輪一筆，含自動評分與重複率等）、judge_items.jsonl（給 judge_agy.py）
   python judge_agy.py runs/<名稱>                     → judge_agy_out.jsonl（Gemini，全部陳述有根據才算）
   （Claude 逐則判讀寫在 runs/<名稱>/claude_judge.json：{key: {usable, misleading, note}}）
-  python followup_memory.py report runs/<名稱>         → 印出並寫 runs/<名稱>/結果.md
+  python followup_memory.py report runs/<名稱>         → 印出並寫 runs/<名稱>/results.md
 
 判準（2026-10-18 實測前登記，見 1.0 交付計畫）：下列全部成立才建議把預設改成 lastTurn
   1. 指代題可直接用的則數比 none 多 ≥ 4（30 題中；11 號背景圖沒有病徵，不計）
@@ -201,7 +201,7 @@ def report(run):
               '## 兩位裁判判讀不同的則', '']
     lines += [f'- {k}' for k in n['disagree'] + l['disagree']] or ['- 無']
     text = '\n'.join(lines) + '\n'
-    open(os.path.join(run, '結果.md'), 'w', encoding='utf-8', newline='\n').write(text)
+    open(os.path.join(run, 'results.md'), 'w', encoding='utf-8', newline='\n').write(text)
     print(text)
 
 

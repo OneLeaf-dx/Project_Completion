@@ -2,7 +2,7 @@
 r"""人工標註包 B 的「AI 預標 → 單人審圖」輔助工具。
 
 2026-09-11 起 B 包（外部潛葉蛾 150 張）改為：先由 AI 代理粗標，再由一個人逐張審圖細修。
-流程與理由見 docs/v5.6_說明_人工標註需求.md §7；執行代理的任務說明是
+流程與理由見 docs/v5.6_notes_manual_annotation_requirements.md §7；執行代理的任務說明是
 `B_潛葉蛾_補標150張/AGENTS.md`。那個資料夾裡的 `prelabel.cmd` 會呼叫本工具，
 所以代理可以直接在那裡啟動、不必知道專案根目錄在哪。
 
@@ -78,7 +78,7 @@ def _open_upright(key: str) -> Image.Image:
     im = Image.open(IMAGES / f"{key}.jpg")
     if im.getexif().get(ORIENTATION, 1) not in (None, 1):
         raise SystemExit(f"✗ {key}.jpg 還帶 EXIF 旋轉標記。先轉正"
-                         "（docs/v5.6_說明_人工標註需求.md §7.1）再預標。")
+                         "（docs/v5.6_notes_manual_annotation_requirements.md §7.1）再預標。")
     return im.convert("RGB")
 
 

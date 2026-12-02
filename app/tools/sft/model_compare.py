@@ -3,7 +3,7 @@
 
 用法：
   python model_compare.py report [--v61 RUN] [--v61-typed RUN] [--gemma RUN]
-      → 印出並寫 runs/model_compare/結果.md
+      → 印出並寫 runs/model_compare/results.md
 
 資料：0.8.9 手機 v6.1（runs/v61/device_089_scores.jsonl，只做過 0.8.9 題組）、
 平板 v6.1 Q8_0（--v61 全部＋--v61-typed 裡 kind 為「其他」的打字題）、平板 Gemma 4 E2B（--gemma 全部）。
@@ -19,7 +19,7 @@ sys.path.insert(0, HERE)
 import regression_check as rc  # noqa: E402
 import regression_compare as rcmp  # noqa: E402
 
-OUT = os.path.join(HERE, 'runs', 'model_compare', '結果.md')
+OUT = os.path.join(HERE, 'runs', 'model_compare', 'results.md')
 BASELINE = '0.8.9 手機 v6.1'  # 只做過 0.8.9 題組
 BASELINE_SET = '0.8.9 題組'
 

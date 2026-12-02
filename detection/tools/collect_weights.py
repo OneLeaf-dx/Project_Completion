@@ -64,7 +64,7 @@ VERSIONS = {
     "v13": ("v5.7_v11_5", DETECT.format(v="v11.5", run="v5.7_v11_5"), "v13"),
 }
 
-# 2026-09-15 週會定案的交付模型（docs/v13_報告_最終交付與週會決議.md）
+# 2026-09-15 週會定案的交付模型（docs/v13_report_final_delivery_and_decisions.md）
 BEST_VERSION = "v13"
 # 同一份文件 §2.1 登記的 v13 權重雜湊
 V13_SHA256 = "8d6a2fd928d9544e9b24dc5aff73ddd3a7336199ccb3de0be7bf817268e6825d"

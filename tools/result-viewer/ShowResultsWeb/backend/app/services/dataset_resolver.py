@@ -55,7 +55,7 @@ def preferred_split(stats: dict) -> Optional[str]:
     預設要評估哪個 split。
 
     偏好順序 test > valid > val > train：test 是「嚴格封印、僅用於最終泛化能力評估」的
-    那一份（見 docs/柑橘病蟲害資料集_完整版.md），拿 train 當預設會給出過度樂觀的數字。
+    那一份（見 docs/citrus_pest_dataset_full.md），拿 train 當預設會給出過度樂觀的數字。
     """
     names = set(available_splits(stats))
     for candidate in ("test", "valid", "val", "train", "training", "validation"):
