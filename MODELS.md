@@ -29,9 +29,9 @@ v8～v12 等開發期間的權重未放入本快照。
 
 ## App 安裝檔
 
-| 檔案 | 大小 | 取得位置 |
-| --- | --- | --- |
-| `OneLeaf-1.0.0-with-model.apk` | 600,411,506 B | Releases `v1.0.0`、雲端硬碟 `04_app_apk/` |
-| `OneLeaf-1.0.0.apk` | 69,343,481 B | Releases `v1.0.0`、雲端硬碟 `04_app_apk/` |
+| 檔案 | 大小 | 取得位置 | SHA-256 |
+| --- | --- | --- | --- |
+| `OneLeaf-1.0.0-with-model.apk` | 600,411,506 B | Releases `v1.0.0`、雲端硬碟 `04_app_apk/` | `2bc05102c391ee1fa972d7fc258aa48b74fb4b6933a9e35f91aeefde09f48d43` |
+| `OneLeaf-1.0.0.apk` | 69,343,481 B | Releases `v1.0.0`、雲端硬碟 `04_app_apk/` | `c4b2c8978a56fedd944a5ff2cf3bebb27ada1751dba1eb08d9cf268c0098601e` |
 
-APK 以正式金鑰簽章，憑證 SHA-256 記在 [`app/tools/release/release_cert.sha256`](app/tools/release/release_cert.sha256)。金鑰不在儲存庫內。
+APK 以正式金鑰簽章（CN=OneLeaf, O=OneLeaf-dx, C=TW），憑證 SHA-256 記在 [`app/tools/release/release_cert.sha256`](app/tools/release/release_cert.sha256)。金鑰不在儲存庫內。
