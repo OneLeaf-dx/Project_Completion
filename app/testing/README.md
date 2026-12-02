@@ -1,3 +1,220 @@
+<a id="english"></a>
+
+**English** | [中文](#zh-tw)
+
+# OneLeaf app test procedure
+
+This guide is for people helping with testing; no programming knowledge is needed, just follow the steps. The whole test takes about **50–70 minutes**.
+
+What you do: install the app on a phone, test the 11 leaf photos we provide one by one, try the history, and finally send back the results the app saved. We judge whether the answers are correct; you only follow the steps and note anything odd.
+
+The version under test is **app 1.0.0** (delivery version). This is the full check before delivery: recognition, AI advice, history and follow-up questions, installation and update.
+
+The app's interface is in Chinese; on-screen text is quoted below as 「Chinese」 (English meaning).
+
+> ⚠️ **If you installed version 0.9.x or earlier, uninstall the old OneLeaf first** (from 0.10.0 the app uses the release signing key; installing over it shows "conflicts with an existing package" or "App not installed"). Uninstalling also deletes the history and any imported AI model on the phone. If you installed 0.10.0 or later, this is not needed; installing overwrites it.
+
+---
+
+## Preparation
+
+### Files you will receive
+
+The test lead puts them in the Google Drive folder "APP1.0.0" (test images in its "測試圖" (test images) folder).
+
+| File | Size | Purpose |
+| --- | --- | --- |
+| `OneLeaf-1.0.0-with-model.apk` | about 600 MB | App installer **with the AI model included**; no separate model download |
+| `OneLeaf-1.0.0.apk` | about 69 MB | Installer without the model, used only in step 7 (optional) |
+| 11 test images (`01_…jpg` to `11_…jpg`) | 7.5 MB in total | Leaf photos for testing |
+
+> ⚠️ If you send files with LINE, send them as "File", **not as "Photo"**. Photos are compressed, which makes the test inaccurate.
+
+### Phone requirements
+
+- An Android phone with Android 8.0 or later (any phone from recent years). iPhones cannot be used.
+- At least **2 GB** of free space.
+- Battery above 50%; testing while charging is best.
+- Keep the screen on during the test, and do not switch to another app while the app is writing an answer.
+
+---
+
+## Step 1: download the files and uninstall the old version
+
+1. On the phone, open the Drive folder from the test lead and download `OneLeaf-1.0.0-with-model.apk` and the 11 test images (they go to the "**Download**" folder).
+   - In the Drive app: long-press one file, then tap the others to select several at once; then tap "⋮" at the top right → "Download".
+2. If the phone has **OneLeaf** 0.9.x or earlier, or the older "flutter_application_1": long-press the home-screen icon → "Uninstall".
+
+## Step 2: install the app and let it prepare the AI model
+
+1. Open the phone's "Files" or "My Files" app (the name differs by brand), go to the "Download" folder and tap `OneLeaf-1.0.0-with-model.apk`.
+2. If you see "For your security, your phone currently isn't allowed to install unknown apps from this source": tap "Settings", turn on "Allow from this source", then go back.
+3. Tap "Install" (if 0.10.0 or later is installed, the button says "Update").
+4. If Play Protect warns about an "unknown app": tap "More details" → "Install anyway". This is the project's app and is not in the store.
+5. After installation, an icon with a **yellow citrus on a dark green background** appears. Open the app and **time it with the phone's stopwatch**: from tapping the icon until "語言模型" (language model) on the settings page shows 「已匯入」 (imported).
+   - Tap **the gear at the top right of the home page** (settings) to see "語言模型"; while preparing it shows 「內建模型複製中 N%」 (copying built-in model N%).
+   - About 2 seconds on our tablet and about 20 seconds on a Snapdragon 662 phone; older phones may take longer. Write the seconds in the record sheet.
+
+## Step 3: turn on developer mode
+
+Developer mode adds the "export" button that lets you send the results back to us.
+
+1. On the settings page, find 「版本」 (version) under 「關於」 (about); it shows "1.0.0（28）".
+2. **Tap "版本" 7 times in a row.** From the 3rd tap, the bottom shows 「再點 N 次即可開啟開發者模式」 (tap N more times to enable developer mode); after 7 taps it shows 「已開啟開發者模式」 (developer mode enabled).
+3. If 「開發者選項」 (developer options) appears at the bottom of the settings page, it worked. **Do not change any parameter.** Go back to the home page.
+
+## Step 4: test each photo
+
+### Do this for every photo
+
+1. On the home page, tap 「**從相簿選擇圖片**」 (choose image from album) and pick the photo (numbers in the table below).
+   - If the test images do not show in the album, see "Problems" at the end.
+2. The app first draws boxes on the photo and shows 「**最高信心度病徵：○○○**」 (highest-confidence symptom) below. Check whether the name matches "Expected" in the table.
+3. 「分析與建議」 (analysis and advice) below starts writing an answer automatically (showing 「思考中…」, thinking…). Wait for it to finish.
+   - When 「💡 點選下方主題，或直接輸入問題繼續諮詢：」 (tap a topic below or type a question to continue) appears, it has finished.
+   - Each answer takes about 10 seconds to 1 minute; older phones take longer.
+4. Tap the topic cards or type questions as listed under "What to do" in the table. Wait for each answer to finish before the next action.
+5. When everything is done, scroll back up to the 「**測試數據（開發者模式）**」 (test data, developer mode) box and tap the **download icon ⤓** at its top right (export this result). When 「已匯出到 …」 (exported to …) pops up at the bottom, it is done.
+   - While the app is still writing an answer, the button is grey and cannot be pressed.
+6. Go back to the home page and move to the next photo.
+
+### The 11 photos
+
+| No. | Photo | Expected name | What to do (after the automatic answer finishes) |
+| :---: | --- | --- | --- |
+| 01 | <img src="images/01_Oily_Spot_00000.jpg" width="110"> | 油斑病 (oily spot) | Tap 「用藥要注意什麼」 (what to watch for with pesticides) |
+| 02 | <img src="images/02_Canker_00000.jpg" width="110"> | 潰瘍病 (canker) | Tap 「用藥要注意什麼」, then **type two questions**: 「要用什麼藥？」 (which pesticide?) and 「採收前多久要停藥？」 (how long before harvest must spraying stop?) |
+| 03 | <img src="images/03_Sooty_Mold_00000.jpg" width="110"> | 煤煙病 (sooty mold) | Tap 「用藥要注意什麼」 |
+| 04 | <img src="images/04_Black_Spot_00000.jpg" width="110"> | 黑點病 (black spot / melanose) | Tap 「用藥要注意什麼」 (in the app this photo should be **landscape**, the same as the thumbnail on the left; if it shows as portrait, note it) |
+| 05 | <img src="images/05_Scale_Insect_00000.jpg" width="110"> | 介殼蟲 (scale insects) | Tap 「用藥要注意什麼」 |
+| 06 | <img src="images/06_Citrus_Leaf_Miner_00001.jpg" width="110"> | 潛葉蛾 (citrus leaf miner) | Tap 「用藥要注意什麼」 |
+| 07 | <img src="images/07_Thrips_00000.jpg" width="110"> | 薊馬 (thrips) | Tap 「用藥要注意什麼」, then **type two questions**: 「要用什麼藥？」 and 「採收前多久要停藥？」 |
+| 08 | <img src="images/08_Aphid_00000.jpg" width="110"> | 蚜蟲 (aphids) | Tap 「用藥要注意什麼」 |
+| 09 | <img src="images/09_Thrips_Damage_00000.jpg" width="110"> | 薊馬葉害 (thrips leaf damage) | Tap 「用藥要注意什麼」 |
+| 10 | <img src="images/10_Canker_00002.jpg" width="110"> | 潰瘍病 (canker) | Tap 「用藥要注意什麼」 (this photo is portrait) |
+| 11 | <img src="images/11_Background_00000.jpg" width="110"> | 無明顯病徵 (no obvious symptom) | No automatic answer here; only fixed day-to-day management advice is shown. Tap 「日常栽培管理」 (day-to-day cultivation), and when it finishes tap 「平時怎麼預防」 (how to prevent it normally) |
+
+To type a question: type in the input box at the bottom (showing 「請輸入您的問題…」, enter your question…), then tap the send arrow on the right.
+
+### Glance at every answer
+
+You do not need to judge whether the content is correct. If you see any of the following, write the photo number in the record sheet:
+
+- Whether there **is** 「資料來源（N 筆，點一下複製網址）」 (sources, N items, tap to copy the URL) under the answer. Tapping it expands the list of sources.
+- Whether the answer ends with 「（回答較長，已截到最後一個完整句子）」 (answer was long; cut at the last complete sentence).
+- Garbled text ("�" or boxes), simplified Chinese, English, words that make no sense or have nothing to do with citrus, or the same sentence repeating.
+- Whether the app crashed, or 「思考中…」 stayed for more than 3 minutes with no text.
+
+## Step 5: history and follow-up questions
+
+1. Back on the home page, tap 「**歷史紀錄**」 (history). The top shows 「共 11 筆」 (11 records; more if you tested before), each with a thumbnail, the disease name and the time.
+2. Tap the 「**潰瘍病**」 (canker) filter at the top; only 02 and 10 should remain.
+3. Tap **the 02 record** to open the photo, detection boxes and Q&A from that time. Tap 「**繼續追問**」 (continue asking):
+   - The yellow note at the top says 「接續 ○○ 的紀錄」 (continuing the record of ○○), followed by the earlier Q&A.
+   - Type 「**颱風過後要注意什麼？**」 (what to watch for after a typhoon?) and wait for the answer to finish.
+   - Scroll up to the "test data" box and tap the **download icon ⤓** to export.
+4. Go back to the history; the 02 record should have 1 more Q&A.
+5. **Close the app completely and reopen it** (swipe it away from the recent apps list), then go to the history: the number of records is unchanged and the question you just asked is still in record 02.
+
+## Step 6: send the results back
+
+Each export creates a folder in the phone's "Download/OneLeaf" folder, named by date and time plus the photo number, e.g. `20261020-153000_02_Canker_00000`, containing the photo, `report.txt` and `result.json`.
+
+1. In Google Drive open "APP1.0.0" → 「**回報結果**」 (results), tap "+" → "Folder" and create a folder named after **you**.
+2. Open "Files" → "Download" → "OneLeaf".
+3. **Upload the exported folders directly** into your folder. Uploading the whole OneLeaf folder is also fine.
+   - If the phone cannot upload folders: long-press the OneLeaf folder → "Compress" and upload the archive; or connect to a computer and drag the OneLeaf folder onto the Drive web page.
+4. Take a photo of the record sheet (below) and put it in the same folder.
+
+The exported files contain only the phone model, the time taken by each step, the AI's answers and the test photo; they do **not** contain your personal data or other photos on the phone.
+
+## Step 7 (optional): update installation
+
+If you have time, try updating with the other installer:
+
+1. Download `OneLeaf-1.0.0.apk` (no model) and tap it to install. The button says "Update"; **do not uninstall first**.
+2. Open the app: the number of history records is unchanged; "語言模型" on the settings page still says 「已匯入」 (imported); pick a photo and the AI writes an answer as usual.
+3. Write the result in the record sheet.
+
+---
+
+## Record sheet
+
+| No. | Name shown by the app | Same as expected? | Has "sources"? | Answer cut off? | Other oddities |
+| :---: | --- | :---: | :---: | :---: | --- |
+| 01 | | | | | |
+| 02 | | | | | |
+| 03 | | | | | |
+| 04 | | | | | |
+| 05 | | | | | |
+| 06 | | | | | |
+| 07 | | | | | |
+| 08 | | | | | |
+| 09 | | | | | |
+| 10 | | | | | |
+| 11 | | | | | |
+
+| Item | Result |
+| --- | --- |
+| Step 2: seconds from opening the app to "imported" | |
+| Step 5: records left after the canker filter; was the follow-up written back; still there after reopening? | |
+| Step 7 (optional): are the records and the model kept after updating? | |
+
+Phone brand and model: ________　Test date: ________
+
+---
+
+## Problems
+
+| Situation | What to do |
+| --- | --- |
+| Tapping the APK shows "App not installed" or "conflicts with an existing package" | OneLeaf 0.9.x or earlier is still on the phone; uninstall it first (step 1). If it still fails, the phone may be too old (before Android 8.0 or 32-bit); tell the test lead the phone model |
+| The test images are not in the album | Look for a "Download" album in the photo picker; if still missing, open the image in "Files" and choose "Save to album" or "Share → Gallery" |
+| It keeps showing 「第一次使用，正在準備內建的 AI 模型」 (first use, preparing the built-in AI model) or 「正在準備離線 AI 模型…」 (preparing the offline AI model…) | Wait 2 minutes; after 5 minutes, close the app completely, reopen it and note it in the record sheet |
+| The settings page shows 「儲存空間不足」 (insufficient storage) | Free up more than 2 GB, then close and reopen the app completely |
+| The answer stays at 「思考中…」 | Wait 3 minutes; if nothing appears, go back, choose the same photo again and note the number in the record sheet |
+| The 「測試數據（開發者模式）」 box is missing | Developer mode is not on; go back to step 3 |
+| No folder in Download/OneLeaf | Phones with Android 10 or earlier save to "Android/data/tw.oneleaf.app/files/OneLeaf" |
+| The app crashes | Reopen the app and continue with the next photo; note which photo and which step in the record sheet |
+
+---
+
+## For the test lead
+
+**Preparing the test package**
+- APKs: the two attachments `OneLeaf-1.0.0-with-model.apk` and `OneLeaf-1.0.0.apk` of GitHub release [`app-v1.0.0`](https://github.com/OneLeaf-dx/APP/releases/tag/app-v1.0.0) (SHA-256 in the release notes). Both are signed with the release key (certificate SHA-256 `01d96635…e8db4c64`).
+- Test images: the 11 images in this folder's [`images/`](images/) (in the close-out snapshot they are in restricted Google Drive; see [`images_README.md`](images_README.md)).
+  - They are byte-identical to the originals in the detection repository's `Datasets/2_處理與切分/v5.7/test/images`, picked by [`tools/device_samples/pick_test_samples.py`](../tools/device_samples/pick_test_samples.py); the expected PC results are in [`expected.json`](../tools/device_samples/expected.json).
+  - 04 carries EXIF orientation 6 and 10 is portrait. So the files must reach testers unchanged, never through a channel that compresses or rotates them (such as LINE's photo sending).
+- Put in Google Drive 「🍊柑橘病蟲害專題／APP測試／APP1.0.0」: both APKs and the 「測試圖」 folder, and create a 「回報結果」 subfolder. Testers need edit access to 「回報結果」. The APK without the model is used only in step 7, so no separate model file is needed.
+- Most testers have no access to this private repo; give them the mobile version, the OneLeaf test guide (non-public page). The page is not public by default; share it with testers from the page's Share menu first.
+
+**After collecting the results** (run by a developer on a computer)
+- Download each tester's folder from Google Drive and extract it to `D:\Downloads\APP<version>test\<name>\`. Some zips record folders as 0-byte files; in that case extract with Python's `zipfile`.
+- Some phones' galleries rename photos to numbered file names (e.g. `1000006256.png`). `compare_exports.py` recognizes which photo it is from the image content; for exports after a follow-up (step 5) the photo is the app's downscaled copy, so if it cannot be recognized, match it by the folder time.
+
+```bash
+python tools/device_samples/compare_exports.py <extracted OneLeaf folder>
+```
+```bash
+python tools/sft/score_exports.py <extracted folder> -o 手機回答評分.xlsx
+```
+
+**What to check for 1.0.0**
+- Recognition: the top class of all 11 photos matches `expected.json`.
+- Answers: the share of directly usable answers is on par with 0.8.9 (84% on the same phones), with no new serious errors; a known weakness is that 03 sooty mold, "what to watch for with pesticides", may say a pesticide should be used (see "Known issues and limitations" in the main README).
+- Seconds to prepare the model on first launch (first measurement on a mid-range phone).
+- History: filtering, follow-ups written back to the same record, kept after reopening; the `result.json` of an export after a follow-up has `resumedWith`, and `conversation` has one more turn than before.
+- Update installation (step 7): records and model are kept.
+
+What to check for 0.8.9 and earlier (model comparison, knowledge base) is in the git history of this file.
+
+---
+
+<a id="zh-tw"></a>
+
+[English](#english) | **中文**
+
 # OneLeaf App 測試流程
 
 這份說明給幫忙測試的人看，不需要懂程式，照著做就可以。整個測試大約 **50～70 分鐘**。

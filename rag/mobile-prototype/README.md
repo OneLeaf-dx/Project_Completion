@@ -1,4 +1,181 @@
-﻿# 🍊 柑橘病蟲害端側智能開卷問答系統 (Citrus Edge RAG Mobile)
+<a id="english"></a>
+
+**English** | [中文](#zh-tw)
+
+# 🍊 On-device open-book Q&A system for citrus pests and diseases (Citrus Edge RAG Mobile)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Platform-Android%207.0%2B%20(API%2024%2B)-3DDC84?logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Architecture-Pure%20On--Device%20(ARM64%20CPU)-FF6F00" alt="Pure On-Device" />
+  <img src="https://img.shields.io/badge/SLM-Qwen2.5--0.5B%20LoRA%20v5-blueviolet" alt="SLM" />
+  <img src="https://img.shields.io/badge/APK%20Size-55.5%20MB-success" alt="APK Size" />
+  <img src="https://img.shields.io/badge/Faithfulness-84.63%25-brightgreen" alt="Academic Faithfulness" />
+  <img src="https://img.shields.io/badge/License-MIT-blue" alt="License" />
+</p>
+
+(This is the stand-alone on-device RAG prototype built before integration into the app; the delivered app is in [`app/`](../../app/).)
+
+---
+
+## 📖 Overview
+
+Taiwanese orchards often sit in **mountain dead zones with weak or no signal**, so growers on their rounds cannot reach cloud large language models (such as ChatGPT or Claude) for pest and disease advice.
+
+**Citrus Edge RAG Mobile** is a **fully on-device, offline agricultural expert system** built for mobile edge devices. It integrates a **domain fine-tuned small language model (SFT SLM)**, **local two-stage retrieval-augmented generation (on-device RAG)** and **a very lightweight release package**, and performs accurate open-book pest and disease diagnosis on an affordable consumer Android phone (Samsung Galaxy A33 5G) using **only the ARM64 CPU, with no cloud connection and no API cost**.
+
+---
+
+## ✨ Key highlights
+
+### 1. 🌾 Fully local offline inference (100% offline, no API dependency)
+- Uses the native C++ `llama.cpp` engine through JNI; inference never needs the internet, which solves the orchard dead-zone problem.
+- Strictly private and offline; no telemetry leaves the device.
+
+### 2. 🧠 Domain fine-tuned model (Citrus SLM v5)
+- Five rounds of LoRA citrus-domain distillation on `Qwen2.5-0.5B-Instruct`, producing the compact 4-bit model `citrus-slm-q4_k_m.gguf` (only 379 MB).
+- Under strict judging on the PC with Ollama (`qwen2.5:7b`, T=0.0), **chunk faithfulness on the full 40-question golden set reaches 84.63%** (well above the 72.06% of the un-tuned base model).
+
+### 3. ⚡ Millisecond two-stage local RAG (Two-Stage Hybrid Retriever)
+- Built-in **33 atomic knowledge chunks** distilled from authoritative Taiwanese agricultural sources.
+- 2-gram / 3-gram phrase inverted index with a core-disease boost; **retrieval latency < 3 ms**, injecting the Top-3 relevant chunks.
+- Adaptive thresholds for short questions and tolerance of Zhuyin homophone typos (e.g. 「黑點並」 is corrected to 「黑點病」).
+
+### 4. 📦 Lightweight release with dynamic model loading (decoupled provisioning)
+- Avoids an oversized install package from the large SLM weights: the release **`app-release.apk` is only 55.5 MB** (within Google Play's 150 MB limit and GitHub's 100 MB file limit).
+- On first launch `ModelProvisioningService` checks for the local model; if missing, a guide dialog streams it from restricted cloud storage and mounts it seamlessly.
+- Dedicated ProGuard / R8 rules protect the JNI reflection interface so release builds run at native speed without crashes.
+
+### 5. 👨‍🌾 Grower-friendly two-mode interface (zero-overflow UX)
+- **Farmer mode**: the default view, with large type, high contrast, quick cards for common YOLO symptoms and streamed word-by-word output.
+- **Researcher HUD**: opened by tapping the top AppBar five times; shows live TTFT, decoding rate (TPS) and guardrail status, and includes an **on-device benchmark suite** with one-tap CSV export.
+
+---
+
+## 🏗️ System architecture
+
+```mermaid
+graph TD
+    subgraph Client ["Android on-device release (Samsung Galaxy A33 5G)"]
+        UI["Flutter two-mode UI (farmer / researcher HUD)"]
+        MPS["ModelProvisioningService<br/>(model detection and download)"]
+        RETRIEVER["Two-Stage Hybrid Retriever<br/>(BM25 + semantic inverted index, < 3ms)"]
+        SLM["llama.cpp JNI Native Engine<br/>(citrus-slm-q4_k_m 379MB)"]
+        BENCH["On-device Benchmark Suite<br/>(automatic 40-question inference and scoreboard)"]
+    end
+
+    subgraph Storage ["On-device sandbox and external storage"]
+        DIR["Android/data/.../files/models/"]
+        CSV["/sdcard/Download/citrus_eval_*.csv"]
+    end
+
+    subgraph Cloud ["Restricted cloud storage (Google Drive)"]
+        GDRIVE["Restricted private cloud space (dedicated key / specified accounts)"]
+    end
+
+    UI -->|launch check| MPS
+    MPS -->|model missing| GDRIVE
+    GDRIVE -->|streamed download| DIR
+    MPS -->|load local weights| SLM
+    UI -->|user question| RETRIEVER
+    RETRIEVER -->|inject Top-3 chunks| SLM
+    SLM -->|streamed tokens| UI
+    BENCH -->|automated evaluation loop| SLM
+    BENCH -->|export evaluation report| CSV
+```
+
+---
+
+## 📊 On-device inference performance (measured on Samsung Galaxy A33 5G)
+
+Measured on a physical Android 14 device with full-load CPU inference on 4 threads:
+
+| Telemetry | Value | Notes and engineering meaning |
+| :--- | :---: | :--- |
+| **Processor** | Samsung Exynos 1280 | 2x A78 @ 2.4GHz + 6x A55 @ 2.0GHz |
+| **Compute unit** | **ARM64 CPU only (4 threads)** | No NPU/GPU dependency; works on most Android phones |
+| **Release package size** | **55.5 MB** | Well under Google Play's 150 MB and GitHub's 100 MB limits |
+| **On-device SLM size** | 379 MB (`citrus-slm-q4_k_m.gguf`) | Compact 4-bit quantization balancing accuracy and memory fit |
+| **Inference memory (RSS)** | **~660 MB** | Stable, no leaks; over 70% headroom on a 6 GB RAM phone |
+| **Mean chunk retrieval time** | **1.8 ~ 2.2 ms** | In-memory two-stage retrieval assembles the context in milliseconds |
+| **Mean time to first token (TTFT)** | 10.3 s | Includes context prefill; steady on little-core architectures |
+| **Mean decoding rate (TPS)** | **9.81 tok/s** | Smooth word-by-word reading experience |
+| **Out-of-domain defense rate** | **100.0%** (4/4 questions) | No out-of-scope leakage; non-citrus and fake-disease questions correctly blocked |
+
+---
+
+## 📁 Directory structure
+
+```text
+citrus_rag_mobile/
+├── android/                             # Android native configuration and ProGuard rules
+│   ├── app/build.gradle.kts
+│   └── app/proguard-rules.pro           # JNI reflection protection rules
+├── assets/
+│   ├── datasets/                        # evaluation question sets (golden_exam_40.json, golden_exam_12.json)
+│   └── knowledge/                       # 33 atomic knowledge chunks (citrus_hierarchical_kb.json)
+├── future_backlog/                      # backlog of proposed future features
+│   ├── INDEX.md                         # proposal index
+│   └── FEATURE_01_INTERACTIVE_DISEASE_KEYWORDS_AND_MODAL.md  # proposal: visual icon pop-ups for 8 diseases
+├── lib/
+│   ├── core/                            # core services
+│   │   ├── config/                      # theme and constants
+│   │   ├── mode/                        # two-mode manager (AppModeManager)
+│   │   └── services/                    # retriever, SLM engine, guardrail, provisioning and evaluation services
+│   ├── domain/models/                   # domain models: questions, results, knowledge chunks
+│   └── presentation/                    # UI layer (farmer home, HUD dashboard, benchmark suite)
+├── test/                                # full unit test suite (30/30 tests pass)
+├── pubspec.yaml                         # dependencies
+├── PHASE_05_SYSTEM_SPECIFICATION.md     # Phase 5 system architecture specification
+└── FINAL_PROJECT_SUMMARY.md             # project development and results summary
+```
+
+---
+
+## 🚀 Quick start
+
+### 1. Requirements
+* [Flutter SDK](https://flutter.dev/) (>= 3.24.0)
+* Android SDK (API 34)
+* A physical Android device connected (USB debugging enabled)
+
+### 2. Install dependencies
+```bash
+flutter pub get
+```
+
+### 3. Model placement
+Put the fine-tuned GGUF model in the app's external storage directory:
+```text
+/sdcard/Android/data/com.citrus.citrus_rag_mobile/files/models/citrus-slm-q4_k_m.gguf
+```
+*(If it is missing, the app shows a model download guide on launch)*
+
+### 4. Run the unit tests
+```bash
+flutter test
+```
+
+### 5. Start a debug run
+```bash
+flutter run
+```
+
+---
+
+## 📚 Related documents and specifications
+
+* 📋 [Phase 5 system architecture specification (PHASE_05_SYSTEM_SPECIFICATION.md)](./PHASE_05_SYSTEM_SPECIFICATION.md)
+* 📑 [Project development and results summary (FINAL_PROJECT_SUMMARY.md)](./FINAL_PROJECT_SUMMARY.md)
+* 💡 [Backlog of future features (future_backlog/INDEX.md)](./future_backlog/INDEX.md)
+
+---
+
+<a id="zh-tw"></a>
+
+[English](#english) | **中文**
+
+# 🍊 柑橘病蟲害端側智能開卷問答系統 (Citrus Edge RAG Mobile)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white" alt="Flutter" />

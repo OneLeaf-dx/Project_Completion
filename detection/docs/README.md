@@ -1,3 +1,128 @@
+<a id="english"></a>
+
+**English** | [中文](#zh-tw)
+
+# Document index
+
+## Naming format
+
+```
+{scope}_{type}_{topic}.md
+```
+
+| Field | Allowed values |
+| --- | --- |
+| Scope | `v5` · `v5r` · `v5.5` · `v5.6` · `v5.7` · `v8` · `v9` · `v10` · `v11` · `v11.5` · `v12` · `v12.1` · `v12.2` · `v12.3` · `v12s` · `v13` · `通用` (general) |
+| Type | `報告` (report, for presentation) · `結果` (results, experimental data) · `計畫` (plan, what and why) · `記錄` (log, engineering process) · `說明` (notes, how to build) · `參考` (reference, definitions independent of versions) · `簡報` (slides, not `.md`) |
+
+(The Chinese field values above are the original convention; in this close-out snapshot the file names were translated to English, e.g. `report`, `results`, `plan`, `notes`, `reference`, `general`.)
+
+File names carry no date: documents keep being updated, and the date is in the header of the content.
+
+The version number is a project-wide running number, not a "dataset + model scale" combination: `v5.x` are datasets; v10, v11, v11.5, v12s and v13 are training; v12, v12.1, v12.2 and v12.3 are deployment.
+The training results of the delivered model **v13** (run `v5.7_v11_5`, v11.5 training code + v5.7 dataset) are in the documents prefixed `v5.7_`.
+
+---
+
+## Current documents
+
+**Criterion**: versions after v10 (training: v10 · v11 · v11.5 · v12s · v13; deployment: v12 · v12.1 · v12.2 · v12.3) and the content of the v5.5 / v5.6 / v5.7 datasets are current.
+Everything else is archived in [archive/](archive/) (**archiving is not deleting**; each document states what it is still useful for).
+
+### Read these first
+
+| File | Content |
+| --- | --- |
+| [v13_report_final_delivery_and_decisions.md](v13_report_final_delivery_and_decisions.md) | **Project status; read this first.** Decisions of the 09-15 weekly meeting: model development stops, real-time recognition becomes a future feature, final delivery is the v13 model + v5.7 dataset. Includes the delivery list (SHA-256 of weights and dataset, class order, training settings, metrics), what to do first if real-time recognition is reopened, and the three open items |
+| [v5.7_report_delivery_and_limitations.md](v5.7_report_delivery_and_limitations.md) | **Delivery document (per-class numbers and research limitations of the final v13 delivery).** Which weights are delivered, per-class numbers, and **what must be said whenever these numbers are reported** (0.861 cannot be compared with 0.810); 14 research limitations in five groups (annotation / evaluation / data / deployment / method) |
+| [general_reference_rejected_directions.md](general_reference_rejected_directions.md) | **The most durable output of this project.** Not "what we tried" but **"how we know it did not work"**: eleven model changes, 22 export parameter sets and four data techniques, each with its criterion and measured numbers at the time; plus three pitfalls that silently ruin results |
+| [v5.6_plan_data_enhancement_without_new_photos.md](v5.6_plan_data_enhancement_without_new_photos.md) | **Evaluation of data techniques without new photos** (for project status see the v13 report). Full evaluation and decision on five techniques under the "no more photos" constraint; shows that the 353 new photos required by v11 are not necessary |
+| [v9_report_technical_summary_before_v10.md](v9_report_technical_summary_before_v10.md) | **All results and lessons before v10**, merged from seven archived documents. Delivered numbers, annotation clean-up, leakage, six-arm ablation, convergence dynamics, P3 redefinition, three iron rules, pitfalls encountered |
+
+### Datasets
+
+| File | Content | When to read |
+| --- | --- | --- |
+| [v5.7_results_dataset_analysis_and_acceptance.md](v5.7_results_dataset_analysis_and_acceptance.md) | **Current dataset.** v5.6 + 208 `Thrips_Damage` images re-annotated under the new convention (245 → 215 boxes); base and ext arms, 92 gates each, all green; §4 records the silent `cv2.imread` failure on Chinese paths caught during building; §5 three known limitations | Before training on v5.7 or interpreting the new `Thrips_Damage` numbers |
+| [v5.6_results_dataset_analysis_and_acceptance.md](v5.6_results_dataset_analysis_and_acceptance.md) | Composition, box sizes and distribution shift of v5.6, and **the actual results of the eight gates**; with two known limitations | Before training on v5.6 or interpreting its metrics |
+| [v5.6_notes_manual_annotation_requirements.md](v5.6_notes_manual_annotation_requirements.md) | Technical specification of the three manual work packages A/B/C: class id remapping, image selection, criteria, return mechanism. **Teammates read the plain-language version** (`Datasets/1_原始影像/_人工標註待辦/*/說明書.md`) | Before handing out annotation work, or when processing returns |
+| [v5.6_results_workpackage_a_label_consistency.md](v5.6_results_workpackage_a_label_consistency.md) | **Should `Thrips_Damage` stay?** Two annotators each labelled the same 20 images, registered criterion median IoU ≥ 0.85; round one **0.746, failed** → one registered retest with the convention changed to **one box per leaf**, round two **0.899, passed**. §4 diagnoses that the failure came only from "how many boxes", §9.2 shows its counterfactual prediction 0.886 agrees with the measurement. **Decision: keep the class, re-annotate all 208 images (v5.7)** | Before discussing whether to keep `Thrips_Damage`, re-annotating, or citing evidence of annotation noise |
+| [v5.5_results_dataset_analysis.md](v5.5_results_dataset_analysis.md) | Composition and leakage acceptance of v5.5 | To compare the changes from v5.5 to v5.6 |
+
+### Training
+
+| File | Content | When to read |
+| --- | --- | --- |
+| [v12.3_report_oral_presentation.md](v12.3_report_oral_presentation.md) | **Used on stage at the 09-15 weekly meeting.** About 8 minutes: three numbers (inconsistent box counts 5 → 0 images / −0.002 / 38, 30, 16 FPS), seven issues (merged into five rows), two points worth expanding (why 0.861 is not progress, why continuous runs must be measured), three decisions to make on the spot, with prepared answers and full data on the delivered model and dataset | **Before presenting**, Tuesday afternoon progress meeting |
+| [v12.3_簡報_口頭報告.pptx](v12.3_簡報_口頭報告.pptx) | **Slides shown at the 09-15 weekly meeting** (20 pages, style carried over from v12.1). Generated from the v12.3 oral script: three numbers, four lines, seven issues (five rows), why 0.861 is not progress (comparison chart), FPS on three devices and per-segment line charts of continuous runs, three decisions, next week; backup slides cover the specification and overall / per-class metrics of the delivered v13 model, composition of the v5.7 dataset, the three-device benchmark table, GPU / NNAPI, the criteria timeline and 15 common questions. Every page has speaker notes (timed, about 8 minutes in total). Generator `tools/build_deck_v12_3.js` | **Before presenting**, Tuesday afternoon progress meeting |
+| [v12.3_report_weekly_progress.md](v12.3_report_weekly_progress.md) | **Detailed version of the latest weekly report (for the record).** Covers 2026-09-08 to early 09-15: real-time recognition changes from "not adopted" to "device-dependent" (holds at 320 on both the Dimensity 8300 tablet and the Snapdragon 8 Gen 2 phone; the next resolution fails continuous runs on both), **§2.5 three devices combined and 662 re-measured** (continuous-run slowdown is the reverse of chip speed; the 662 does not slow down at all), annotation convention fixed, v5.7 two-arm training and delivery switch, document clean-up; **§5.1 09-15 data check and corrections** (tablet re-measurement of `fp32@416` e2e0: failed, conclusion unchanged), **§5.2 delivered model code name v13**. **§0 whole-project inventory** includes the ten new issues of this period and their solutions | To look up evidence, or to understand the whole project status at once |
+| [v12.2_report_weekly_progress.md](v12.2_report_weekly_progress.md) | **Superseded by the v12.3 weekly report** (same 09-15 meeting; this one stops at the night of 09-12). Covers 2026-09-08 to 09-12: real-time recognition thresholds set and phase one carried out (**conclusion: real-time recognition not adopted**), package B from unsendable to returned and accepted (185 boxes). **§0 is the cross-week whole-project inventory** (progress / problem → solution / open problems of the four lines) | To look up evidence, or to understand the whole project status at once |
+| [v5.7_results_two_arm_training.md](v5.7_results_two_arm_training.md) | **External data did not help; re-annotation did.** (Both arms use the v11.5 training code; only the dataset differs.) The ext arm's CLM +0.021 did not pass the 0.04 criterion, while `Oily_Spot`, which got no added data, also moved +0.021; the `Thrips_Damage` valid/test contradiction that did not converge in three rounds went −0.202 → **+0.121, passing at once**. **§3 explains why mAP50 0.810 → 0.861 must not be reported** | Before citing v5.7 numbers, or before anyone tries external data again |
+| [v12.1_report_oral_presentation.md](v12.1_report_oral_presentation.md) | Previous oral script (09-08 weekly meeting, about 8 minutes): three numbers, two closed directions, two decisions to make on the spot, with prepared answers | **Before presenting**, Tuesday afternoon progress meeting |
+| [v12.1_簡報_口頭報告.pptx](v12.1_簡報_口頭報告.pptx) | **Previous slides** (09-08 weekly meeting, 16 pages). Generated from the oral script, with the v9→v12s historical metrics table (identical cell by cell to §9 of the detailed version), per-class comparison chart and backup pages; every page has speaker notes | Meeting projection |
+| [v12.1_report_weekly_progress.md](v12.1_report_weekly_progress.md) | **Previous weekly report.** Covers 2026-09-06 to 09-07: deployment yardstick established, full sweep of official export parameters, cross-check against the manual records of July; **conclusion: platform 1 cannot reach 30 FPS**. **§0 is the cross-week whole-project inventory** (progress / problem → solution / open problems of the three lines) | To look up evidence, or to understand the whole project status at once |
+| [v11.5_report_weekly_progress.md](v11.5_report_weekly_progress.md) | **Earlier weekly report** (training line). Covers 2026-09-02 to 09-06, following the previous report: evaluation accuracy target met, box inflation defect across all classes, three versions tied, training protocol revised | Weekly meetings or external reports |
+| [v12s_results_model_capacity.md](v12s_results_model_capacity.md) | **Model capacity is not the bottleneck.** Only the scale changed, n→s (3.84× parameters); pre-registered criterion ≥ 0.83959, result 0.81266 (**+0.003**), **failed**; only one of nine classes exceeded the noise floor. Fourth model-side round in a row with no effect | Read this first when someone proposes a larger model |
+| [v11.5_results_evaluation_accuracy_check.md](v11.5_results_evaluation_accuracy_check.md) | **Source of the current delivered weights.** Rerun with `patience=0` + a fixed 70 epochs: **nine-class pooled ±2SE all ≤ 0.10** (worst 0.099), meeting v5.6's headline goal. Also shows `best.pt` and `last.pt` are practically equivalent, so the selection-bias-free `last.pt` can be used from now on | Before citing the latest numbers or deciding the training protocol |
+| [v11_results_first_training_on_v5.6.md](v11_results_first_training_on_v5.6.md) | **Evaluation of v11 @ v5.6.** On exactly the same images it ties v10 (−0.009); the `Scale_Insect` valid/test contradiction 0.308→0.096 is gone; but this round used `patience=30`, so valid cannot be pooled and the headline goal is not yet proven | Before citing v11 numbers or deciding the next step |
+| [v10_report_training_results.md](v10_report_training_results.md) | **Formal delivery document of v10.** Eight-chapter report: hyperparameters, data composition, convergence dynamics, per-class metrics, relation to v9, error diagnosis, improvement suggestions, research limitations | To formally cite or deliver v10 results |
+| [v10_results_first_training_on_v5.5.md](v10_results_first_training_on_v5.5.md) | Raw data record of v10. Key finding: **the evaluation sets are too small**; Scale_Insect's valid/test gap is 0.308 | Before citing v10 numbers or deciding the next step |
+| [v11_plan_data_expansion_and_resplit.md](v11_plan_data_expansion_and_resplit.md) | Expansion plan requiring 353 new photos | **v5.6 showed its evaluation accuracy goal can be met without new photos** (see v5.6 plan §0). Kept as the specification "if photos can be taken later" |
+
+### Deployment
+
+| File | Content | When to read |
+| --- | --- | --- |
+| [v12.3_results_three_platform_benchmark.md](v12.3_results_three_platform_benchmark.md) | **Three devices in one set of tables.** Snapdragon 662, Dimensity 8300 tablet and Snapdragon 8 Gen 2 phone on the same 8 fp32 files: short runs, sustained load, GPU, NNAPI; **after re-measuring platform 1 on 09-14, all three use the same protocol.** One FPS summary table; the tablet is 4.3–4.5× faster than the 662, consistently across resolutions, while the phone is only 2.1–3.2× faster and loses most at 320; **continuous-run slowdown is the reverse of chip speed** (tablet 1.6–1.7×, phone 1.05–1.40×, 662 0.94×, no slowdown); full GPU delegation helps only on high-end devices; GPU initialization of `fp32@416` e2e0 is abnormal on all three; on 09-15 the tablet's sustained load for `fp32@416` e2e0 (failed) and per-variant accuracy were added | Before comparing the three devices |
+| [v12.3_results_realtime_threshold_snapdragon8gen2.md](v12.3_results_realtime_threshold_snapdragon8gen2.md) | **It also holds on the phone, again only up to 320.** On platform 3 (ASUS Zenfone 10 / Snapdragon 8 Gen 2), `fp32@320` e2e1: burst 31.2 ms, sustained 33.5 ms (29.8 FPS), all four pass; `fp32@416` e2e1: burst 35.5 ms passes, **sustained 51.7 ms fails**. Unlike the tablet there is no throttling at all; instead the latency jumps in steps between performance levels, and even at idle the CPU frequency cap is only 50–59% (cause not found). §5 puts the two devices side by side | Before discussing "real-time recognition on high-end devices", or citing the phone numbers |
+| [v12.3_results_realtime_threshold_dimensity8300.md](v12.3_results_realtime_threshold_dimensity8300.md) | **Real-time recognition holds on high-end devices, but only up to 320.** On platform 2 (Dimensity 8300 tablet), `fp32@320` e2e1: burst 15.0 ms, sustained 26.0 ms, all four pass; the more accurate `fp32@416` e2e0 (re-measured 09-15) and `fp32@512` pass in bursts but **fail sustained load at 42.6 / 63.9 ms**: the device throttles within half a minute, and **bursts alone overestimate by 60–70%**. GPU also recorded: with end2end off the whole graph can go to the GPU and `fp32@640` takes only 31.8 ms, but without sustained load it does not count as a verdict | Before discussing "real-time recognition on high-end devices", or reopening the GPU route |
+| [v12.3_plan_highend_realtime_threshold.md](v12.3_plan_highend_realtime_threshold.md) | The three v12.2 thresholds carried over unchanged to platforms 2 / 3, **with a new sustained-load condition S** (10 consecutive segments, the last 3 each ≤ 40 ms). Registered before any measurement; it asks only "can any combination with known passing accuracy run on high-end devices", not whether the app gets a tiered feature | Before measuring platform 3 (Snapdragon 8 Gen 2) |
+| [v12.2_results_realtime_threshold_phase1.md](v12.2_results_realtime_threshold_phase1.md) | **Real-time recognition not adopted.** All 5 registered combinations pass latency (28.5–38.0 ms) and all fail accuracy (best 0.709 / threshold 0.764), triggering S2; latency model error within ±4%; the only one whose upper bound passes is QAT@288, which is outside the budget (accuracy margin only 0.004) | Before citing the deployment conclusion, or if someone wants to reopen real-time recognition |
+| [v12.2_plan_deployment_stop_loss_criteria.md](v12.2_plan_deployment_stop_loss_criteria.md) | **The threshold for whether to build real-time recognition.** The stop-loss standard required at the 09-08 weekly meeting (advisor: if it cannot be met, real-time recognition is not adopted and the app does photo recognition only): three pass conditions (≤ 40 ms / mAP50 ≥ 0.764 / per-class drop ≤ 0.10), first computing each route's upper bound with a latency model fitted on measurements (QAT, NCNN and removing the P2 head were closed this way), **at most one retraining, close by 2026-09-22**. Criteria hard-coded in `tools/judge_deploy_stoploss.py` | **Before measuring any further deployment combination** |
+| [v12.1_results_export_parameter_sweep.md](v12.1_results_export_parameter_sweep.md) | **Full measurement of official export parameters.** Accuracy × latency frontier of 22 combinations; the undocumented `end2end`, the misdescribed `max_det`, and `fraction`, which is a trap; **conclusion: platform 1 cannot reach 30 FPS**; best without accuracy loss is `fp32@320` 64.8 ms / 15.4 FPS | Before tuning export parameters, or discussing deployment feasibility |
+| [v12_results_tflite_baseline.md](v12_results_tflite_baseline.md) | **Export results + latency baseline on platform 1.** Confirms YOLO26 with `end2end=True` converts directly through LiteRT without accuracy loss; differences among three quantization variants (static INT8 turns end2end off); **all six on platform 1 miss the target, fastest 272 ms = 3.68 FPS, 6.8× short of 30 FPS**; the GPU delegate is blocked by end2end operators and is even slower | Before putting the model on a phone, discussing deployment feasibility, or interpreting latency numbers |
+
+### Version-independent
+
+| File | Content |
+| --- | --- |
+| [general_reference_workflow_history.md](general_reference_workflow_history.md) | **How the project got here, on one page.** Version-by-version history of the four lines (dataset / model / deployment / manual annotation): what each version changed, what was decided and on what basis; plus reusable methodology and a "rejected, do not retry" list. Read this when taking over the project, when a report needs context, or to check whether a direction was already tried |
+| [general_reference_training_and_dataset_history.md](general_reference_training_and_dataset_history.md) | **Lookup table of numbers across all versions.** Full metrics of four datasets and six trainings, plus a **comparability matrix** (which numbers can be compared and why) and verified constants. Machine-readable version: [training_history.json](training_history.json) |
+| [general_reference_metrics_and_formulas.md](general_reference_metrics_and_formulas.md) | The four quadrants of the confusion matrix, the TN convention for object detection, and definitions and LaTeX formulas of Accuracy / Precision / Recall / FPR / F1 / Macro / Micro / Detection Jaccard |
+| [general_reference_archive_2026_06_07.md](general_reference_archive_2026_06_07.md) | **What is in the 5 archives under `_History/`.** Per-class statistics of the 12-class dataset (**2 classes with zero annotations**), recomputation of 6 YOLO26 and 2 SSD runs, three engineering documents still useful; also records **four data problems** found during the inventory and 20.4 GB of redundancy that can be saved |
+| [general_plan_github_org_and_repo_merge.md](general_plan_github_org_and_repo_merge.md) | **Carried out (2026-09-10).** Repository arrangement after the project was named OneLeaf (一葉知病): the original proposal (§1–§9) + **execution record (§10)**. The two main repositories moved to `OneLeaf-dx` and were renamed `detection` / `report`; §10.3 lists four unfinished items, of which "is the RAG / app code under version control" remains the top gap |
+
+> This one is **deliberately not archived**. It holds version-independent definitions cited by the current documents;
+> by the rule "archive anything not v5.5/v5.6/v10/v11" it would belong in archive, but then current documents
+> would cite the archive, which is harder to maintain.
+
+---
+
+## Deployment side (not under `docs/`)
+
+Documents on latency measurement and TFLite export live with the code, in `Benchmark/`:
+
+| File | Content |
+| --- | --- |
+| [../Benchmark/README.md](../Benchmark/README.md) | Overall flow, merge source, **this project's additional measurement protocol** (both CPU-only and delegate must be measured) |
+| [../Benchmark/export/README.md](../Benchmark/export/README.md) | Docker pipeline `.pt` → `.tflite`, differences among the three variants, the `--verify` criterion |
+
+> Measurement **results** still go back to `docs/`, named `v12_結果_*` (v12 results).
+> The division of labour on this line is: **methods in `Benchmark/`, numbers in `docs/`.**
+
+---
+
+## Related code
+
+The full description of the tools, grouped by purpose, is in **the root [README.md](../README.md)**.
+The three-layer layout of `Datasets/` is defined in one place, `tools/dataset_paths.py`.
+
+---
+
+<a id="zh-tw"></a>
+
+[English](#english) | **中文**
+
 # 文件索引
 
 ## 命名格式

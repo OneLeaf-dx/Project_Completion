@@ -1,3 +1,142 @@
+<a id="english"></a>
+
+**English** | [中文](#zh-tw)
+
+# Citrus Pest and Disease Tools (柑橘病蟲害工具包)
+
+[![CI](https://github.com/DreamOver9183/Citrus_Pest_and_Disease_Tools/actions/workflows/ci.yml/badge.svg)](https://github.com/DreamOver9183/Citrus_Pest_and_Disease_Tools/actions/workflows/ci.yml)
+
+A toolkit for model management, dataset analysis and format conversion for citrus pest and disease detection. The back end is FastAPI + PyTorch (dual YOLO / SSDLite architecture), the front end is a React + Vite single-page app; both are packaged into one Docker image, with a PostgreSQL container holding the weight registry. One command, `docker compose up --build`, starts everything.
+
+## Features
+
+- **Model and device management**: upload YOLO (`.pt` / ZIP training output) or SSDLite (`.pth`) weights; training parameters and metric summaries are parsed automatically; CPU / CUDA / MPS device switching.
+- **Ablation metrics and accuracy analysis**: automatic cropping, training curves and normalized confusion matrices, side-by-side comparison of several models.
+- **Live image diagnosis**: drag in images or a whole folder for batch inference, adjust the confidence threshold live, compare the original with the inference result, and choose the inference resolution (320 / 416 / 512 / 640) to reproduce the app's real-time recognition conditions.
+- **Dataset analysis**: upload a dataset ZIP in YOLO / COCO / Pascal VOC format; the format is detected automatically and image count, annotation count, class distribution and health checks are computed — **without ever extracting it**, so even multi-GB datasets are analyzed within a second.
+- **Model format export**: convert `best.pt` to ONNX in one click, or to TFLite (LiteRT) in the Docker environment, run as a background job with download.
+- **Local folder scan**: put training outputs or datasets (**folders or ZIPs**) into `LocalLibrary/` in the project root and click "Scan" to list every weight and dataset found; tick the items to load and use them directly — **no upload needed**, and the system only reads that folder, never writes.
+- **Validation evaluation**: the loaded model **actually runs** over the dataset's test / valid split and recomputes mAP, per-class AP and recall, the confusion matrix and PR curves — not the old values recorded during training. Running several models on the same test set gives a fair ablation comparison, with an "AP × annotated box size" scatter plot for small-object analysis and ultralytics' label / prediction mosaics.
+- **Per-image review (visual acceptance)**: in the "Validation" tab the model runs image by image over a split and **overlays annotated and predicted boxes on the same image**, using colour, line style and labels to separate correct, missed, false-positive and wrong-class boxes; filter and sort by class and error type, drag the confidence threshold to re-match live (no re-inference), and compare 320 vs 640, or `.pt` vs `.tflite` (Docker only), side by side. A self-contained HTML can be exported for others according to the filters. The counts on screen are explicitly labelled "not evaluation metrics".
+- **Results report**: package one or more evaluations into a single self-contained HTML (all charts embedded, readable offline); print from the browser to save as PDF.
+- **Weight registry**: a long-term ledger keyed by the SHA-256 of the weight file content, automatically recording each weight's **full training hyperparameters** (the whole `args.yaml`, 116 items in practice) and every measured metric (mAP@50, mAP@50-95, Precision, Recall, F1, **Micro-Accuracy / Jaccard index**). It is decoupled from the lifetime of loaded sessions — deleting a model or restarting the system keeps the records, and weights can be sorted and compared across runs.
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Back end | FastAPI, Python 3.12, Ultralytics YOLO, PyTorch / TorchVision (SSDLite), ONNX Runtime, LiteRT (Docker only) |
+| Database | SQLAlchemy 2.x; PostgreSQL 16 in Docker, automatically falling back to an SQLite file for local development and CI (zero setup) |
+| Front end | React 18, Vite 5, Tailwind CSS, Axios, Recharts, react-dropzone |
+| Deployment | Multi-stage Docker build (one app container serving front and back end + one database container), GitHub Actions CI |
+
+## Quick start
+
+### Option 1: Docker (recommended)
+
+Requires Docker Desktop / Docker Engine.
+
+```bash
+docker compose up --build
+```
+
+Then open `http://localhost:8000` for all features (including TFLite export). This command also starts the PostgreSQL container for the weight registry; data is stored in the named volume `citrus-db-data` and survives container rebuilds.
+
+> The database is an **optional** dependency: even if it fails to start, model loading, inference, dataset analysis and validation all work; only the "Weight registry" tab shows offline.
+
+### Option 2: local development
+
+Requires Node.js 20+ and Python 3.12+.
+
+Back end:
+
+```powershell
+cd ShowResultsWeb/backend
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+uvicorn main:app --reload --host 127.0.0.1 --port 8000
+```
+
+Front end (in another terminal):
+
+```bash
+cd ShowResultsWeb/frontend
+npm install
+npm run dev
+```
+
+The front-end dev server (`http://localhost:5173`) proxies `/api`, `/static` and `/samples` to the back end on port 8000.
+
+> In local development TFLite export shows as unavailable (LiteRT supports only Linux x86 / macOS); only ONNX export works. Use Docker for full functionality.
+>
+> Local development does **not** need PostgreSQL: without `DATABASE_URL`, the weight registry uses `ShowResultsWeb/backend/extracted_runs/registry.db` (SQLite) automatically.
+
+## Project structure
+
+```
+ShowResultsWeb/backend/          FastAPI back end
+  app/routers/                   API routes (sessions / datasets / exports / local_library / evaluations / reviews / reports / registry / devices / inference / metrics)
+  app/core/envelope.py           unified API response envelope and error contract
+  app/db/                        weight registry tables and connection layer (SQLAlchemy)
+  app/services/                  business logic (model management, dataset analysis, export/evaluation jobs, report generation, registry, device probing)
+  app/utils/                     read-only access to ZIPs and directories, YOLO run index, image cropping
+  tests/                         pytest unit tests
+ShowResultsWeb/frontend/         Vite + React front end
+  src/api/client.js              unified API client (unwraps envelopes, normalizes errors)
+  src/components/                tab components (sub-modules for dataset-analyzer / live-demo / metric-dashboard / system-specs / registry)
+  src/context/                   global state (Context + separate hooks)
+LocalLibrary/                    target of the local folder scan (filled by the user, not version-controlled)
+reports/                         results reports produced by validation (HTML, not version-controlled)
+docs/architecture.md             system architecture (module responsibilities, key design decisions, known limitations)
+e2e_tests/                       end-to-end tests (driven by real files in LocalLibrary/)
+.github/workflows/ci.yml         CI (back-end pytest on SQLite and on PostgreSQL; front-end build)
+```
+
+For module responsibilities, design decisions and technical details of every feature, see [docs/architecture.md](docs/architecture.md); if you develop with an AI agent (such as Claude Code), read [CLAUDE.md](CLAUDE.md) first (not included in this snapshot).
+
+## Tests
+
+The back end has a pytest suite covering ZIP safety, dataset parsing, export flows and more:
+
+```powershell
+cd ShowResultsWeb/backend
+pip install -r requirements-dev.txt
+pytest -v
+```
+
+The front end currently uses `npm run build` as a compile check (no automated test framework yet); CI covers both.
+
+End-to-end tests require the back end to be running and are driven by real files in `LocalLibrary/`, in 16 stages (API envelope contract, scan, tick-to-load, metrics, inference, dataset analysis, ONNX/TFLite export, validation, results report, per-image review, registry entry and hash matching, metric cross-check, ledger persistence, deletion safety):
+
+```bash
+python e2e_tests/e2e_local_library.py
+```
+
+When `LocalLibrary/` is empty the tests skip gracefully. Set `E2E_SKIP_TFLITE=1` to skip the TFLite export, which takes about 110 seconds.
+
+## Known limitations
+
+- **TFLite (LiteRT) export works only in Docker / Linux**: in local Windows development it shows as unavailable with the reason.
+- **COCO / Pascal VOC dataset parsing has not been validated on real material**: every dataset this project actually used is in YOLO format; these two formats are implemented from the specification only.
+- **SSDLite (`.pth`) models cannot be exported**: only the YOLO architecture converts to ONNX / TFLite.
+- **Local folder scan results are not persisted**: models and datasets from LocalLibrary exist only in memory and must be rescanned after a back-end restart (normally uploaded content is kept).
+- **Validation supports only the YOLO architecture**: `model.val()` is Ultralytics-specific; SSDLite would need a separate evaluation flow, so the UI shows it disabled with the reason.
+- **Micro-Accuracy is a threshold-dependent metric**: it comes from Ultralytics' confusion matrix with that package's default matching thresholds conf = 0.25 / IoU = 0.45 (the metric definition document says IoU ≥ 0.5; this gap is stored with every record and labelled in the UI). It cannot be read side by side with mAP, which integrates over all thresholds.
+- **The weight registry is never cleaned automatically**: deleting a model or an evaluation does not delete ledger content (that is its value); remove entries yourself from the "Weight registry" tab when needed.
+- **Uploaded dataset ZIPs cannot be used for evaluation**: the analysis never extracts them, and image bytes are released when the request ends. Use a local folder instead.
+- **No COCO-style size-bucket AP**: the relation between scale and performance is shown as "per-class AP × median box area" instead.
+- **Per-image review counts are not evaluation metrics**: they come from per-image greedy matching (same class, IoU ≥ 0.5) to find problem images, and cannot be compared directly with mAP, Precision or Recall.
+- **TFLite inference in per-image review works only in Docker**: an FP32 `.tflite` exported by this tool (end2end on) was verified side by side with the `.pt` and the boxes almost coincide; other export settings have not been tested.
+
+For the full list of known limitations and the technical background of each, see [docs/architecture.md](docs/architecture.md#12-已知限制).
+
+---
+
+<a id="zh-tw"></a>
+
+[English](#english) | **中文**
+
 # 柑橘病蟲害工具包 Citrus Pest and Disease Tools
 
 [![CI](https://github.com/DreamOver9183/Citrus_Pest_and_Disease_Tools/actions/workflows/ci.yml/badge.svg)](https://github.com/DreamOver9183/Citrus_Pest_and_Disease_Tools/actions/workflows/ci.yml)

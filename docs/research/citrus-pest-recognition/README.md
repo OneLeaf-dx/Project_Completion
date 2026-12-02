@@ -1,3 +1,191 @@
+<a id="english"></a>
+
+**English** | [中文](#zh-tw)
+
+# Plant pest and disease recognition (CSIE class 4A, class of 2026)
+
+## Overview
+
+The main body of the research report for the on-device citrus pest and disease recognition and offline RAG control-advice system. The scope of each chapter is defined in [`.agent/SPECIFICATION.md`](../.agent/SPECIFICATION.md) §2 (not included in this snapshot).
+
+The system follows an on-device, offline-first design with three main modules:
+
+- **Image recognition**: citrus leaf pest and disease detection models trained with the YOLO26 family (Nano / Nano-P2 / Large), quantized to TFLite FP16 and deployed to phones.
+- **RAG vector database**: local vector retrieval built on SQLite + FTS5 + sqlite-vec, with a Qwen2.5-0.5B GGUF small language model fine-tuned with LLaMA-Factory, generating control advice offline.
+- **Mobile app**: Android / iOS app developed in Flutter, integrating the two modules above.
+
+(These describe the design at the start of the project; the delivered app 1.0.0 uses YOLO26-nano-P2 TFLite fp32, N-gram retrieval over a 34-chunk knowledge base and a Qwen2.5-0.5B LoRA model in GGUF Q8_0. See the final report.)
+
+| Chapter | Content |
+| --- | --- |
+| [Mobile app development](#mobile-app-development) | Flutter project structure, requirements analysis, UML |
+| [Pest and disease detection model](#pest-and-disease-detection-model) | Training metrics reports, comparison of YOLO26 versions, v8/v5 comparison, v5.7 training evaluation and delivery, weekly reports |
+| [RAG vector database](#rag-vector-database) | Architecture, prompts, phone performance tests, SLM fine-tuning and training dataset |
+| [System testing and evaluation](#system-testing-and-evaluation) | TFLite benchmark reports of each model, export parameter and mobile latency sweeps, real-time recognition adoption thresholds (including high-end devices) |
+| [Performance metrics](#performance-metrics) | Definitions of performance metrics for the image recognition and RAG/SLM modules |
+| [Dataset analysis](#dataset-analysis) | Dataset statistics reports, annotation consistency measurement |
+| [Progress reports](#progress-reports) | Cross-module stage summaries: updates, status and next steps of each period |
+| [TAAI 2026](#taai-2026) | Revised Chinese version of the TAAI 2026 domestic paper (Word, LaTeX) and revision notes |
+| [References](#references) | Papers, open-source project references |
+
+## Mobile app development
+
+App requirements, UML, Flutter implementation and integration; the internal design of the model and RAG is not in this chapter.
+
+The project's user interface is deployed on mobile devices,
+
+using Flutter as the development framework for Android and iOS apps.
+
+[Requirements analysis](mobile_app/requirements_analysis.md)
+
+[UML](mobile_app/UML.md)
+
+[Flutter implementation and module integration](mobile_app/flutter_implementation.md)
+
+[OneLeaf app module split and release signing](mobile_app/module_split_and_signing.md)
+
+[OneLeaf app brand icon and two-column tablet layout](mobile_app/branding_and_tablet_layout.md)
+
+## Pest and disease detection model
+
+Training and version comparison of the detection model: hyperparameters, convergence curves, mAP / PR / confusion matrices. For dataset statistics see [Dataset analysis](#dataset-analysis).
+
+[Model training metrics report](detection_model/20260714_all_models_training_metrics.md)
+
+[Technical report on YOLO26n-P2 training for citrus pests and diseases](detection_model/20260729_yolo26n_p2_training_report.md)
+
+[Training evaluation report of YOLO26n-P2 (v8) for citrus pests and diseases](detection_model/yolo26n_p2_v8_training_report.md)
+
+[YOLO26 Nano P2 performance evaluation and comparison (v2 vs v3)](detection_model/yolo26n_p2_v2_vs_v3_comparison.md)
+
+[Training results comparison of v5 and v8 (YOLO26n_P2_Citrus_MuSGD_v5-2 vs YOLO26n_P2_Citrus_MuSGD_v8)](detection_model/yolo26n_p2_v5_vs_v8_comparison.md)
+
+[Weekly progress report on citrus pest and disease recognition (2026-08-25)](detection_model/20260825_weekly_report.md)
+
+[Weekly progress report on citrus pest and disease recognition (2026-09-07)](detection_model/20260907_weekly_report.md)
+
+[YOLO26-nano-P2 v13 training evaluation and delivery report](detection_model/20260913_yolo26n_p2_training_report.md)
+
+[Weekly progress report on citrus pest and disease recognition (2026-09-13)](detection_model/20260913_weekly_report.md)
+
+## RAG vector database
+
+A local-first vector database and RAG system for Android devices, supporting semantic search, knowledge base construction and offline use for leaf pest and disease recognition.
+
+The technologies are SQLite + FTS5 + sqlite-vec, with inference by a local language model (Qwen 2.5 0.5B GGUF) to give users pest and disease control advice.
+
+[Architecture](rag/architecture.md)
+
+[Prompts](rag/prompts.md)
+
+### SLM fine-tuning
+
+[Fine-tuning a citrus pest and disease Qwen2.5-0.5B model with LLaMA-Factory](rag/slm_finetuning_manual.md)
+
+[Pest and disease knowledge training dataset](rag/pest_knowledge_training_dataset.md)
+
+[Discussion of SLM generation metrics](rag/slm_generation_metrics.md)
+
+## System testing and evaluation
+
+All on-device measurements: TFLite benchmarks, mobile RAG/LLM measurements, RAGAs evaluation.
+
+[RAGAs evaluation experiment report for citrus pests and diseases](system_testing/citrus_rag_ragas_evaluation.md)
+
+[YOLO26-large FP16 TFLite on-device benchmark report](system_testing/yolo26l_fp16_benchmark.md)
+
+[YOLO26-nano FP16 TFLite on-device benchmark report](system_testing/yolo26n_fp16_benchmark.md)
+
+[YOLO26-nano+P2 FP16 TFLite on-device benchmark report](system_testing/yolo26n_p2_fp16_benchmark.md)
+
+[TFLite Mobile Benchmark performance report for all models](system_testing/all_models_tflite_benchmark.md)
+
+[YOLO26-nano-P2 export parameters and mobile latency sweep report](system_testing/yolo26n_p2_export_params_benchmark.md)
+
+[YOLO26-nano-P2 real-time recognition adoption threshold on-device test report](system_testing/yolo26n_p2_realtime_gate_benchmark.md)
+
+[YOLO26-nano-P2 real-time recognition threshold on Dimensity 8300](system_testing/yolo26n_p2_dimensity8300_benchmark.md)
+
+[YOLO26-nano-P2 real-time recognition threshold on Snapdragon 8 Gen 2](system_testing/yolo26n_p2_snapdragon8gen2_benchmark.md)
+
+[YOLO26-nano-P2 real-time recognition on three platforms: combined report](system_testing/yolo26n_p2_three_platforms_benchmark.md)
+
+[Mobile offline RAG and LLM performance report (complete 4-thread and 6-thread data)](system_testing/20260729_mobile_rag_benchmark.md)
+
+[Five-stage cumulative ablation study of on-device RAG for citrus pests and diseases](system_testing/20260924_citrus_rag_ablation_study.md)
+
+[Answer quality comparison of Qwen2.5-0.5B SFT v5 and SFT v6](system_testing/qwen25_05b_sft_v5_vs_v6_comparison.md)
+
+[Answer quality comparison of Qwen2.5-0.5B SFT v6 and the SFT v6.1 candidate](system_testing/qwen25_05b_sft_v6_vs_v61_comparison.md)
+
+[Multi-seed acceptance comparison of Qwen2.5-0.5B SFT v6 and SFT v6.1 Q8_0](system_testing/qwen25_05b_sft_v6_vs_v61_q8_comparison.md)
+
+[Interim evaluation of Qwen2.5-0.5B SFT v6.1 Q8_0 and RAG retrieval](system_testing/qwen25_05b_sft_v61_q8_benchmark.md)
+
+[Answer quality comparison of Qwen2.5-0.5B SFT v6.1 and fine-tuned Gemma 3 1B / Gemma 4 E2B](system_testing/qwen25_05b_sft_v61_vs_gemma_sft_comparison.md)
+
+[Gemma 3 1B / Gemma 4 E2B urgent additional test results (Word)](system_testing/20261009_gemma_sft_emergency_test.docx), [PDF](system_testing/20261009_gemma_sft_emergency_test.pdf)
+
+[On-device test of installing the OneLeaf APK bundled with Qwen2.5-0.5B SFT v6.1 Q8_0 and copying it on first launch](system_testing/qwen25_05b_sft_v61_q8_bundled_apk_benchmark.md)
+
+[Qwen2.5-0.5B SFT v6.1 Q8_0 follow-up questions: no memory vs last turn](system_testing/qwen25_05b_sft_v61_q8_no_memory_vs_last_turn_comparison.md)
+
+[Pre-delivery regression test of OneLeaf app 1.0.0 (Qwen2.5-0.5B SFT v6.1 Q8_0)](system_testing/qwen25_05b_sft_v61_q8_app_v1_regression_benchmark.md)
+
+[Regression test of OneLeaf app 1.0.0 (Qwen2.5-0.5B SFT v6.1 Q8_0) on a Snapdragon 662 phone](system_testing/qwen25_05b_sft_v61_q8_app_v1_snapdragon662_benchmark.md)
+
+[Answer quality comparison of Qwen2.5-0.5B SFT v6.1 Q8_0 and Gemma 4 E2B Q4_K_M on a Dimensity 8300 tablet](system_testing/qwen25_05b_sft_v61_q8_vs_gemma4_e2b_q4_dimensity8300_comparison.md)
+
+## Performance metrics
+
+Only the definitions of the performance metrics: name, formula, unit, evaluation method. For measured values see [System testing and evaluation](#system-testing-and-evaluation).
+
+[Performance metric definitions and evaluation methods](metrics/metric_definitions_and_methods.md)
+
+## Dataset analysis
+
+Size, class distribution, train/valid/test split, augmentation and annotation quality statistics of the datasets.
+
+[Datasets_YOLO26_v2 comprehensive statistics and analysis](dataset_analysis/yolo26_v2_dataset_stats.md)
+
+[Datasets_YOLO26_v5 statistics and engineering conventions](dataset_analysis/yolo26_v5_dataset_stats.md)
+
+[Datasets_YOLO26_v5.7 statistics and annotation consistency](dataset_analysis/yolo26_v5-7_dataset_stats.md)
+
+## Progress reports
+
+Cross-module stage summaries: updates, status and next steps of each work stream over a period. Only conclusions are quoted; the full data stays in each chapter's original reports.
+
+[OneLeaf progress report (2026-10-14): LLM, RAG and app](progress_reports/20261014_weekly_report.md)
+
+[OneLeaf progress report (2026-10-18): app 0.9.5 to 1.0.0 delivery](progress_reports/20261018_weekly_report.md)
+
+## TAAI 2026
+
+The submitted manuscript and revision notes of the TAAI 2026 domestic paper; the data cited in the paper stays in each chapter's original reports and is only quoted here.
+
+[Revision notes of the TAAI 2026 domestic paper (Chinese version)](TAAI2026/paper_revision_notes.md)
+
+[Revised Chinese manuscript (Word)](TAAI2026/taai2026-domestic-full-paper.docx)
+
+[Revised Chinese manuscript, LaTeX source](TAAI2026/taai2026-domestic-full-paper.tex)
+
+## References
+
+External papers and open-source project references; the project's own outputs are not here.
+
+[Literature review](references/literature_review.md)
+
+[Open-source project references](references/open_source_references.md)
+
+[One-stop platform service application plan (PDF)](references/%E4%B8%80%E7%AB%99%E5%BC%8F%E5%B9%B3%E8%87%BA%E6%9C%8D%E5%8B%99%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83.pdf)
+
+---
+
+<a id="zh-tw"></a>
+
+[English](#english) | **中文**
+
 # 植物病蟲害辨識 (115資工四A)
 
 ## 總覽
@@ -173,4 +361,3 @@ TAAI 2026 國內論文的投稿稿件與修訂說明；論文引用的數據留�
 [開源專案參考](references/open_source_references.md)
 
 [一站式平臺服務應用規劃.pdf](references/%E4%B8%80%E7%AB%99%E5%BC%8F%E5%B9%B3%E8%87%BA%E6%9C%8D%E5%8B%99%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83.pdf)
-

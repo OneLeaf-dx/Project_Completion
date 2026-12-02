@@ -1,3 +1,134 @@
+<a id="english"></a>
+
+**English** | [中文](#zh-tw)
+
+# Benchmark — on-phone TFLite inference performance
+
+Measures the inference latency of `.tflite` models on physical Android devices, to answer a question this project had
+**no way of answering** until now: does the model actually run on a phone?
+
+**Deployment target: 30 FPS ±5, i.e. 28.6–40 ms per frame.**
+
+---
+
+## 0. Where this comes from
+
+Merged from [`DreamOver9183/TFLite_Benchmark_skills`](https://github.com/DreamOver9183/TFLite_Benchmark_skills),
+upstream commit `694b95f` (2026-07-21).
+
+**Not a submodule**: the files were copied in as ordinary files, as requested ("keep it in the same repo from now on").
+Later upstream updates have to be compared and merged by hand.
+
+### What changed in the merge
+
+| Upstream | This project | Reason |
+| --- | --- | --- |
+| `tools/` | **`Benchmark/platform-tools/`** | The project root already has `tools/` (19 Python scripts); **the names would collide** |
+| `.agents/skills/tflite_mobile_benchmark/` | **`.claude/skills/tflite_mobile_benchmark/`** | Claude Code loads skills only from `.claude/skills/` |
+| `.agents/AGENTS.md` | **`Benchmark/AGENTS.md`** | `.agents/` is in this project's `.gitignore` |
+| Working root = benchmark repo root | **Project root** | One repo has only one root |
+
+> These paths were rewritten in **115 places** across the skill and documents.
+> If you still see `.\tools\adb.exe` anywhere, it was missed — **in this project it points to the wrong directory**.
+
+`.gitignore` also has a whitelist for this (`.claude/*` + `!.claude/skills/`);
+the comment is there, read it before changing anything.
+
+(In the close-out snapshot, the agent files — `.claude/skills/` and `Benchmark/AGENTS.md` — are not included.)
+
+---
+
+## 1. Layout
+
+```
+Benchmark/
+├── README.md                    ← this document
+├── AGENTS.md                    ← agent boundaries (three tiers)
+├── Benchmark_process.md         ← manual procedure (PowerShell / CMD versions)
+├── platform-tools/              ← ADB toolkit, version-controlled, usable right after clone
+│   ├── adb.exe
+│   └── android_aarch64_benchmark_model.apk
+├── export/                      ← Docker export pipeline .pt → .tflite (added by this project)
+├── Model/                       ← .tflite files to test (*.tflite is gitignored)
+└── report/                      ← measurement reports
+    └── report_sample.md         ← format template (read-only)
+```
+
+The skill itself is in `.claude/skills/tflite_mobile_benchmark/`; saying
+"run the benchmark" or "measure FPS" to Claude Code triggers it.
+
+---
+
+## 2. Pre-checks
+
+```bash
+./Benchmark/platform-tools/adb.exe devices -l
+```
+
+| Output | Meaning | What to do |
+| --- | --- | --- |
+| `<id> device` | Ready to start | — |
+| `<id> unauthorized` | The phone has not accepted USB debugging | **Tap "Allow" on the phone screen and tick "Always allow"** |
+| `<id> offline` | Connection problem | Unplug and replug USB |
+| Header line only | No device detected | Make sure USB is in "file transfer" mode and USB debugging is on in developer options |
+
+The authorization dialog appears only on an **unlocked** phone screen. After authorizing, run the command again to confirm it shows `device`.
+
+---
+
+## 3. This project's measurement protocol (differs from the upstream default)
+
+The upstream skill measures **CPU only** by default. This project measures **two settings per model**, because the two numbers answer different questions:
+
+| Setting | Parameters | What it answers |
+| --- | --- | --- |
+| **CPU-only 4T** | `--num_threads=4 --use_gpu=false --use_nnapi=false` | **Floor FPS.** Decision thresholds use this one, because it does not depend on any device-specific accelerator |
+| **Delegate** | `--use_gpu=true` or `--use_nnapi=true` | **Deployment FPS.** The "node replacement ratio" is recorded as well |
+
+Both use `--num_runs=25`.
+
+> **Check the node replacement ratio; do not assume it.** YOLO26 is `end2end=True` (NMS-free) and its detection head contains topk.
+> If such operators are not supported by the delegate, the whole segment falls back to the CPU — delegate FPS **can be worse than pure CPU**.
+> This is a fact to be measured, not something that can be inferred.
+
+Log parsing and the report format follow the upstream rules; see
+[`.claude/skills/tflite_mobile_benchmark/references/log_parsing_guide.md`](../.claude/skills/tflite_mobile_benchmark/references/log_parsing_guide.md).
+
+---
+
+## 4. Where the models come from
+
+`Model/` starts empty. This project's `.pt` weights must first be converted to `.tflite`:
+
+see [`export/README.md`](export/README.md).
+
+**Short version**: conversion fails on Windows (ultralytics' litert export has the platform check
+`assert MACOS or (LINUX and not ARM64)`), so it runs in a
+`linux/amd64` Docker image. **Do not take the ONNX → saved_model route**;
+the reasons are in the comments of `export/requirements.txt`.
+
+---
+
+## 5. Known limitations
+
+- Only **AArch64 (ARM64)** Android devices are supported
+- Measurements are affected by device temperature and background apps. When several models are measured in a row, later ones are usually slower;
+  models to be compared should be **re-run interleaved** rather than one after another
+- Large models (>50 MB) take more than 60 seconds to give a result
+
+---
+
+## 6. Original upstream documentation
+
+`README_upstream.md` keeps the original upstream README. **Its paths are wrong for this project**;
+it is kept only to trace the source. For daily use, always follow this document.
+
+---
+
+<a id="zh-tw"></a>
+
+[English](#english) | **中文**
+
 # Benchmark — 手機端 TFLite 推論效能量測
 
 在實體 Android 裝置上量測 `.tflite` 模型的推論延遲，用來回答一個本專案到目前為止

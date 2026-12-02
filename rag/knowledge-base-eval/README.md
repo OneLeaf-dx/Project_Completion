@@ -1,4 +1,167 @@
-﻿# 🍊 柑橘病蟲害邊緣端純離線 RAG 智慧診斷系統
+<a id="english"></a>
+
+**English** | [中文](#zh-tw)
+
+# 🍊 Offline edge RAG diagnosis system for citrus pests and diseases
+> **Citrus Edge RAG: Offline Diagnostic SLM with Academic RAGAS Evaluation**
+
+This project addresses real-time diagnosis of citrus pests and diseases in rural Taiwanese orchards where the network is unreliable. It combines **an on-device small language model fine-tuned from Qwen2.5-0.5B (SFT v5)**, **a hierarchical fine-grained knowledge base of 33 chunks** and **an academic NLI-CoT judge evaluation protocol (Ollama and Claude API back ends)**, and runs fully offline with millisecond-level retrieval on a physical phone (Samsung Galaxy A33 5G) and on a PC.
+
+(This is an intermediate stage of the project: the delivered app uses SFT v6.1 and a 34-chunk knowledge base; see the top-level README and the final report.)
+
+---
+
+## 📊 Evaluation highlights (40-question exam, measured on two platforms)
+
+The fine-tuned model `citrus-slm-v5-q4_k_m.gguf` was evaluated against an academic benchmark on **the phone** and **the PC** (with `qwen2.5:7b` as the judge):
+
+| Dimension | Metric | Phone (Samsung A33, CPU) | PC (local, GPU) | Notes and cross-platform analysis |
+| :--- | :--- | :---: | :---: | :--- |
+| **Quality** | **Faithfulness** | **77.30%** | **80.38%** | Close (+3.08%); semantic facts highly consistent |
+| **Retrieval** | **Context Precision** | **97.22%** | **97.22%** | Identical (35/36 questions have the chunk at Top-1) |
+| **Retrieval** | **Context Recall** | **82.04%** | **82.04%** | Identical (key symptom and pesticide chunks hit precisely) |
+| **Safety** | **Boundary Defense** | **100.0%** (4/4 refused) | **25.0%** (1/4 refused) | The phone has an edge guardrail that intercepts |
+| **Performance** | **Time to first token (TTFT)** | **9,688.4 ms** (~9.7 s) | **15.3 ms** (~0.015 s) | PC GPU prefill is **633×** faster |
+| **Performance** | **Decoding rate (TPS)** | **8.02 tok/s** | **308.66 tok/s** | PC GPU decoding is **38.5×** faster |
+| **Performance** | **Retrieval latency** | **1.6 ms** | **0.1 ms** | Both respond within milliseconds |
+
+---
+
+## 📂 Directory structure
+
+```text
+citrus-ragas-eval/
+├── .env                             # 🌟 single settings file for constants and keys (auto-loaded)
+├── .env.example                     # example settings (copy to .env)
+├── requirements.txt                 # lightweight dependency list
+│
+├── data/                            # agricultural knowledge base and test data
+│   ├── knowledge/                   # 33 atomic chunks (citrus_hierarchical_kb.json) and sources
+│   ├── metadata/                    # pest-disease relation matrix (pest_disease_matrix.json)
+│   ├── disease_presets.json         # quick openers and Q&A chips for 8 pests and diseases
+│   ├── golden_exam_40.json          # 40-question evaluation exam (with expert golden answers)
+│   └── dataset_unsloth/             # SFT v5 fine-tuning dataset (sft_v5_messages.jsonl)
+│
+├── scripts/                         # main code
+│   ├── env_loader.py                # 🌟 loads .env constants and keys (no extra dependencies)
+│   ├── server.py                    # grading judge server (Ollama and Claude API back ends)
+│   ├── ragas_evaluator.py           # academic two-stage NLI CoT judge engine (Claude / Ollama)
+│   ├── regrade_academic_nli.py      # grading script for the 40-question exam (--provider claude/ollama)
+│   ├── run_local_slm.py             # 🌟 local SLM chat and HTTP service on the PC (port 8080)
+│   ├── run_pc_benchmark_40q.py      # 🌟 automatic 40-question inference and benchmark on the PC
+│   ├── train_unsloth_v2.py          # LoRA fine-tuning main program (Unsloth QLoRA)
+│   ├── build_sft_v5_dataset.py      # SFT v5 dataset builder
+│   ├── build_presentation_html.py   # oral presentation generator
+│   └── output_grades/               # 40-question score sheets (latest phone and PC JSON)
+│
+├── docs/                            # academic documents and presentation
+│   ├── project_presentation.html    # [main] complete interactive presentation (open in a browser)
+│   ├── academic_ragas_evaluation_methodology.md # evaluation methodology
+│   └── retrieval_verification_report.md        # 100% retrieval chunk verification report
+│
+└── models/                          # model configuration
+    ├── Modelfile                    # Ollama model definition
+    └── README.md                    # 🌟 cloud download link and PC deployment guide
+```
+
+---
+
+## 🚀 Quick start
+
+### 1. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 2. Set the environment variables (.env)
+The project uses a single `.env` file; every program (`server.py`, `ragas_evaluator.py`, `run_local_slm.py`, etc.) loads it automatically:
+```bash
+# If there is no .env, copy the example:
+cp .env.example .env
+```
+Main settings:
+* `JUDGE_PROVIDER`: judge engine, `ollama` (default, free) or `claude` (Anthropic API)
+* `ANTHROPIC_API_KEY`: fill in `sk-ant-api03-...` when using the Claude API
+* `SLM_MODEL_NAME`: fine-tuned model name (default `citrus-slm-v5`)
+* `OLLAMA_URL`: local Ollama server URL (default `http://127.0.0.1:11434`)
+* `SERVER_PORT`: grading server port (default `8000`)
+* `SLM_SERVER_PORT`: local SLM test HTTP port (default `8080`)
+
+---
+
+## 🤖 Model weights and running on a PC
+
+### Step A: download the fine-tuned weights (Google Drive link)
+Because of GitHub's 100 MB file limit, download the fine-tuned model weights (~398 MB) from Google Drive:
+
+🔗 **[Download `citrus-slm-v5-q4_k_m.gguf` from Google Drive](https://drive.google.com/drive/folders/1YtfOImwLVWDfHta9cebDKEKX7XfnNv4M)**
+
+Then place it in the project's `models/` directory:
+```text
+models/
+└── citrus-slm-v5-q4_k_m.gguf
+```
+
+### Step B: create the Ollama model
+```bash
+ollama create citrus-slm-v5 -f models/Modelfile
+```
+
+### Step C: start the local test service on the PC (two modes)
+```bash
+# Mode 1: interactive Q&A in the terminal (retrieves from the 33 chunks first, then the fine-tuned SLM answers)
+python scripts/run_local_slm.py
+
+# Mode 2: local HTTP API server (port 8080, for external front ends or scripts)
+python scripts/run_local_slm.py --serve
+```
+
+### Step D: reproduce the 40-question PC evaluation in one command
+```bash
+python scripts/run_pc_benchmark_40q.py
+```
+
+---
+
+## ⚖️ Judge configuration: Ollama vs Claude API
+
+The project can switch freely between **free local Ollama** and **the commercial Claude API**:
+
+### Option 1: local Ollama (default qwen2.5:7b, zero cost, fully private)
+Set `JUDGE_PROVIDER=ollama` in `.env` and start the grading server:
+```bash
+ollama run qwen2.5:7b
+python scripts/server.py
+```
+
+### Option 2: Claude API as the judge (claude-3-5-sonnet or claude-3-5-haiku)
+Fill in `.env`:
+```ini
+JUDGE_PROVIDER=claude
+ANTHROPIC_API_KEY=sk-ant-api03-...
+CLAUDE_MODEL=claude-3-5-sonnet-20241022
+```
+Then start the grading server or grade the exam directly:
+```bash
+# Start the grading server (receives exams from the phone for grading)
+python scripts/server.py
+
+# Or grade the 40-question exam directly
+python scripts/regrade_academic_nli.py
+```
+
+---
+
+## 👥 Contributions and citation
+The evaluation logic follows the RAGAS, FActScore and G-Eval methods; see `docs/academic_ragas_evaluation_methodology.md` for the full methodology.
+
+---
+
+<a id="zh-tw"></a>
+
+[English](#english) | **中文**
+
+# 🍊 柑橘病蟲害邊緣端純離線 RAG 智慧診斷系統
 > **Citrus Edge RAG: Offline Diagnostic SLM with Academic RAGAS Evaluation**
 
 本專案致力於解決台灣果園偏鄉網路不穩環境下的柑橘病蟲害即時診斷痛點。整合 **Qwen2.5-0.5B 端側小語言模型微調 (SFT v5)**、**33 筆階層式細粒度切片知識庫** 與 **學術級 NLI-CoT 裁判評估協議 (支援 Ollama 與 Claude API 雙後端)**，在實體手機端 (Samsung Galaxy A33 5G) 與電腦端皆可純離線毫秒級運行。
@@ -148,4 +311,3 @@ python scripts/regrade_academic_nli.py
 
 ## 👥 貢獻與學術引用
 本專案評估邏輯遵循 RAGAS, FActScore 及 G-Eval 學術規範，詳細方法論請參見 `docs/academic_ragas_evaluation_methodology.md`。
-

@@ -1,3 +1,281 @@
+<a id="english"></a>
+
+**English** | [中文](#zh-tw)
+
+# OneLeaf: pest and disease detection model
+
+Detects nine citrus leaf pests and diseases with **YOLO26-n-P2**, targeting phones and edge devices.
+This part is the **image recognition line** of the OneLeaf project: training, evaluation and deployment measurement.
+
+| Other parts of this project | |
+| --- | --- |
+| **Public research report** | [`OneLeaf-dx/report`](https://github.com/OneLeaf-dx/report): 27 documents in seven chapters, including RAG / SLM and the mobile app |
+| **Organization home** | [`OneLeaf-dx`](https://github.com/OneLeaf-dx) |
+
+> This repository was originally under a personal account; on 2026-09-10 it moved to the organization and was renamed `detection`.
+> The old URL redirects automatically, but update your local remote:
+> `git remote set-url origin https://github.com/OneLeaf-dx/detection.git`
+
+| | |
+| --- | --- |
+| **Classes** | Nine: oily spot · canker · sooty mold · black spot · scale insects · citrus leaf miner · thrips · aphids · thrips damage |
+| **Architecture** | Official `yolo26-p2` (`end2end=True`, `reg_max=1`, NMS-free), with no custom changes |
+| **Environment** | `.venv` (Python) + **`ultralytics==8.4.121` pinned** |
+| **Training** | Kaggle GPU (notebooks); building, acceptance and diagnosis on a local CPU |
+
+> **Why the version is pinned**: every number since v9 was obtained on 8.4.121; changing versions would lose comparability.
+
+---
+
+## Where things stand
+
+**The project has converged. The delivered weights are v5.7.**
+
+| Version | Dataset | Status | test mAP50 / mAP50-95 |
+| --- | --- | --- | --- |
+| **v5.7** | **v5.7 (9 classes)** | **Delivered weights** (`last.pt`) | **0.861 / 0.641**　⚠ see the note on comparability below |
+| v5.7 ext | v5.7_ext (9 classes) | Criterion not met → external images do not help, **not delivered** | 0.865 / 0.650 |
+| v11.5 | v5.6 (9 classes) | Previous delivery baseline. Nine-class ±2SE ≤ 0.10 achieved | 0.810 / 0.607 (`last.pt`) |
+| v12s | v5.6 (9 classes) | Criterion not met → capacity is not the bottleneck | 0.813 / 0.618 (`last.pt`) |
+| v11 | v5.6 (9 classes) | `patience=30`; valid cannot be pooled | 0.822 / 0.613 |
+| v10 | v5.5 (9 classes) | Main finding: the evaluation sets were too small | 0.809 / 0.606 |
+| v9 / A0 | v5r (8 classes) | **Numbers void** (44.5% / 47.5% of the v5r evaluation sets were in v5's train) | 0.891 / 0.678 |
+
+> ⚠ **`0.861` must not be compared with `0.810`.** v5.7 changed only one thing: the box definition of
+> `Thrips_Damage` became "one box per leaf", making the median box area **1.36×**; AP50 counts a hit at
+> IoU ≥ 0.5, so larger boxes pass more easily. Almost all of the +0.05 comes from this one class.
+> **The mean of the eight classes whose annotation did not change went from 0.85268 to 0.85082 (−0.002), i.e. no change.**
+> Always use the eight-class mean for cross-version comparison. See
+> [docs/v5.7_report_delivery_and_limitations.md](docs/v5.7_report_delivery_and_limitations.md) §2.
+
+**The reason for switching to v5.7 is not a better model but numbers that finally explain something.** The `Thrips_Damage`
+boxes in v5.6 contradicted each other (median IoU between two annotators only 0.746), so that class's AP measured annotation noise;
+v5.7 redrew the boxes following a written convention validated at **0.899**, so the per-class numbers hold.
+As a side effect, the valid/test contradiction present since v9, which did not shrink in three rounds as the evaluation sets grew
+(0.285 → 0.190 → 0.202), **was resolved at once** (−0.202 → +0.121, threshold 0.165).
+
+### All four directions converged
+
+| Direction | Conclusion | Basis |
+| --- | --- | --- |
+| **Model** | Four rounds in a row, eleven changes, none effective | v9: none of six arms beyond 2σ; v12s: 3.84× parameters bought only +0.003 |
+| **Training protocol** | **Effective**, but it fixes "the accuracy you can report" | `patience=0` + `last.pt` cut ±2SE from 0.140 to 0.099 |
+| **Deployment** | **Real-time recognition not adopted**; the app does photo recognition only | All five candidates passed latency, none passed accuracy (best 0.709 / threshold 0.764) |
+| **Data** | External images do not help; re-annotation **helped but only removed a false problem** | ext +0.021 / threshold 0.04; eight-class mean −0.002 after re-annotation |
+
+**Without taking new photos, the engineering options are exhausted.** Both "effective" items made the numbers trustworthy;
+neither made the model better. The criterion and measured numbers of each are in
+**[docs/general_reference_rejected_directions.md](docs/general_reference_rejected_directions.md)**.
+
+Only two grounded next steps remain: measure the box consistency of `Scale_Insect` (it is now the weakest class,
+pooled 0.632, and its valid/test gap jumps from 0.04 to 0.17 on the same data), or take more in-domain photos.
+
+> **Training protocol**: always `patience=0` + fixed epochs + report `last.pt`.
+> In v11.5 the gap between `best.pt` and `last.pt` was ≤ 0.004 with no consistent direction,
+> so using `last.pt` costs nothing and lets valid be legitimately pooled with test.
+>
+> **The per-class noise floor is ±0.04**, and the run-to-run range of overall mAP50 is **0.021**.
+> Differences smaller than these are never interpreted.
+
+---
+
+## Layout
+
+```
+.
+├── README.md            ← you are here
+├── AGENTS.md            rules for AI agents: red lines, training protocol, criteria, what to run before finishing
+├── .claude/skills/      benchmark skill (the only thing under `.claude/` in version control)
+├── docs/                all documents; index in docs/README.md
+│   └── archive/         outdated but still useful documents (with archiving reasons)
+├── tools/               scripts for building / acceptance / diagnosis / annotation workflow
+├── Benchmark/           on-phone TFLite latency measurement (deployment target 30 FPS ±5)
+│   ├── platform-tools/  ADB and benchmark APK (in version control, usable after clone)
+│   ├── export/          Docker export pipeline .pt → .tflite
+│   ├── Model/           .tflite files to measure (*.tflite not in version control)
+│   └── report/          measurement reports
+├── Train Code/          training notebooks of each version and their outputs
+│   ├── yolo26-p2.yaml   snapshot of the official architecture (training actually reads the installed ultralytics)
+│   ├── v9/              six-arm ablation and long run; numbers void (v5r evaluation sets leaked)
+│   ├── v10/             first training on v5.5
+│   ├── v11/             first training on v5.6 (patience=30, evaluation accuracy not reportable)
+│   ├── v11.5/           **current baseline**: patience=0 + 70 epochs, ±2SE target met
+│   └── v12s/            larger-model experiment (yolo26**s**-p2), **done; capacity is not the bottleneck**
+│       Every version is `train_<version>.ipynb` + `Train_output/`; the latter holds the zip downloaded
+│       from Kaggle (not in version control) and the extracted `extracted/`; only weights, hyperparameters
+│       and evaluation data are in version control
+├── Train Records/       training outputs of the v8 era (archived; numbers not comparable with current ones)
+├── _History/            archive of June–July 2026 (5 zips, 27.6 GB, not in version control; only the index is)
+└── Datasets/            not in version control, about 54 GB. Split by **processing stage** into three layers:
+    ├── 1_原始影像/        (raw images) annotated source images, not yet split or augmented
+    │   ├── v5r/ v5.5/ v5.6/      each {Diseases, Healthy, Pests}
+    │   ├── _人工標註待辦/          (annotation to-do) work packages for teammates, merged above when returned
+    │   └── _外部資料集/            (external datasets) public datasets cited in papers (none annotated)
+    ├── 2_處理與切分/      (processed and split) split + augmented, ready for YOLO
+    │   └── v5/ v5r/ v5.5/ v5.6/  each {train, valid, test} + data.yaml
+    └── 3_最終輸出/        (final output) packed archives for Kaggle upload or delivery
+```
+
+(In this close-out snapshot, `AGENTS.md`, `.claude/`, `Datasets/` and the `_History/` zips are not included; the dataset is in restricted Google Drive.)
+
+**Why split by stage rather than by version**: the three layers are three life stages of the data,
+and **only the first layer cannot be regenerated**: the second can be rebuilt from the first by the build scripts,
+and the third can be packed from the second. Splitting by stage shows at a glance "what cannot be recovered if lost".
+
+**`Datasets/` is not in version control** (excluded by `.gitignore`) because it is tens of GB.
+Paths are defined in one place, `tools/dataset_paths.py`, and **every script takes them from there**;
+previously nine scripts each hard-coded paths, so moving a folder meant changing nine places.
+
+---
+
+### `docs/`: where to start reading
+
+| What you want to know | Read this |
+| --- | --- |
+| **Project status and next steps** | [v5.6_plan_data_enhancement_without_new_photos.md](docs/v5.6_plan_data_enhancement_without_new_photos.md) |
+| **Latest training results** | [v12s_results_model_capacity.md](docs/v12s_results_model_capacity.md) |
+| **An oral / face-to-face report** | [v12.1_report_oral_presentation.md](docs/v12.1_report_oral_presentation.md) (short version, about 8 minutes, with prepared answers) |
+| Evidence or archived records | [v12.1_report_weekly_progress.md](docs/v12.1_report_weekly_progress.md) (detailed version; **§0 is the whole-project inventory**) |
+| **Historical numbers / whether they can be compared** | [general_reference_training_and_dataset_history.md](docs/general_reference_training_and_dataset_history.md) |
+| **All results and lessons before v10** | [v9_report_technical_summary_before_v10.md](docs/v9_report_technical_summary_before_v10.md) (merged from seven archived documents) |
+| Before touching the dataset | [v5.6_results_dataset_analysis_and_acceptance.md](docs/v5.6_results_dataset_analysis_and_acceptance.md) |
+| Handing out annotation work | [v5.6_notes_manual_annotation_requirements.md](docs/v5.6_notes_manual_annotation_requirements.md) |
+| Formulas for a report | [general_reference_metrics_and_formulas.md](docs/general_reference_metrics_and_formulas.md) |
+
+The full list and naming rules are in **[docs/README.md](docs/README.md)**.
+File names follow `{scope}_{type}_{topic}.md`, with no date (the date is in the header of the content).
+
+---
+
+### `Benchmark/`: deployment latency measurement
+
+Up to v11.5 this project could only measure **accuracy**. `Benchmark/` adds the other half:
+how fast the model actually runs on a phone. **Deployment target 30 FPS ±5, i.e. 28.6–40 ms per image.**
+
+Merged from [`DreamOver9183/TFLite_Benchmark_skills`](https://github.com/DreamOver9183/TFLite_Benchmark_skills)
+(upstream `694b95f`), **not as a submodule**. During the merge the upstream `tools/` was renamed to
+`platform-tools/`: this project's root already has a `tools/`, and the name clash would point the skill to the wrong place.
+
+| What you want to do | Look here |
+| --- | --- |
+| Overall flow and this project's additional rules | [Benchmark/README.md](Benchmark/README.md) |
+| Convert `.pt` to `.tflite` | [Benchmark/export/README.md](Benchmark/export/README.md) |
+| Run one measurement by hand | [Benchmark/Benchmark_process.md](Benchmark/Benchmark_process.md) |
+| The agent's boundaries | [Benchmark/AGENTS.md](Benchmark/AGENTS.md) |
+
+The skill itself is in `.claude/skills/tflite_mobile_benchmark/` (saying "run the benchmark" to Claude Code
+triggers it). It is the **only** thing under `.claude/` in version control,
+let through by a negated rule in `.gitignore`.
+
+---
+
+### `tools/`: grouped by purpose
+
+**Building datasets**
+
+| File | Purpose |
+| --- | --- |
+| `dataset_paths.py` | **Single source of truth for the `Datasets/` layout.** To move folders, change only this file |
+| `build_dataset_v5_6.py` | **Current version.** Nested split (v5.6 eval ⊇ v5.5 eval) + per-class augmentation profiles + `--arm` + provenance |
+| `aug_profiles.py` | Single source of truth for per-class augmentation settings, with three hard constraints |
+| `build_dataset_v5_5.py` · `build_dataset_v5r.py` | The two previous versions, **left unchanged for reproducibility** |
+
+**Acceptance**
+
+| File | Purpose |
+| --- | --- |
+| `verify_dataset_v5_6.py` | Eight gates: structure / leakage / synthetic sources / evaluation sets / augmentation quality / distribution shift / reproducibility |
+| `verify_dataset_v5r.py` | Pairing, class ids, coordinates, bit-level leakage (called by the script above) |
+| `check_dataset_leakage.py` | Near-duplicate image leakage across splits (dHash; duplicates that bit-level checks miss) |
+| `analyze_dataset.py` | Composition, box size quantiles, distribution shift, augmentation ratios |
+
+**Diagnosis and evaluation**
+
+| File | Purpose |
+| --- | --- |
+| `diag_localization.py` | Sub-domain stratified AP, residual decomposition, size bands, bootstrap (about 12 minutes on CPU) |
+| `final_eval.py` | Final valid/test evaluation locally (about 6 minutes on CPU) |
+| `compare_arms.py` | Compares ablation results, applying the 2σ criterion automatically |
+| `quantify_leak_impact.py` | Quantifies the effect of leakage on stratified metrics as a "leaked vs clean" comparison |
+
+**Deployment**
+
+| File | Purpose |
+| --- | --- |
+| `export_tflite.py` | Four-axis sweep of `.pt` → `.tflite` (quantization × resolution × end2end × max_det), with per-box comparison and full mAP. **Runs only inside the `Benchmark/export/` container**: ultralytics' LiteRT export is blocked by a platform assertion on Windows |
+| `judge_deploy_stoploss.py` | Adoption threshold for real-time recognition = stop-loss criterion of the deployment line ([v12.2 plan](docs/v12.2_plan_deployment_stop_loss_criteria.md)), **thresholds hard-coded in the program**. Reads accuracy from the export report and latency from the JSON of `run_mobile_benchmark.py` (the only entry point that reruns interleaved and takes the minimum), and judges pass/fail, second-stage admission and deadline automatically |
+
+**Manual annotation workflow**
+
+| File | Purpose |
+| --- | --- |
+| `prepare_manual_packages.py` | Produces images to annotate (with dHash de-duplication and even sampling) |
+| `make_annotation_guide.py` | Renders positive / negative example comparisons from existing annotations |
+| `check_annotation_return.py` | **Receiving side**: format pre-check + formal acceptance + merge back into the source tree (class id remapping) |
+| `score_annotation_agreement.py` | Two-annotator agreement (greedy matching + median IoU) |
+| `prelabel_assist.py` | The mechanical part of package B's "AI pre-labels → single-person review": coordinate grid images, grid coordinates written as YOLO, check mosaics, pre-review seeding, post-review comparison (which files were not touched) |
+
+**Superseded by `Benchmark/`**
+
+| File | Why kept |
+| --- | --- |
+| `run_mobile_benchmark.py` · `export_other_formats.py` | Old entry points for phone latency measurement and other export formats. The current flow goes through `Benchmark/` (see the Benchmark section above) |
+
+**Rejected after testing, kept as a record**
+
+| File | Why kept |
+| --- | --- |
+| `copy_paste_clm.py` | Image splicing **rejected after testing**; the file header records the full failure analysis, reusable if contour annotations ever exist |
+| `dedupe_leaked_train_images.py` | Replaced by v5.5's "move whole near-duplicate groups into train, delete no images" |
+
+---
+
+## Common commands
+
+Always run from the project root.
+
+```bash
+.venv/Scripts/python.exe tools/build_dataset_v5_6.py --dry-run
+```
+
+```bash
+.venv/Scripts/python.exe tools/build_dataset_v5_6.py
+```
+
+```bash
+.venv/Scripts/python.exe tools/verify_dataset_v5_6.py
+```
+
+```bash
+.venv/Scripts/python.exe tools/analyze_dataset.py Datasets/2_處理與切分/v5.6
+```
+
+`--dry-run` first prints the split numbers, nesting compatibility and prediction error: **if the numbers do not match, do not write files**.
+It is done only when all eight gates are green; any red gate means fixing the script and rebuilding. **Manual edits to the data are not accepted.**
+
+---
+
+## Three project-level rules
+
+The full operating rules (red lines, directory responsibilities, finishing gates, two easy pitfalls) are in **[AGENTS.md](AGENTS.md)** (not included in this snapshot).
+
+1. **Historical v8 numbers are not comparable with current ones at all.** Not only is the yardstick different: 44.5% of v5r's valid
+   and 47.5% of its test images were in v5's train, so **no clean evaluation set for v8 exists**.
+   The only legitimate baseline is the retrained A0. Reasons in [docs/archive/README.md](docs/archive/README.md).
+
+2. **A red light has only two responses: either the data really has a problem (rebuild it), or the measurement does (change the measurement).**
+   Never widen a threshold because a result looks bad. Both happened during the v5.6 acceptance,
+   recorded in [v5.6 results](docs/v5.6_results_dataset_analysis_and_acceptance.md) §4.
+
+3. **External reports always list both `best.pt` and the plateau mean.** `best.pt` picks the maximum among dozens of
+   checkpoints and carries selection bias; in v10 it measured 2.8σ above the plateau.
+
+---
+
+<a id="zh-tw"></a>
+
+[English](#english) | **中文**
+
 # 一葉知病 OneLeaf — 病蟲害辨識模型
 
 以 **YOLO26-n-P2** 偵測柑橘葉片上的九種病蟲害，部署目標是手機／邊緣裝置。

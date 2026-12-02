@@ -1,3 +1,70 @@
+<a id="english"></a>
+
+**English** | [中文](#zh-tw)
+
+# _History — archive of the June–July 2026 work
+
+These are the implementation files from the project's early phase (before v8): **5 archives, 27.6 GB, kept unextracted**. (The archives themselves are not included in this close-out snapshot.)
+
+**The full inventory and conclusions are in [docs/general_reference_archive_2026_06_07.md](../docs/general_reference_archive_2026_06_07.md)**;
+this file is just an index placed in the folder so the contents can be seen at a glance.
+
+> **This material cannot be compared directly with the current v5r / v5.5 / v5.6 training line**:
+> the dataset had 12 classes (2 of them with zero annotations), and both the split and the evaluation protocol differ.
+
+---
+
+## Files
+
+| File | Size | Content |
+| --- | ---: | --- |
+| `模型成果報告.zip` | 27.3 GB | **Main file.** 12-class dataset (YOLO + COCO formats), 6 YOLO26 runs, 2 SSD runs, `模型訓練數據報告.md`, `docs/各項數據計算.md` |
+| `TFLite-20260908T063545Z-1-001.zip` | 159 MB | 8 exported `.tflite` files (duplicate of the next item) |
+| `Mobile Benchmark.zip` | 149 MB | 8 `.tflite` + adb platform-tools + benchmark APK + `Benchmark_process.md`, `benchmark_report.md` |
+| `YOLO26-20260908T063537Z-1-001.zip` | 878 MB | YOLO26 training outputs (duplicate of the main file) |
+| `MobilenetV3-20260908T063542Z-1-001.zip` | 15 MB | Two SSD training outputs (duplicate of the main file) |
+
+## The six files most worth reading
+
+```
+模型成果報告.zip
+ ├─ 模型訓練數據報告.md              ← summary report of 6 models (note: "best" is actually the last epoch)
+ ├─ docs/各項數據計算.md             ← original definition of Detection Jaccard
+ └─ Model/
+     ├─ SSD-MobilenetV3-large_train/training_report.md   ← fixes for the AMP NaN and LR scheduler pitfalls
+     ├─ SSD-MobilenetV3-small_train/training_report.md
+     └─ YOLO26-nano-p2-w8a32/runs/detect/YOLO26n_P2_Citrus_MuSGD_FT-2/weights/best_int8.tflite
+                                                          ← the model in the July benchmark
+Mobile Benchmark.zip
+ ├─ Benchmark_process.md            ← original source of the current ADB measurement procedure
+ └─ benchmark_report.md             ← July on-device data (two table rows disagreed with its own log and were corrected)
+```
+
+## Three points to remember
+
+1. **`P_TP_LD` (thrips leaf damage) has been in the class list since June but had no annotated box at all.**
+   It is the current weakest class, `Thrips_Damage`.
+2. **`P_SI` (scale insects) accounts for 68.8% of the valid boxes.** The current class imbalance already existed then.
+3. **Only about 6.9 GB of the 27.5 GB is unique content**; the rest are COCO-format copies of the same images and zip copies.
+
+## How to look inside (do not extract the whole archive)
+
+```bash
+python -c "import zipfile;print('\n'.join(zipfile.ZipFile(r'模型成果報告.zip').namelist()[:50]))"
+```
+
+Extract a single file:
+
+```bash
+python -c "import zipfile;zipfile.ZipFile(r'模型成果報告.zip').extract('模型成果報告/模型訓練數據報告.md')"
+```
+
+---
+
+<a id="zh-tw"></a>
+
+[English](#english) | **中文**
+
 # _History — 2026 年 6–7 月實作歸檔
 
 這裡是專案早期（v8 之前）的實作檔案，**5 個壓縮檔、27.6 GB，維持未解壓狀態**。
