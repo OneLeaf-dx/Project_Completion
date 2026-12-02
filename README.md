@@ -39,7 +39,7 @@ See sections 3 and 9 of the [final report](docs/report/OneLeaf_final_report_v1.p
 
 ## Getting and running
 
-- **Install the app**: from release `v1.0.0` of this repository, download `OneLeaf-1.0.0-with-model.apk` (model included, about 600 MB) or `OneLeaf-1.0.0.apk` (no model, about 69 MB; the model file must be imported separately). See [`app/README.md`](app/README.md).
+- **Install the app**: the [release `v1.0.0`](https://github.com/OneLeaf-dx/Project_Completion/releases/tag/v1.0.0) page links to Google Drive, where you can download `OneLeaf-1.0.0-with-model.apk` (model included, about 600 MB) or `OneLeaf-1.0.0.apk` (no model, about 69 MB; the model file must be imported separately). See [`app/README.md`](app/README.md).
 - **Build the app yourself**: requires the Flutter SDK (Dart `^3.12.2`), Android SDK and NDK; `cd app && flutter build apk --release`. Without the release signing key the APK is signed with the debug key.
 - **Models and data**: see [`MODELS.md`](MODELS.md) and [`DATA.md`](DATA.md).
 
@@ -101,7 +101,7 @@ Details and attribution: [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 ## 取得與執行
 
-- **安裝 App**：從本儲存庫 Releases 的 `v1.0.0` 下載 `OneLeaf-1.0.0-with-model.apk`（內含模型，約 600 MB）或 `OneLeaf-1.0.0.apk`（不含模型，約 69 MB，需另外匯入模型檔）。說明見 [`app/README.md`](app/README.md)。
+- **安裝 App**：[Release `v1.0.0`](https://github.com/OneLeaf-dx/Project_Completion/releases/tag/v1.0.0) 頁面附有雲端硬碟連結，從那裡下載 `OneLeaf-1.0.0-with-model.apk`（內含模型，約 600 MB）或 `OneLeaf-1.0.0.apk`（不含模型，約 69 MB，需另外匯入模型檔）。說明見 [`app/README.md`](app/README.md)。
 - **自行建置 App**：需 Flutter SDK（Dart `^3.12.2`）、Android SDK 與 NDK；`cd app && flutter build apk --release`；未提供正式簽章金鑰時以 debug 金鑰簽章。
 - **模型與資料**：見 [`MODELS.md`](MODELS.md)、[`DATA.md`](DATA.md)。
 

@@ -1,12 +1,12 @@
 # 模型檔
 
-GitHub 單檔上限 100 MB，因此語言模型與 App 安裝檔不放在儲存庫內，改放在 GitHub Releases 與雲端硬碟，以下列 SHA-256 核對。
+GitHub 單檔上限 100 MB，因此語言模型與 App 安裝檔不放在儲存庫內，改放在雲端硬碟，下載連結見 [Release `v1.0.0`](https://github.com/OneLeaf-dx/Project_Completion/releases/tag/v1.0.0)，以下列 SHA-256 核對。
 
 ## 語言模型（LLM）
 
 | 檔案 | 大小 | 用途 | 取得位置 | SHA-256 |
 | --- | --- | --- | --- | --- |
-| `citrus-slm-v6.1-q8_0.gguf` | 531,067,872 B | App 1.0.0 預設模型 | Releases `v1.0.0`、雲端硬碟 `02_models/LLM/` | `ef8e0a52ad78eeac496350192c63abaf34979ccc17119819e90b0b452c633869` |
+| `citrus-slm-v6.1-q8_0.gguf` | 531,067,872 B | App 1.0.0 預設模型 | 雲端硬碟 `02_models/LLM/` | `ef8e0a52ad78eeac496350192c63abaf34979ccc17119819e90b0b452c633869` |
 | `citrus-slm-v6.1-q4_k_m.gguf` | 397,807,584 B | 同一次微調的 Q4_K_M 量化，對照用 | 雲端硬碟 `02_models/LLM/` | `00082065c06fc36c0c0ddda1b9c4b24d78e5edb10fbc21b9791aa4d0aa8302fc` |
 
 底模型為 Qwen2.5-0.5B-Instruct，以 LoRA 微調後轉 GGUF，依原模型採 Apache 2.0 授權。訓練資料與流程見 [`app/tools/sft/`](app/tools/sft/)，摘要見 [`llm/README.md`](llm/README.md)。App 匯入模型時以 SHA-256 比對已知檔案（`app/lib/llm_models.dart`）。
@@ -31,7 +31,7 @@ v8～v12 等開發期間的權重未放入本快照。以上權重以 Ultralytic
 
 | 檔案 | 大小 | 取得位置 | SHA-256 |
 | --- | --- | --- | --- |
-| `OneLeaf-1.0.0-with-model.apk` | 600,411,506 B | Releases `v1.0.0`、雲端硬碟 `04_app_apk/` | `2bc05102c391ee1fa972d7fc258aa48b74fb4b6933a9e35f91aeefde09f48d43` |
-| `OneLeaf-1.0.0.apk` | 69,343,481 B | Releases `v1.0.0`、雲端硬碟 `04_app_apk/` | `c4b2c8978a56fedd944a5ff2cf3bebb27ada1751dba1eb08d9cf268c0098601e` |
+| `OneLeaf-1.0.0-with-model.apk` | 600,411,506 B | 雲端硬碟 `04_app_apk/` | `2bc05102c391ee1fa972d7fc258aa48b74fb4b6933a9e35f91aeefde09f48d43` |
+| `OneLeaf-1.0.0.apk` | 69,343,481 B | 雲端硬碟 `04_app_apk/` | `c4b2c8978a56fedd944a5ff2cf3bebb27ada1751dba1eb08d9cf268c0098601e` |
 
 APK 以正式金鑰簽章（CN=OneLeaf, O=OneLeaf-dx, C=TW），憑證 SHA-256 記在 [`app/tools/release/release_cert.sha256`](app/tools/release/release_cert.sha256)。金鑰不在儲存庫內。
