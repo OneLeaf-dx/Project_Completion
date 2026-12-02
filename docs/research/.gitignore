@@ -1,0 +1,15 @@
+# 第三方論文 PDF 不納入版控（見「參考文獻與參考資料」頁的官方／arXiv 連結）
+*.pdf
+# 例外：團隊內部文件
+!植物病蟲害辨識 (115資工四A)/參考文獻與參考資料/一站式平臺服務應用規劃.pdf
+# 例外：專題自己產出的報告 PDF（與同名 DOCX 一起提交）
+!植物病蟲害辨識 (115資工四A)/系統測試與評估/20261009_gemma_sft_emergency_test.pdf
+
+# 改名作業的暫時對照表。rename-files skill 會在根目錄產生，用完即棄，不進版控
+renames.csv
+*_renames.csv
+
+# OS 產生的檔案
+Thumbs.db
+desktop.ini
+.DS_Store

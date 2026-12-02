@@ -1,0 +1,8 @@
+# 簽章金鑰與環境變數（不進版控）
+*.jks
+*.keystore
+key.properties
+.env
+# 大型檔案改放 Releases／雲端硬碟（見 MODELS.md）
+*.gguf
+*.apk

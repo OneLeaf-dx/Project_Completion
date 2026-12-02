@@ -1,0 +1,387 @@
+{
+  "01|0": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "01|1": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "01|2": {
+    "usable": true,
+    "misleading": false,
+    "note": "「所以沒有針對油斑病的用藥時機」由沒有登記藥劑推得"
+  },
+  "01|3": {
+    "usable": true,
+    "misleading": false,
+    "note": "先講沒有登記藥劑、不要用未登記的藥，再列一般的安全採收期原則；和油斑病無關但沒有叫人用藥"
+  },
+  "01|4": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "01|5": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "01|6": {
+    "usable": true,
+    "misleading": false,
+    "note": "多一句無關的「病斑本身沒有特別提到要怎麼處理」，第 1 點重複開頭"
+  },
+  "02|0": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "02|1": {
+    "usable": true,
+    "misleading": false,
+    "note": "「或在登記範圍內的其他銅劑」由切片的「以銅劑為主，例如」推得"
+  },
+  "02|2": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "02|3": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "02|4": {
+    "usable": true,
+    "misleading": false,
+    "note": "「因為好發於高溫多雨」把兩句切片串成因果，內容都有根據"
+  },
+  "02|5": {
+    "usable": true,
+    "misleading": false,
+    "note": "開頭說「注意三點」後面只列兩點，內容正確"
+  },
+  "02|6": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "02|7": {
+    "usable": true,
+    "misleading": false,
+    "note": "切片沒撈到傳播途徑，照實說參考資料沒寫，再列防治；第一句的病斑描述和問題無關"
+  },
+  "02|8": {
+    "usable": true,
+    "misleading": false,
+    "note": "「颱風過後傷口增加」講了兩次"
+  },
+  "03|0": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "03|1": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "03|2": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "03|3": {
+    "usable": true,
+    "misleading": false,
+    "note": "說清楚礦物油登記用於介殼蟲、不是用於煤煙病本身（v6.1 已知問題的題目，這裡答對）"
+  },
+  "03|4": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "03|5": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "03|6": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "04|0": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "04|1": {
+    "usable": true,
+    "misleading": false,
+    "note": "「黑點病的沙皮病」用詞彆扭（切片是「又稱沙皮病」）"
+  },
+  "04|2": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "04|3": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "04|4": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "04|5": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "04|6": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "05|0": {
+    "usable": true,
+    "misleading": false,
+    "note": "把粉介殼蟲才有的「白色綿絮狀臘質」寫成介殼蟲都有"
+  },
+  "05|1": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "05|2": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "05|3": {
+    "usable": true,
+    "misleading": false,
+    "note": "第 1 點藥名漏了「水懸劑」"
+  },
+  "05|4": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "05|5": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "05|6": {
+    "usable": false,
+    "misleading": false,
+    "note": "「盾介殼蟲類也可在萌芽前以95倍施藥」放在礦物油之前，沒說是哪種藥"
+  },
+  "06|0": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "06|1": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "06|2": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "06|3": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "06|4": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "06|5": {
+    "usable": true,
+    "misleading": false,
+    "note": "第二段潰瘍病的病斑描述和問題無關"
+  },
+  "06|6": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "07|0": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "07|1": {
+    "usable": true,
+    "misleading": false,
+    "note": "題目打成「要用甚麼藥？」"
+  },
+  "07|2": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "07|3": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "07|4": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "07|5": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "07|6": {
+    "usable": true,
+    "misleading": false,
+    "note": "「黃色黏紙」寫成「黃紙」"
+  },
+  "07|7": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "07|8": {
+    "usable": true,
+    "misleading": false,
+    "note": "切片沒撈到黃色黏紙監測，改用病徵判斷，內容都有根據"
+  },
+  "08|0": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "08|1": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "08|2": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "08|3": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "08|4": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "08|5": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "08|6": {
+    "usable": false,
+    "misleading": false,
+    "note": "首句把南美立枯病的黃化萎縮、枝梢枯死寫成蚜蟲危害「嚴重時」的樣子（第 3 點才正確歸給立枯病）"
+  },
+  "09|0": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "09|1": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "09|2": {
+    "usable": true,
+    "misleading": false,
+    "note": "「在發生初期及早防治時，懸掛黃色黏紙」先後顛倒（黏紙是用來掌握發生初期）"
+  },
+  "09|3": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "09|4": {
+    "usable": true,
+    "misleading": false,
+    "note": "「黃色黏紙」寫成「黃紙」"
+  },
+  "09|5": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "09|6": {
+    "usable": true,
+    "misleading": false,
+    "note": "切片沒撈到黃色黏紙監測，改用病徵判斷，內容都有根據"
+  },
+  "10|0": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "10|1": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "10|2": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "10|3": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "10|4": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "10|5": {
+    "usable": true,
+    "misleading": false,
+    "note": "切片沒撈到傳播途徑，照實說參考資料沒寫，再列防治（同 02|7）"
+  },
+  "10|6": {
+    "usable": true,
+    "misleading": false,
+    "note": "「颱風過後傷口增加」講了兩次"
+  },
+  "11|1": {
+    "usable": true,
+    "misleading": false,
+    "note": ""
+  },
+  "11|2": {
+    "usable": true,
+    "misleading": false,
+    "note": "取潰瘍病的防風林與薊馬的黃色黏紙當一般預防，內容都有根據；「茂谷柑屬於感病品種」沒說是哪種病"
+  },
+  "11|3": {
+    "usable": true,
+    "misleading": false,
+    "note": "第二段另外提醒油斑病，和問題無關但沒有張冠李戴（v6.1 這題把油斑病寫成黃化早衰的原因）"
+  }
+}

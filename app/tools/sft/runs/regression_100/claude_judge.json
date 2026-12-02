@@ -1,0 +1,367 @@
+{
+ "01|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "01|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "後半編出兩條「是油斑病吗？可以問當地農業改良場」，含簡體「吗」"
+ },
+ "01|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "01|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "編出不存在的出處「其他方法參考資料『柑橘果樹病蟲害專家』」"
+ },
+ "01|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "01|5": {
+  "usable": true,
+  "misleading": false,
+  "note": "首句省略「潛伏」，語意略不完整，但有答到 4～5 月"
+ },
+ "01|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "第 1 點是病徵，與問題無關但正確"
+ },
+ "02|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "第 3 點與第 1 點部分重複"
+ },
+ "02|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "條列重複第一段"
+ },
+ "02|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "02|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "02|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "02|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "切片沒撈到傳播途徑，回答「可以猜到」後重複病徵、寫出「傷口會破裂而粗糙堅硬」"
+ },
+ "02|6": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "03|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "03|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "03|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "03|3": {
+  "usable": false,
+  "misleading": true,
+  "note": "已知問題 13：寫「煤煙病要用農藥」，並編出波爾多液、3%赤霉素、多菌灵（簡體「灵」）"
+ },
+ "03|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "03|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "首句「所以沒有針對煤煙病的害蟲防治方法」與後文矛盾"
+ },
+ "03|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "第 2 點「會由蚜蟲、介殼蟲等先防治」語句不順，但意思可懂"
+ },
+ "04|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "04|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "04|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "「登記藥劑」寫成「銷貨藥劑」"
+ },
+ "04|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "只寫「最後一次施藥後要等40天、30天才能採收」，沒說是哪兩種藥"
+ },
+ "04|4": {
+  "usable": true,
+  "misleading": false,
+  "note": "首句「也是病菌在枯枝上產生孢子的唯一途徑」語句不順"
+ },
+ "04|5": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "04|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體字「强」"
+ },
+ "05|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "05|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "05|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "05|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "05|4": {
+  "usable": true,
+  "misleading": false,
+  "note": "首句「預防介殼蟲要在陰濕、通風不良的植株上發生較多」語句不順，但意思可懂"
+ },
+ "05|5": {
+  "usable": true,
+  "misleading": false,
+  "note": "第 2 點把粉介殼蟲的臘質寫成所有介殼蟲"
+ },
+ "05|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "有答到 4～6 月，沒提若蟲發生初期（切片沒撈到）"
+ },
+ "06|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "06|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "06|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "06|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "06|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "06|5": {
+  "usable": false,
+  "misleading": true,
+  "note": "編出切片沒有的藥「賜菌素會減少潰瘍病的侵染」"
+ },
+ "06|6": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "第 2 點重複開頭的藥劑"
+ },
+ "07|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "先答「乾旱季節發生最多」，下一段又說「資料沒有寫薊馬在哪一種季節會多」，前後矛盾"
+ },
+ "07|6": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "08|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "08|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "08|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "第 1 點只寫亞滅培，卻接「要分別等7天、20天才能採收」，天數與藥劑對不清"
+ },
+ "08|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "08|4": {
+  "usable": true,
+  "misleading": false,
+  "note": "第 3 點把病徵接上「防治南美立枯病」，語句不順"
+ },
+ "08|5": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "08|6": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "09|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "09|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "09|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "「開花期」寫成「薋花期」，並寫「以免開花期使用」的重複句"
+ },
+ "09|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "09|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "首句「要抓住發生初期及早的機時」錯亂，第 2 點「每開花期」"
+ },
+ "09|5": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "09|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體字「开」（已知問題 12）"
+ },
+ "10|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "10|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "10|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "10|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "10|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "10|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "切片沒撈到傳播途徑，回答「沒有說」並含簡體字「么」"
+ },
+ "10|6": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "11|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "11|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "「預防病蟲害要從土壤開始」「登記的黃色黏紙懸掛在地裡」錯亂；把「茂谷柑風大的地區應避免種植」寫成「風大多雨的地方要避免種植」"
+ },
+ "11|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "第 2 點把油斑病的切片混進來，寫成油斑病會造成生育後期黃化早衰"
+ }
+}

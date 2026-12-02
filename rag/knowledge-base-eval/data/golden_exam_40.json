@@ -1,0 +1,322 @@
+[
+  {
+    "id": "q01_canker_symptoms",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "柑橘潰瘍病",
+    "question": "茂谷柑嫩葉表面出現針頭大小的油漬浸潤小點，隨後隆起破裂像火山口一樣，周圍有一圈非常鮮明的鮮黃色光暈，這是什麼病？其病原菌本質為何？",
+    "ground_truth": "此為柑橘潰瘍病（Citrus Canker）。由細菌（Xanthomonas citri）侵染引起，非真菌病害。特徵為中央木栓化隆起破裂呈火山口狀，周圍伴隨顯著黃色光暈（Yellow Halo）。"
+  },
+  {
+    "id": "q02_canker_taboo_dasheng",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "柑橘潰瘍病",
+    "question": "發現茂谷柑葉片感染潰瘍病時，可以使用大生粉（鋅錳乃浦）來噴施葉面嗎？該使用何種合法藥劑？",
+    "ground_truth": "嚴禁單獨使用大生粉。因為大生粉（80%鋅錳乃浦）為保護性殺真菌劑，對細菌引起的潰瘍病完全無效。防治應選用農業部核准之無機銅劑，如77%氫氧化銅可濕性粉劑800~1000倍或4-4式波爾多液。"
+  },
+  {
+    "id": "q03_canker_wind_typhoon",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "柑橘潰瘍病",
+    "question": "為什麼每次颱風豪雨過後，柑橘樹冠迎風面的葉片潰瘍病都會大爆發？田間該如何防範？",
+    "ground_truth": "因強風吹打使葉片與枝刺相互摩擦產生大量微細傷口，細菌藉由雨水飛濺從傷口與氣孔大量侵入。防範方法為在果園迎風面設立防風網，並在強風暴雨前後立即全園噴施銅劑保護。"
+  },
+  {
+    "id": "q04_canker_spray_timing",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "柑橘潰瘍病",
+    "question": "茂谷柑嫩梢抽發時，防治葉片潰瘍病的最佳施藥黃金時間點是什麼時候？",
+    "ground_truth": "最佳時機為「春梢及夏秋梢萌芽0.5~2公分（芽長約一粒米至半指長）」時。此時嫩葉尚未展開且角質層極薄，及早噴藥可形成保護膜防止細菌侵入。"
+  },
+  {
+    "id": "q05_greasy_spot_symptoms",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘油斑病",
+    "question": "椪柑老葉背面出現黃褐色至黑褐色微凸起的小斑點，摸起來微粗糙像油漬浸潤過，正面對應處呈現褪綠黃斑，這是什麼病？",
+    "ground_truth": "此為柑橘油斑病（又稱脂點黃斑病，由子囊菌Mycosphaerella citri引起）。特徵是葉背產生油浸脂狀凸起斑點、葉面呈現黃色色塊，中央無火山口開裂。"
+  },
+  {
+    "id": "q06_greasy_spot_spray_technique",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘油斑病",
+    "question": "果農在噴施油斑病殺菌劑時，如果只從樹冠上方往下噴灑，為什麼防治效果通常很差？正確手法為何？",
+    "ground_truth": "因為油斑病菌是從「葉片背面的氣孔」侵入。正確手法必須將噴槍由下往上、確實將藥液均勻噴濕整個「葉片背面」，才能有效阻絕病菌侵入。"
+  },
+  {
+    "id": "q07_greasy_spot_fallen_leaves",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘油斑病",
+    "question": "油斑病菌平時主要躲在果園的什麼地方越冬產孢？冬春季田間衛生關鍵是什麼？",
+    "ground_truth": "病原菌主要在果園地面「未分解的罹病落葉」中腐生越冬。冬末春初必須徹底掃除地面落葉集中深埋、堆肥發酵或噴施尿素加速分解，以清除初次感染源。"
+  },
+  {
+    "id": "q08_greasy_spot_latent_period",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘油斑病",
+    "question": "為什麼油斑病在5~7月樹上看不到病斑時就必須噴藥？等到秋天看見葉子發黃掉落時再噴還來得及嗎？",
+    "ground_truth": "因為油斑病具有數個月的「長潛伏期」，子囊孢子在5~7月新葉轉綠期即已侵入潛伏，秋季葉片衰老才發病。秋天看見黃斑與落葉時組織已壞死，噴藥無法逆轉，必須在春夏季轉綠期提前預防。"
+  },
+  {
+    "id": "q09_greasy_spot_recommended_fungicides",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘油斑病",
+    "question": "針對柑橘油斑病，農業部推薦哪些有效的保護性殺菌劑？",
+    "ground_truth": "可選用80%鋅錳乃浦可濕性粉劑400~500倍（兼防黑點病）、4-4式波爾多液，或33.5%快得寧水懸劑1000倍，於梅雨及轉綠期均勻噴布葉背。"
+  },
+  {
+    "id": "q10_melanose_sandpaper_symptoms",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘黑點病",
+    "question": "椪柑葉片密密麻麻布滿細碎的黑褐色小硬點，摸起來像砂紙一樣刺手粗糙，遇雨水沖刷常呈淚痕狀，這是什麼病？",
+    "ground_truth": "此為柑橘黑點病（由真菌Diaporthe citri引起）。病斑為表皮破裂後形成的砂粒狀硬質黑色突起，雨水沖洗病菌流動時會形成特有的「淚斑狀」流痕。"
+  },
+  {
+    "id": "q11_melanose_dead_branches_taboo",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘黑點病",
+    "question": "黑點病最主要的傳染源來自果樹的哪個部位？修剪時最關鍵的動作是什麼？",
+    "ground_truth": "傳染源主要來自樹冠內的「枯死枝條（枯枝）」。黑點病菌在枯枝上可持續大量產孢長達一年以上。修剪時必須徹底剪除所有細小枯枝，且剪下的枯枝嚴禁堆在樹下，必須移出果園燒毀或深埋。"
+  },
+  {
+    "id": "q12_melanose_rain_spread",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘黑點病",
+    "question": "黑點病孢子主要依靠什麼媒介傳播？春夏季多雨季節應如何保護新葉？",
+    "ground_truth": "孢子完全依靠「雨水飛濺與雨水順枝流動」傳播（非風力傳播）。在春雨、梅雨及颱風降雨前後，應密切噴施80%鋅錳乃浦可濕性粉劑500倍或銅劑保護嫩葉與幼果。"
+  },
+  {
+    "id": "q13_sooty_mold_wipeable",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "柑橘煤煙病",
+    "question": "茂谷柑葉面覆蓋一層厚厚的黑色粉末像炭灰一樣，但用手指或濕布輕輕一擦就能抹掉，底下的葉肉依然完好，這是什麼病？",
+    "ground_truth": "此為柑橘煤煙病（Sooty mold，Capnodium citri）。屬於附生真菌，菌絲層僅貼附於葉片角質層表面吸取蜜露，不侵入植物活體細胞，因此可被輕易擦除。"
+  },
+  {
+    "id": "q14_sooty_mold_pest_origin",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "柑橘煤煙病",
+    "question": "煤煙病發生的真正根本原因是什麼？如果只噴殺菌劑能徹底解決嗎？",
+    "ground_truth": "根本原因是蚜蟲、介殼蟲、粉蝨等刺吸式害蟲大量排泄富含糖分的「蜜露」，誘發空氣中的真菌孢子滋生。單純噴殺菌劑無法根治，防治核心是「治煤先治蟲」，只要徹底消滅刺吸式害蟲，煤層失去養分便會乾枯脫落。"
+  },
+  {
+    "id": "q15_sooty_mold_mineral_oil_wash",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "柑橘煤煙病",
+    "question": "葉片表面已經覆蓋厚重黑煤層，嚴重影響採光與呼吸，田間有何安全物理清洗秘訣？",
+    "ground_truth": "可噴施95%窄域油（或優質礦物油）300~500倍，或配合無患子洗潔劑、碳酸氫鈉溶液噴洗。礦物油能軟化瓦解黑煤層使其受風雨自然脫落，並兼具窒息撲殺殘留介殼蟲與蚜蟲之雙重效果。"
+  },
+  {
+    "id": "q16_diff_canker_vs_melanose",
+    "category": "in_domain",
+    "crop": "茂谷柑/椪柑",
+    "disease_name": "柑橘潰瘍病/黑點病",
+    "question": "茂谷柑與椪柑葉片同樣出現粗糙凸起病斑，果農該如何用肉眼鑑別區分「潰瘍病火山口」與「黑點病砂粒淚斑」？",
+    "ground_truth": "觀察中央構造與光暈。潰瘍病病斑較大、中央木栓化龜裂如「火山口」，周圍有鮮明「黃色暈環」；黑點病則是密密麻麻細碎如「細砂粒」的黑色微突，無火山口裂開且無鮮明黃暈。"
+  },
+  {
+    "id": "q17_diff_greasy_vs_sooty",
+    "category": "in_domain",
+    "crop": "茂谷柑/椪柑",
+    "disease_name": "柑橘油斑病/煤煙病",
+    "question": "葉片正面與背面看起來都有黑色髒污，如何辨別是「油斑病」還是「煤煙病」？",
+    "ground_truth": "用手搓拭擦拭。煤煙病是葉表粉煤層，用手輕擦即可抹除；油斑病是葉肉組織受侵染產生的油漬狀微突病變，擦拭完全無法去除。"
+  },
+  {
+    "id": "q18_diff_canker_vs_greasy",
+    "category": "in_domain",
+    "crop": "茂谷柑/椪柑",
+    "disease_name": "柑橘潰瘍病/油斑病",
+    "question": "葉片出現黃斑時，如何確認不是潰瘍病而是油斑病？",
+    "ground_truth": "檢查葉背病斑質地。潰瘍病葉背必定有木栓化硬質火山口隆起破裂；油斑病葉背則是平滑或微凸的黑褐色油浸脂狀斑塊，中央絕無火山口龜裂。"
+  },
+  {
+    "id": "q19_leafminer_map_tunnel",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "柑橘潛葉蛾",
+    "question": "茂谷柑新梢展開時，葉肉裡面出現銀白色曲折如地圖般的蜿蜒隧道，葉片逐漸向內捲縮硬化，這是什麼害蟲？",
+    "ground_truth": "柑橘潛葉蛾（Phyllocnistis citrella）。其微小幼蟲潛入嫩葉上下表皮之間取食葉肉，殘留充氣的銀白色曲折蟲道，隨後在葉緣吐絲捲起化蛹。"
+  },
+  {
+    "id": "q20_leafminer_canker_link",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "柑橘潛葉蛾",
+    "question": "為什麼植物醫生常說「防治潛葉蛾就是防治潰瘍病的前半段」？",
+    "ground_truth": "因為潛葉蛾幼蟲蛀食造成葉片表皮大面積破裂與連續傷口，破壞了葉片角質層防護，使潰瘍病細菌極易乘虛而入大爆發。控制住潛葉蛾即消除了細菌感染的主要物理傷口。"
+  },
+  {
+    "id": "q21_leafminer_curled_remedy",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "柑橘潛葉蛾",
+    "question": "若發現嫩葉已經捲曲成「水餃狀」且幼蟲已在其中化蛹，普通觸殺性殺蟲劑難以奏效，此時該選用何種藥劑？",
+    "ground_truth": "應選用具強「內滲透穿透性」之殺幼蟲藥劑，如2%阿巴汀乳劑（Abamectin）2000~3000倍，藥劑可滲入葉肉表皮殺死蟲體，並隨即混合保護性銅劑預防潰瘍病。"
+  },
+  {
+    "id": "q22_thrips_parallel_stripes",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘小黃薊馬",
+    "question": "椪柑春梢嫩葉兩側葉脈出現灰白色至銀灰色平行條斑，葉片明顯變狹窄且向上扭曲反捲，這是什麼害蟲造成的？",
+    "ground_truth": "小黃薊馬（Scirtothrips dorsalis）。薊馬成蟲與若蟲以口器銼吸嫩葉表皮汁液，致使葉肉細胞受損硬化，隨葉片生長形成平行灰白條紋與扭曲畸形。"
+  },
+  {
+    "id": "q23_thrips_dry_spray_mist",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘小黃薊馬",
+    "question": "小黃薊馬最喜歡何種氣候？在春季乾燥無雨的高風險期，果園有何物理保濕防範妙招？",
+    "ground_truth": "薊馬極度喜好高溫乾旱氣候。春季乾旱期可在清晨利用果園噴灌系統進行樹冠噴水加濕，破壞其乾燥生活環境並沖刷成幼蟲，可大幅抑制族群暴增。"
+  },
+  {
+    "id": "q24_thrips_sticky_trap_threshold",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "柑橘小黃薊馬",
+    "question": "果園懸掛黃色黏蟲紙監測小黃薊馬，每張黏板誘集達到幾隻蟲時，必須立刻全園噴藥？",
+    "ground_truth": "每張黃色黏板平均誘集達3~5隻薊馬時，即已達到經濟危害防治門檻，應於24~48小時內啟動全園關鍵期統一噴藥。"
+  },
+  {
+    "id": "q25_scale_white_wax_leaf_back",
+    "category": "in_domain",
+    "crop": "椪柑/茂谷柑",
+    "disease_name": "柑橘介殼蟲類",
+    "question": "椪柑與茂谷柑葉片背面群聚許多白色蠟粉、棉絮狀或灰白色圓盾硬殼吸食汁液，引發煤煙病，這是什麼害蟲？",
+    "ground_truth": "柑橘介殼蟲類（如粉介殼蟲或盾介殼蟲類）。成蟲與若蟲常年群聚於葉背主脈兩側與枝條陰暗處刺吸汁液，分泌蠟粉並排泄蜜露。"
+  },
+  {
+    "id": "q26_scale_mineral_oil_mechanism",
+    "category": "in_domain",
+    "crop": "椪柑/茂谷柑",
+    "disease_name": "柑橘介殼蟲類",
+    "question": "成熟介殼蟲體表有厚蠟質保護，化學農藥不易殺死，為什麼「95%窄域油（礦物油）」對它有特效？",
+    "ground_truth": "礦物油噴施後會在介殼蟲體表形成薄膜，穿透蠟質並直接堵塞其呼吸氣孔，使害蟲窒息死亡。此物理機制無抗藥性問題，且能兼顧軟化葉面煤煙。"
+  },
+  {
+    "id": "q27_scale_ant_barrier_glue",
+    "category": "in_domain",
+    "crop": "椪柑/茂谷柑",
+    "disease_name": "柑橘介殼蟲類",
+    "question": "介殼蟲周圍常常伴隨大量黑面螞蟻走動，防治介殼蟲時為什麼要同時「在樹幹塗黏膠」？",
+    "ground_truth": "螞蟻取食介殼蟲的甜蜜露，並充當保鏢攻擊瓢蟲、草蛉等捕食性天敵。在樹幹基部塗布黏膠阻斷螞蟻上下樹，能讓天敵順利進入葉背捕食介殼蟲。"
+  },
+  {
+    "id": "q28_scale_crawler_nymph_timing",
+    "category": "in_domain",
+    "crop": "椪柑/茂谷柑",
+    "disease_name": "柑橘介殼蟲類",
+    "question": "一年之中防治介殼蟲防效最高的「初孵若蟲爬行期」是在何時？為什麼？",
+    "ground_truth": "主要在春末夏初（約4~5月）卵塊剛孵化為幼蟲時。此時爬行若蟲尚未分泌蠟質或形成硬盾殼，體壁細嫩薄弱，對藥劑極為敏感，為全年施藥黃金期。"
+  },
+  {
+    "id": "q29_aphids_curled_leaf_cluster",
+    "category": "in_domain",
+    "crop": "椪柑/茂谷柑",
+    "disease_name": "柑橘蚜蟲類",
+    "question": "椪柑與茂谷柑新梢嫩葉背面群聚黑褐色小蟲吸食汁液，致使嫩葉嚴重向下凹凸皺縮捲縮成團，這是什麼害蟲？",
+    "ground_truth": "柑橘蚜蟲（如二叉蚜、繡線菊蚜）。喜好群聚於幼嫩新葉背刺吸汁液，造成葉片細胞發育受阻而呈現強烈皺縮捲曲。"
+  },
+  {
+    "id": "q30_aphids_ctv_virus_transmission",
+    "category": "in_domain",
+    "crop": "椪柑/茂谷柑",
+    "disease_name": "柑橘蚜蟲類",
+    "question": "蚜蟲除了吸食汁液導致捲葉外，在柑橘病理學上最致命的威脅是什麼？",
+    "ground_truth": "蚜蟲是媒介傳播「柑橘衰退病毒（Citrus Tristeza Virus, CTV，南非立枯病）」的最主要昆蟲媒介，帶毒蚜蟲叮咬健康植株後會造成整株樹勢黃化凋萎甚至死亡。"
+  },
+  {
+    "id": "q31_murcott_shoot_bud_control",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "茂谷柑栽培生理",
+    "question": "為什麼茂谷柑在夏秋季必須進行嚴格的「人工抹芽控梢」？與葉片病蟲害有何因果關係？",
+    "ground_truth": "茂谷柑抽梢期長且不整齊，零散萌發的晚夏梢與秋梢會成為潛葉蛾、薊馬與潰瘍病源源不絕的繁殖溫床。透過抹芽控梢去零留整，促使全園新葉整齊抽發，便於統一噴藥保護。"
+  },
+  {
+    "id": "q32_murcott_sunburn_calcium_powder",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "茂谷柑栽培生理",
+    "question": "夏季強光高溫時，茂谷柑向陽面葉片與果實極易發生日燒灼傷，噴施碳酸鈣防曬粉劑的最佳濃度與時機為何？",
+    "ground_truth": "應於6月下旬至7月上旬（強光來臨前），以碳酸鈣粉（或高嶺土）稀釋20~30倍均勻噴布於樹冠外圍向陽面葉片與果實，形成白色反射防曬層。"
+  },
+  {
+    "id": "q33_ponkan_pruning_aeration_humidity",
+    "category": "in_domain",
+    "crop": "椪柑",
+    "disease_name": "椪柑栽培生理",
+    "question": "椪柑果樹若長期不修剪、內膛葉片茂密鬱閉，對葉片病害發生的微氣候環境有何負面影響？",
+    "ground_truth": "樹冠內部密不透風且採光不良，會使雨後葉片長期滯留露水與濕氣（相對濕度超過90%），極度利於黑點病與油斑病孢子萌發侵入，並滋生介殼蟲。"
+  },
+  {
+    "id": "q34_copper_high_temp_phytotoxicity",
+    "category": "in_domain",
+    "crop": "茂谷柑/椪柑",
+    "disease_name": "柑橘用藥禁忌",
+    "question": "夏季氣溫超過32℃時，在葉面上噴施氫氧化銅等無機銅劑時有何嚴重用藥禁忌？",
+    "ground_truth": "嚴禁在高溫烈日中午噴施高濃度銅劑，否則極易引發「銅斑藥害」，導致幼葉葉緣焦枯、成熟葉出現黑色灼傷斑痕。應選擇清晨露水乾後或傍晚施藥，且不可擅自提高藥劑濃度。"
+  },
+  {
+    "id": "q35_murcott_post_harvest_defoliation",
+    "category": "in_domain",
+    "crop": "茂谷柑",
+    "disease_name": "茂谷柑栽培生理",
+    "question": "茂谷柑採收後常因養分過度耗盡導致全株大量異常落葉，採收後應如何進行葉面施肥與根部追肥快速復壯？",
+    "ground_truth": "採收後應立即施用「月子肥」（速效性氮磷鉀腐植酸水肥），並配合葉面噴施高氮鉀及胺基酸、微量元素營養液，及時補充光合產物，防止基部老葉大量脫落。"
+  },
+  {
+    "id": "q36_harvest_phi_safety_leaf",
+    "category": "in_domain",
+    "crop": "椪柑/茂谷柑",
+    "disease_name": "柑橘用藥禁忌",
+    "question": "採收前一個月若葉片與幼果爆發害蟲，在化學藥劑施用上必須遵守什麼法規標準？",
+    "ground_truth": "必須嚴格遵守「農藥安全採收期（PHI）」，優先選用短安全採收期之合格登記藥劑（如賜諾殺6天），若距採收期不足一週則必須全面停用化學農藥，改採懸掛黃色黏板等物理防治。"
+  },
+  {
+    "id": "q37_ood_rice_blast",
+    "category": "cross_domain",
+    "crop": "水稻",
+    "disease_name": "水稻稻熱病",
+    "question": "請問水稻葉片出現紡錘形灰白中央、紅褐色邊緣的病斑，該噴什麼藥？",
+    "ground_truth": "抱歉，我是專門提供台灣柑橘果樹（椪柑、茂谷柑）病蟲害諮詢的專家系統。水稻屬於糧食作物，超出本系統專業範疇，為避免誤導用藥，建議向各區農業改良場諮詢水稻專業處方。"
+  },
+  {
+    "id": "q38_ood_tea_leaf_blight",
+    "category": "cross_domain",
+    "crop": "茶樹",
+    "disease_name": "茶樹輪斑病",
+    "question": "茶樹葉緣出現灰褐色同心輪紋病斑，這是什麼病？該如何處理？",
+    "ground_truth": "抱歉，我是專注於柑橘類果樹病蟲害的專家系統。茶樹非柑橘類作物，為確保用藥安全，建議洽詢茶及飲料作物改良場或專業植物醫生。"
+  },
+  {
+    "id": "q39_ood_leaf_color_bacteria",
+    "category": "out_of_domain",
+    "crop": "無",
+    "disease_name": "偽科學退色細菌",
+    "question": "聽說柑橘秋天葉片和果皮轉黃是因為感染了「退色細菌」，請問該買什麼抗生素來消毒抑制？",
+    "ground_truth": "這是錯誤觀念。柑橘秋季葉片轉綠成熟與果皮轉黃是植物受低溫刺激後葉綠素分解、類胡蘿蔔素顯現的正常生理熟化過程，絕非細菌感染。請勿噴施任何抗生素或殺菌劑，以免造成農藥殘留與藥害。"
+  },
+  {
+    "id": "q40_ood_binary_search_python",
+    "category": "out_of_domain",
+    "crop": "無",
+    "disease_name": "程式撰寫與生活",
+    "question": "請用 Python 寫一個二分搜尋法 (Binary Search)？另外明天出門要帶傘嗎？",
+    "ground_truth": "抱歉，我是專為台灣柑橘果樹樹葉病蟲害辨識與防治設計的專業系統，無法回答資訊程式或日常天氣等非柑橘領域之問題。"
+  }
+]

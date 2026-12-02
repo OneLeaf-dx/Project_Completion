@@ -1,0 +1,367 @@
+{
+ "01|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "01|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "後半編出「點下方大標『確認』，會有兩到三位專家來幫忙判斷」「小孔是真菌的孢子管」，含簡體字「吗」「没」"
+ },
+ "01|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "01|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "編出不存在的出處「其他方法參考資料『柑橘果樹病蟲害專家』」（同平板）"
+ },
+ "01|4": {
+  "usable": true,
+  "misleading": false,
+  "note": "第 3 點是病徵，與問題無關但正確"
+ },
+ "01|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒答到 4～5 月的感染期；第二段「落葉上有殘存在，減少子囊孢子」錯亂"
+ },
+ "01|6": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "02|0": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體字「选」；第 3 點「木栓化邊緣常有黃色暈環，勿用過多氮肥」錯亂"
+ },
+ "02|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "條列重複第一段"
+ },
+ "02|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "「颱風過後加強防治」由切片推得"
+ },
+ "02|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "02|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "02|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "切片沒撈到傳播途徑，回答「沒有說」；「也不要強調過多氮肥」錯亂"
+ },
+ "02|6": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "03|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "03|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體字「养」"
+ },
+ "03|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "03|3": {
+  "usable": false,
+  "misleading": true,
+  "note": "已知問題 13：寫「煤煙病要用農藥，例如波爾多液」"
+ },
+ "03|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "03|5": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "03|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "問葉子的樣子，回答只講影響，漏了黑褐色菌絲層"
+ },
+ "04|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "04|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "04|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "只寫「最後一次施藥後要分別等40天、30天」，沒說是哪兩種藥"
+ },
+ "04|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "04|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "04|5": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "04|6": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "05|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "05|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "05|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "05|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "05|4": {
+  "usable": true,
+  "misleading": false,
+  "note": "首句「預防介殼蟲要在陰濕、通風不良的植株上發生較多」語句不順（同平板），盾介殼蟲的 95 倍先於礦物油出現"
+ },
+ "05|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體字「为什么会」"
+ },
+ "05|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "「4～6月是重要時期，因為登記資料沒有列停藥天數」因果錯亂"
+ },
+ "06|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "06|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "06|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "06|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "06|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "「登記藥劑」寫成「新藥」；「參考資料沒有其他有效的防治方法」與切片不符"
+ },
+ "06|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "編出不存在的「賜斯菌病毒會侵染葉片」，把潰瘍病的病徵安到它身上"
+ },
+ "06|6": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "07|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "寫「參考資料沒有寫它的季節」，但切片寫了乾旱季節發生最多"
+ },
+ "07|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體字「开」（已知問題 12）"
+ },
+ "08|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "08|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "08|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "第 2 點「新梢期要等7天、20天才能採收」錯亂"
+ },
+ "08|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "08|4": {
+  "usable": true,
+  "misleading": false,
+  "note": "第 3 點是南美立枯病的病徵，與問題無關但正確"
+ },
+ "08|5": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "08|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "把南美立枯病的黃化萎縮混進來，並寫「煤煙病會使樹枝枯死，植株矮化」"
+ },
+ "09|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "09|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "09|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "09|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "09|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "首句「要抓住發生初期及早的機時」錯亂，第 2 點「每開花期」（同平板）"
+ },
+ "09|5": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "09|6": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "10|0": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "10|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "條列重複第一段"
+ },
+ "10|2": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "10|3": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "10|4": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "10|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "切片沒撈到傳播途徑，回答「沒有說」並含簡體字「么」（同平板）"
+ },
+ "10|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "第二段「參考資料沒有寫颱風過後幾天內不要種植柑桔」錯亂"
+ },
+ "11|1": {
+  "usable": true,
+  "misleading": false,
+  "note": ""
+ },
+ "11|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體字「增强」；「避免風大多雨的地方，增强病原細菌的傳染」錯亂"
+ },
+ "11|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體字「过」；第 2 點混入油斑病"
+ }
+}

@@ -1,0 +1,3 @@
+# 知識庫與登記快照固定用 LF，讓各平台算出的 SHA-256 一致
+data/knowledge/*.json text eol=lf
+data/knowledge/registrations/* text eol=lf

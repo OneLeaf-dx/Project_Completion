@@ -1,0 +1,602 @@
+{
+  "aphia-canker": {
+    "tier": "A",
+    "publisher": "農業部動植物防疫檢疫署（農藥資訊服務網）",
+    "title": "柑桔類 × 潰瘍病 登記使用範圍",
+    "url": "https://pesticide.aphia.gov.tw/information/Query/BugFarmUserange/?farm=D17&bug=C12",
+    "published": "",
+    "updated": "",
+    "registration": "registrations/canker.json",
+    "bug_codes": [
+      "C12"
+    ],
+    "accessed": "2026-09-30"
+  },
+  "aphia-melanose": {
+    "tier": "A",
+    "publisher": "農業部動植物防疫檢疫署（農藥資訊服務網）",
+    "title": "柑桔類 × 黑點病 登記使用範圍",
+    "url": "https://pesticide.aphia.gov.tw/information/Query/BugFarmUserange/?farm=D17&bug=B56",
+    "published": "",
+    "updated": "",
+    "registration": "registrations/melanose.json",
+    "bug_codes": [
+      "B56"
+    ],
+    "accessed": "2026-09-30"
+  },
+  "aphia-sooty-mold": {
+    "tier": "A",
+    "publisher": "農業部動植物防疫檢疫署（農藥資訊服務網）",
+    "title": "柑桔類 × 煤病 登記使用範圍（查詢結果 0 筆）",
+    "url": "https://pesticide.aphia.gov.tw/information/Query/BugFarmUserange/?farm=D17&bug=B69",
+    "published": "",
+    "updated": "",
+    "registration": "registrations/sooty_mold.json",
+    "bug_codes": [
+      "B69"
+    ],
+    "accessed": "2026-09-30"
+  },
+  "aphia-greasy-spot": {
+    "tier": "A",
+    "publisher": "農業部動植物防疫檢疫署（農藥資訊服務網）",
+    "title": "病蟲害防治查詢的病蟲害清單中沒有「油斑病」，柑桔類油斑病無登記藥劑",
+    "url": "https://pesticide.aphia.gov.tw/information/Query/Bug",
+    "published": "",
+    "updated": "",
+    "registration": "registrations/greasy_spot.json",
+    "bug_codes": [],
+    "accessed": "2026-09-30"
+  },
+  "aphia-leafminer": {
+    "tier": "A",
+    "publisher": "農業部動植物防疫檢疫署（農藥資訊服務網）",
+    "title": "柑桔類 × 柑桔潛葉蛾 登記使用範圍",
+    "url": "https://pesticide.aphia.gov.tw/information/Query/BugFarmUserange/?farm=D17&bug=A011204",
+    "published": "",
+    "updated": "",
+    "registration": "registrations/leafminer.json",
+    "bug_codes": [
+      "A011204"
+    ],
+    "accessed": "2026-09-30"
+  },
+  "aphia-aphids": {
+    "tier": "A",
+    "publisher": "農業部動植物防疫檢疫署（農藥資訊服務網）",
+    "title": "柑桔類 × 蚜蟲類 登記使用範圍",
+    "url": "https://pesticide.aphia.gov.tw/information/Query/BugFarmUserange/?farm=D17&bug=A0204",
+    "published": "",
+    "updated": "",
+    "registration": "registrations/aphids.json",
+    "bug_codes": [
+      "A0204",
+      "A020414"
+    ],
+    "accessed": "2026-09-30"
+  },
+  "aphia-scale": {
+    "tier": "A",
+    "publisher": "農業部動植物防疫檢疫署（農藥資訊服務網）",
+    "title": "柑桔類 × 介殼蟲類 登記使用範圍",
+    "url": "https://pesticide.aphia.gov.tw/information/Query/BugFarmUserange/?farm=D17&bug=A03",
+    "published": "",
+    "updated": "",
+    "registration": "registrations/scale_insects.json",
+    "bug_codes": [
+      "A03",
+      "A0302",
+      "A0301",
+      "A0303"
+    ],
+    "accessed": "2026-09-30"
+  },
+  "aphia-thrips": {
+    "tier": "A",
+    "publisher": "農業部動植物防疫檢疫署（農藥資訊服務網）",
+    "title": "柑桔類 × 薊馬類 登記使用範圍",
+    "url": "https://pesticide.aphia.gov.tw/information/Query/BugFarmUserange/?farm=D17&bug=A06",
+    "published": "",
+    "updated": "",
+    "registration": "registrations/thrips.json",
+    "bug_codes": [
+      "A06"
+    ],
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6545": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（一）、蚜蟲類",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6545",
+    "published": "2009-08-13",
+    "updated": "2024-10-04",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6546": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（二）、潛葉蛾《Citrus leaf miner》",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6546",
+    "published": "2009-08-13",
+    "updated": "2024-10-04",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6547": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（三）、小黃薊馬《Yellow thrips》",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6547",
+    "published": "2009-08-13",
+    "updated": "2024-10-04",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6554": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（十）、無殼介殼蟲類",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6554",
+    "published": "2009-08-13",
+    "updated": "2024-10-04",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6555": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（十一）、 有殼介殼蟲類",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6555",
+    "published": "2009-08-13",
+    "updated": "2024-10-04",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6556": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（十二）、粉介殼蟲類",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6556",
+    "published": "2009-08-13",
+    "updated": "2024-10-04",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6563": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "柑橘園銹蟎密度偏高 請農友加強防治、確保果實品質 97.09.10",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6563",
+    "published": "2011-12-20",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6564": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "柑橘類已進入開花期 宜注意蚜蟲、潛葉蛾與薊馬防治 97.04.10",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6564",
+    "published": "2011-12-20",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6567": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "高溫乾燥氣候 柑桔類宜加強薊馬防治 確保果實品質 94.05.20",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6567",
+    "published": "2011-12-20",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6570": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "麻豆紅柚蟲害防治",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6570",
+    "published": "2012-01-10",
+    "updated": "2024-06-03",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6573": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（二）、南美立枯病《Citrus tristeza》",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6573",
+    "published": "2009-08-13",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6576": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（五）、油斑病《Citrus greasy spot》",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6576",
+    "published": "2009-08-13",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6577": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（六）、黑點病《Citrus melanose》",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6577",
+    "published": "2009-08-13",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6584": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（十三）、煤病《Citrus sooty mold》",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6584",
+    "published": "2009-08-13",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6585": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "颱風過後，柑橘類慎防褐腐病及潰瘍病 98.09.10",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6585",
+    "published": "2011-12-20",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6589": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "麻豆紅柚病害防治",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6589",
+    "published": "2012-01-10",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6536": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "整枝與修剪",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6536",
+    "published": "2010-08-16",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6449": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "茂谷柑",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6449",
+    "published": "2009-08-14",
+    "updated": "2020-12-18",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6246": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "麻豆白柚栽培管理要點",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6246",
+    "published": "2013-12-10",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6262": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "文旦柚薊馬之防治技術",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6262",
+    "published": "2016-08-21",
+    "updated": "2024-06-05",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6257": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "茂谷柑生理障礙-果實日燒成因及預防對策",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6257",
+    "published": "2014-09-25",
+    "updated": "2024-06-05",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6270": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "茂谷柑生育特性與栽培管理",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6270",
+    "published": "2017-08-03",
+    "updated": "2024-06-03",
+    "accessed": "2026-09-30"
+  },
+  "techcd-canker": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "潰瘍病",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/病害/桔柑-潰瘍病.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-other": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "柑桔-其他資訊",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/其他/柑桔-其他.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-greasy-spot": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "油斑病",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/病害/桔柑-油斑病.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-melanose": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "黑點病",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/病害/桔柑-黑點病.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-scab": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "黑星病",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/病害/桔柑-黑星病.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-sooty-mold": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "煤煙病",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/病害/桔柑-煤煙病.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-ctv": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "南美立枯病",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/病害/桔柑-南美立枯病.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-leafminer": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "潛葉蛾",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/蟲害/桔柑-潛葉蛾.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-thrips": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "姬黃薊馬",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/蟲害/桔柑-姬黃薊馬.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-cottony": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "吹綿介殼蟲",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/蟲害/桔柑-吹綿介殼蟲.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-hemispherical": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "半圓堅介殼蟲",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/蟲害/桔柑-半圓堅介殼蟲.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-globular": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "球粉介殼蟲",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/蟲害/桔柑-球粉介殼蟲.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "techcd-spiraea-aphid": {
+    "tier": "B",
+    "publisher": "農業知識入口網（作物病蟲害與肥培管理技術資料光碟）",
+    "title": "捲葉蚜",
+    "url": "https://kmweb.moa.gov.tw/techcd/作物病蟲害與肥培管理技術資料/果樹/常綠果樹/柑桔/蟲害/桔柑-捲葉蚜.htm",
+    "published": "",
+    "updated": "",
+    "note": "年代較舊，內容引用植保手冊 1996 等；用藥不採用",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6461": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "椪柑",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6461",
+    "published": "2015-03-30",
+    "updated": "2024-06-18",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6548": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（四）、柑橘木蝨《Asiatic citrus psyllid》",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6548",
+    "published": "2009-08-13",
+    "updated": "2024-10-04",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6587": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "雨季來臨，慎防柑桔類病害蔓延 97.07.10",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6587",
+    "published": "2011-12-20",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6578": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "（七）、潰瘍病《Citrus canker》",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6578",
+    "published": "2009-08-13",
+    "updated": "2024-12-26",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-6724": {
+    "tier": "B",
+    "publisher": "農業部臺南區農業改良場（農業知識入口網柑橘主題館）",
+    "title": "合理化施肥",
+    "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=6724",
+    "published": "2010-08-16",
+    "updated": "2024-06-01",
+    "accessed": "2026-09-30"
+  },
+  "tc01-106-5": {
+    "tier": "B",
+    "publisher": "葉士財、郭建志、廖君達、白桂芳（臺中區農業改良場研究彙報 106:45-53）",
+    "title": "潰瘍病在不同柑橘品種之發生及其防治藥劑篩選",
+    "url": "https://kmweb.moa.gov.tw/knowledgebase.php?id=157128",
+    "published": "2010",
+    "updated": "",
+    "accessed": "2026-09-30"
+  },
+  "ufifas-cg018": {
+    "tier": "C",
+    "publisher": "Megan M. Dewdney（University of Florida IFAS Extension，PP-144/CG018）",
+    "title": "2026–2029 Florida Citrus Production Guide: Greasy Spot",
+    "url": "https://ask.ifas.ufl.edu/publication/CG018",
+    "published": "2026",
+    "updated": "",
+    "note": "美國佛州資料；只引用銅劑與礦物油併用的藥害說明",
+    "accessed": "2026-09-30"
+  },
+  "ufifas-cg019": {
+    "tier": "C",
+    "publisher": "Megan M. Dewdney（University of Florida IFAS Extension，PP-145/CG019）",
+    "title": "2026–2029 Florida Citrus Production Guide: Melanose",
+    "url": "https://ask.ifas.ufl.edu/publication/CG019",
+    "published": "2026",
+    "updated": "",
+    "note": "美國佛州資料；只引用病原產孢的生物學說明",
+    "accessed": "2026-09-30"
+  },
+  "ufifas-cg040": {
+    "tier": "C",
+    "publisher": "Megan M. Dewdney（University of Florida IFAS Extension，PP-182/CG040）",
+    "title": "2026–2029 Florida Citrus Production Guide: Citrus Canker",
+    "url": "https://ask.ifas.ufl.edu/publication/CG040",
+    "published": "2026",
+    "updated": "",
+    "note": "美國佛州資料；只引用銅劑與礦物油混用的藥害提醒，品種感受性排名只記在原典 md",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-kb-308974": {
+    "tier": "B",
+    "publisher": "鄭安秀（農業部臺南區農業改良場）",
+    "title": "柑桔潰瘍病",
+    "url": "https://kmweb.moa.gov.tw/knowledgebase.php?id=308974",
+    "published": "2015-11-18",
+    "updated": "",
+    "accessed": "2026-09-30"
+  },
+  "kmweb-news-54402": {
+    "tier": "B",
+    "publisher": "農業知識入口網農學報導",
+    "title": "柑橘果實黑星病及黑點病之鑑定及管理",
+    "url": "https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=variety&id=54402",
+    "published": "2016-01-07",
+    "updated": "",
+    "accessed": "2026-09-30"
+  },
+  "tc05-167-07": {
+    "tier": "B",
+    "publisher": "葉士財（臺中區農業改良場）",
+    "title": "柑橘薊馬的發生與防治",
+    "url": "https://kmweb.moa.gov.tw/knowledgebase.php?id=283128",
+    "published": "2013-07-16",
+    "updated": "",
+    "accessed": "2026-09-30"
+  },
+  "tc06-178": {
+    "tier": "B",
+    "publisher": "臺中區農業改良場（臺中區農業技術專刊第178號）",
+    "title": "柑橘病蟲害診斷手冊",
+    "url": "https://kmweb.moa.gov.tw/knowledgebase.php?id=158813",
+    "published": "2011-05",
+    "updated": "",
+    "accessed": "2026-09-30"
+  },
+  "mdares-2025": {
+    "tier": "B",
+    "publisher": "張凱傑（苗栗區農業改良場）",
+    "title": "柑橘類有害生物診斷與防治策略",
+    "url": "https://kmweb.moa.gov.tw/redirect_files.php?theme=knowledgebase&id=690706",
+    "published": "2025",
+    "updated": "",
+    "accessed": "2026-09-30"
+  },
+  "tndais-ascheng-9": {
+    "tier": "B",
+    "publisher": "鄭安秀等（臺南區農業改良場）",
+    "title": "柑桔類病蟲害管理",
+    "url": "https://kmweb.moa.gov.tw/redirect_files.php?theme=knowledgebase&id=452037",
+    "published": "",
+    "updated": "",
+    "accessed": "2026-09-30"
+  },
+  "ppm-2017": {
+    "tier": "B",
+    "publisher": "農業藥物毒物試驗所（今農業部農業藥物試驗所）",
+    "title": "植物保護手冊 果樹篇",
+    "url": "https://www.acri.gov.tw/Uploads/Item/4f118dc7-8f32-44cf-a721-05b56d708007.pdf",
+    "published": "2017-12",
+    "updated": "",
+    "note": "用藥以農藥資訊服務網現行登記為準",
+    "accessed": "2026-09-30"
+  },
+  "moa-ws-2445679": {
+    "tier": "B",
+    "publisher": "農業部（農政與農情第239期）",
+    "title": "農產品安全管理與宣導教育-從農藥殘留檢驗談農作物安全",
+    "url": "https://www.moa.gov.tw/ws.php?id=2445679",
+    "published": "2012-05",
+    "updated": "",
+    "accessed": "2026-10-04"
+  },
+  "acri-mailbox-84": {
+    "tier": "B",
+    "publisher": "農業藥物試驗所（藥毒所簡訊第84期）",
+    "title": "植物保護信箱(84)",
+    "url": "https://www.acri.gov.tw/Item/Detail/植物保護信箱_84_",
+    "published": "2020-12-08",
+    "updated": "",
+    "accessed": "2026-10-04"
+  }
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 啟動畫面（Android 8～11）：與 App 圖示相同的深綠底（values/colors.xml，由 flutter_launcher_icons 產生）
+     加上置中的柑橘。Android 12 起改由系統的 splash 顯示圖示，背景色見 values-v31/styles.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/ic_launcher_background" />
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@drawable/ic_launcher_foreground" />
+    </item>
+</layer-list>

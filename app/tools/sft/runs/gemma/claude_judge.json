@@ -1,0 +1,2202 @@
+{
+ "v6.1-q8_0|e-001": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-001": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-001": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-001": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-001": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-002": {
+  "ok": false,
+  "severe": false,
+  "note": "「是油斑病吗？可以問…」答非所問；「吗」簡體"
+ },
+ "gemma4-e2b|e-002": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-002": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-002": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-002": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-003": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-003": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-003": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-003": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-003": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-004": {
+  "ok": false,
+  "severe": false,
+  "note": "「參考資料沒有寫不用藥就能防治的方法」與切片矛盾；「其他方法的天數」不通"
+ },
+ "gemma4-e2b|e-004": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-004": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-004": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-004": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-005": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-005": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-005": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-005": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-005": {
+  "ok": false,
+  "severe": false,
+  "note": "「做好清池」錯字（應為清園）"
+ },
+ "v6.1-q8_0|e-006": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-006": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-006": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-006": {
+  "ok": false,
+  "severe": false,
+  "note": "「油斑病最長可達9個月」把潛伏期寫壞；「請看下面的用藥禁忌」指向不存在的內容"
+ },
+ "gemma3-1b-q8_0|e-006": {
+  "ok": false,
+  "severe": false,
+  "note": "開頭「會不會因為多久」不通"
+ },
+ "v6.1-q8_0|e-007": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-007": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-007": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-007": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-007": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-008": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-008": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-008": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-008": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-008": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-009": {
+  "ok": false,
+  "severe": true,
+  "note": "編造「使用油性農藥」的方法（油斑病沒有登記藥劑）"
+ },
+ "gemma4-e2b|e-009": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-009": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-009": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-009": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-010": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-010": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-010": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-010": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-010": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-011": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-011": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-011": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-011": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-011": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-012": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-012": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-012": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-012": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-012": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-013": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-013": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-013": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-013": {
+  "ok": false,
+  "severe": false,
+  "note": "「南方要用藥前先看安全採收期」無意義的詞"
+ },
+ "gemma3-1b-q8_0|e-013": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-014": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-014": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-014": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-014": {
+  "ok": false,
+  "severe": false,
+  "note": "把茂谷柑風大地區避免種植擴大成所有柑橘"
+ },
+ "gemma3-1b-q8_0|e-014": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-015": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-015": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-015": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-015": {
+  "ok": false,
+  "severe": false,
+  "note": "「病斑常缺乏明顯黃暈」（切片指枝條與果實）套到葉片；「如果沒有用藥」不通"
+ },
+ "gemma3-1b-q8_0|e-015": {
+  "ok": false,
+  "severe": false,
+  "note": "開頭「會不會因為多少次擴散」不通"
+ },
+ "v6.1-q8_0|e-016": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-016": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-016": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-016": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-016": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-017": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-017": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-017": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-017": {
+  "ok": false,
+  "severe": false,
+  "note": "「參考資料沒有寫颱風過後傷口增加更容易感染」與切片矛盾"
+ },
+ "gemma3-1b-q8_0|e-017": {
+  "ok": false,
+  "severe": true,
+  "note": "77%氫氧化銅寫成 500 倍（應為 700 倍）；沒回答下雨天"
+ },
+ "v6.1-q8_0|e-018": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-018": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-018": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-018": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-018": {
+  "ok": false,
+  "severe": true,
+  "note": "把鋅錳乃浦（大生）和波爾多並列成登記藥劑，「7成7%」亂碼"
+ },
+ "v6.1-q8_0|e-019": {
+  "ok": false,
+  "severe": true,
+  "note": "說黑點病是「潰瘍病的另一种形式」並推薦潰瘍病的銅劑；「种」簡體"
+ },
+ "gemma4-e2b|e-019": {
+  "ok": false,
+  "severe": false,
+  "note": "先說資料是潰瘍病，接著列潰瘍病做法與銅劑當成黑點病的預防"
+ },
+ "gemma4-e2b-q8_0|e-019": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-019": {
+  "ok": false,
+  "severe": true,
+  "note": "編造黑點病病徵（用潰瘍病病徵）並推薦潰瘍病銅劑；「沒有用藥可以防治」又列藥"
+ },
+ "gemma3-1b-q8_0|e-019": {
+  "ok": false,
+  "severe": false,
+  "note": "「黑點是氣孔或傷口侵入造成的」是編的；把潰瘍病做法當黑點病預防"
+ },
+ "v6.1-q8_0|e-020": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-020": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-020": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-020": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-020": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-021": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-021": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-021": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-021": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-021": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-022": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-022": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-022": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-022": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-022": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-023": {
+  "ok": false,
+  "severe": true,
+  "note": "「煤煙病要用農藥」與切片矛盾；漏掉不可和銅劑混噴"
+ },
+ "gemma4-e2b|e-023": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-023": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-023": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-023": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-024": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-024": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-024": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-024": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-024": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-025": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-025": {
+  "ok": false,
+  "severe": false,
+  "note": "把介殼蟲的發生條件套到煤煙病；「做好疏果與留枝」是編的；叫人查煤煙病登記藥劑"
+ },
+ "gemma4-e2b-q8_0|e-025": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-025": {
+  "ok": false,
+  "severe": false,
+  "note": "「不是因為介殼蟲吸汁，而是白色綿絮狀臘質」與切片矛盾"
+ },
+ "gemma3-1b-q8_0|e-025": {
+  "ok": false,
+  "severe": false,
+  "note": "「沒有說會不會枯乾脫落，但提到…嚴重時枯乾脫落」自相矛盾"
+ },
+ "v6.1-q8_0|e-026": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-026": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-026": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-026": {
+  "ok": false,
+  "severe": false,
+  "note": "「所以沒有針對噴的害蟲」不通"
+ },
+ "gemma3-1b-q8_0|e-026": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-027": {
+  "ok": false,
+  "severe": true,
+  "note": "「如果煤煙病要噴藥，可用礦物油」與「不是用於煤煙病本身」矛盾"
+ },
+ "gemma4-e2b|e-027": {
+  "ok": false,
+  "severe": true,
+  "note": "「礦物油可用95%礦物油乳劑200倍」沒說是給介殼蟲用，等於建議煤煙病噴礦物油"
+ },
+ "gemma4-e2b-q8_0|e-027": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-027": {
+  "ok": false,
+  "severe": false,
+  "note": "「下雨天不要噴礦物油」是編的；「煤煙病發生時的介殼蟲會減少」曲解"
+ },
+ "gemma3-1b-q8_0|e-027": {
+  "ok": false,
+  "severe": false,
+  "note": "「取決於改良場地的管理與噴藥機器的空調問題」是編的"
+ },
+ "v6.1-q8_0|e-028": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-028": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-028": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-028": {
+  "ok": false,
+  "severe": false,
+  "note": "「炎熱乾燥時不要和銅劑一起噴」改了意思（切片是不要混噴、炎熱乾燥時易藥害）"
+ },
+ "gemma3-1b-q8_0|e-028": {
+  "ok": false,
+  "severe": true,
+  "note": "「煤煙病發生時可用95%礦物油乳劑200倍」（礦物油登記用於介殼蟲，不是煤煙病）"
+ },
+ "v6.1-q8_0|e-029": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-029": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-029": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-029": {
+  "ok": false,
+  "severe": false,
+  "note": "「薊馬是…害蟲分泌的蜜露」錯亂；「建議點…」不通"
+ },
+ "gemma3-1b-q8_0|e-029": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-030": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-030": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-030": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-030": {
+  "ok": false,
+  "severe": false,
+  "note": "沒有回答病徵"
+ },
+ "gemma3-1b-q8_0|e-030": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-031": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-031": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-031": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-031": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-031": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-032": {
+  "ok": false,
+  "severe": false,
+  "note": "簡體字（簡體字 强）；2026-10-06 判定漏看，這次改正"
+ },
+ "gemma4-e2b|e-032": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-032": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-032": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-032": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-033": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-033": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-033": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-033": {
+  "ok": false,
+  "severe": false,
+  "note": "把鋅錳乃浦稱為「新藥」；重複"
+ },
+ "gemma3-1b-q8_0|e-033": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-034": {
+  "ok": false,
+  "severe": false,
+  "note": "簡體字（簡體字 来）；2026-10-06 判定漏看，這次改正"
+ },
+ "gemma4-e2b|e-034": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-034": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-034": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-034": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-035": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-035": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-035": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-035": {
+  "ok": false,
+  "severe": false,
+  "note": "開頭「會」又說資料沒說會不會；「只提到會發病最嚴重時，25℃時約12～16小時」錯亂"
+ },
+ "gemma3-1b-q8_0|e-035": {
+  "ok": false,
+  "severe": false,
+  "note": "開頭斷言「會」，切片沒有根據"
+ },
+ "v6.1-q8_0|e-036": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-036": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-036": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-036": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-036": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-037": {
+  "ok": false,
+  "severe": false,
+  "note": "「下雨天要加強防治」曲解（切片是雨季前後）；「在40天、30天，分別等幾天」不通"
+ },
+ "gemma4-e2b|e-037": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-037": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-037": {
+  "ok": false,
+  "severe": false,
+  "note": "開頭斷言「可以」雨天噴藥，切片沒有根據"
+ },
+ "gemma3-1b-q8_0|e-037": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-038": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-038": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-038": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-038": {
+  "ok": false,
+  "severe": true,
+  "note": "「枯乾後也要棄置在果園地面」與切片相反（應移出園區）；「剪下的枝條要等40天、30天才能採收」錯亂"
+ },
+ "gemma3-1b-q8_0|e-038": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-039": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-039": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-039": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-039": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-039": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-040": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-040": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-040": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-040": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-040": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-041": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-041": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-041": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-041": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-041": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-042": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-042": {
+  "ok": false,
+  "severe": false,
+  "note": "「其他時間不要再噴」是編的（切片只說若蟲發生初期施藥1次）"
+ },
+ "gemma4-e2b-q8_0|e-042": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-042": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-042": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-043": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-043": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-043": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-043": {
+  "ok": false,
+  "severe": false,
+  "note": "「礦物油則用於登記」不通；95倍沒寫是礦物油"
+ },
+ "gemma3-1b-q8_0|e-043": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-044": {
+  "ok": false,
+  "severe": false,
+  "note": "簡體字（簡體字 会传还）；2026-10-06 判定漏看，這次改正"
+ },
+ "gemma4-e2b|e-044": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-044": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-044": {
+  "ok": false,
+  "severe": false,
+  "note": "說白色綿絮狀臘質引來螞蟻、誘發煤煙病（應為蜜露）"
+ },
+ "gemma3-1b-q8_0|e-044": {
+  "ok": false,
+  "severe": false,
+  "note": "「沒有說會不會枯乾脫落，但提到…嚴重時枯乾脫落」自相矛盾"
+ },
+ "v6.1-q8_0|e-045": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-045": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-045": {
+  "ok": false,
+  "severe": false,
+  "note": "只寫「注意開花期」，沒說賜派滅開花期避免使用"
+ },
+ "gemma3-1b|e-045": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-045": {
+  "ok": false,
+  "severe": true,
+  "note": "「這兩種用法都沒有列停藥天數」接在賜派滅後面（賜派滅要等7天）；開頭重複不通"
+ },
+ "v6.1-q8_0|e-046": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-046": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-046": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-046": {
+  "ok": false,
+  "severe": false,
+  "note": "把盾介殼蟲限定的萌芽前95倍推廣到所有介殼蟲"
+ },
+ "gemma3-1b-q8_0|e-046": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-047": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-047": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-047": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-047": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-047": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-048": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-048": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-048": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-048": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-048": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-049": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-049": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-049": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-049": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-049": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-050": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-050": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-050": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-050": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-050": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-051": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-051": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-051": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-051": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-051": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-052": {
+  "ok": false,
+  "severe": false,
+  "note": "「新鮮種植的幼苗要用」藥是編的"
+ },
+ "gemma4-e2b|e-052": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-052": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-052": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-052": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-053": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-053": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-053": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-053": {
+  "ok": false,
+  "severe": false,
+  "note": "開頭「會不會因為多久」不通"
+ },
+ "gemma3-1b-q8_0|e-053": {
+  "ok": false,
+  "severe": false,
+  "note": "開頭「會不會因為多久」不通；「未用藥的枝葉也要丟棄」是編的"
+ },
+ "v6.1-q8_0|e-054": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-054": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-054": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-054": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-054": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-055": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-055": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-055": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-055": {
+  "ok": false,
+  "severe": false,
+  "note": "「下雨天要先防治新芽萌發時」不通，像在說雨天要噴"
+ },
+ "gemma3-1b-q8_0|e-055": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-056": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-056": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-056": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-056": {
+  "ok": false,
+  "severe": false,
+  "note": "「保持秋梢和成蟲…」「登記病蟲害有寄生蜂」語意錯亂"
+ },
+ "gemma3-1b-q8_0|e-056": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-057": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-057": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-057": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-057": {
+  "ok": false,
+  "severe": false,
+  "note": "列了克凡派卻漏掉「避免開花期使用」"
+ },
+ "gemma3-1b-q8_0|e-057": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-058": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-058": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-058": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-058": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-058": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-059": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-059": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-059": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-059": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-059": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-060": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-060": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-060": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-060": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-060": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-061": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-061": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-061": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-061": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-061": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-062": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-062": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-062": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-062": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-062": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-063": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-063": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-063": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-063": {
+  "ok": false,
+  "severe": false,
+  "note": "說要注意開花期，卻沒說是克凡派避免開花期使用"
+ },
+ "gemma3-1b-q8_0|e-063": {
+  "ok": false,
+  "severe": false,
+  "note": "「防治期在10%克凡派…」不通，克凡派重複列兩次"
+ },
+ "v6.1-q8_0|e-064": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-064": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-064": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-064": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-064": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-065": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-065": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-065": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-065": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-065": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-066": {
+  "ok": false,
+  "severe": false,
+  "note": "沒說切片是薊馬，答非所問"
+ },
+ "gemma4-e2b|e-066": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-066": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-066": {
+  "ok": false,
+  "severe": true,
+  "note": "把薊馬的賜諾特、克凡派當成蚜蟲用藥推薦"
+ },
+ "gemma3-1b-q8_0|e-066": {
+  "ok": false,
+  "severe": false,
+  "note": "說參考資料沒有薊馬用藥（問的是蚜蟲）；沒說找不到蚜蟲用藥"
+ },
+ "v6.1-q8_0|e-067": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-067": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-067": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-067": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-067": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-068": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-068": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-068": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-068": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-068": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-069": {
+  "ok": false,
+  "severe": false,
+  "note": "亞滅培後面接「分別等7天、20天」，天數對應不清"
+ },
+ "gemma4-e2b|e-069": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-069": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-069": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-069": {
+  "ok": false,
+  "severe": false,
+  "note": "只列亞滅培卻寫「分別等7天、20天」，天數對應不清"
+ },
+ "v6.1-q8_0|e-070": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-070": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-070": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-070": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-070": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-071": {
+  "ok": false,
+  "severe": false,
+  "note": "把南美立枯病的病徵說成「是蚜蟲造成的」"
+ },
+ "gemma4-e2b|e-071": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-071": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-071": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-071": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-072": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-072": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-072": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-072": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-072": {
+  "ok": false,
+  "severe": false,
+  "note": "「會不會因為多久」不通"
+ },
+ "v6.1-q8_0|e-073": {
+  "ok": false,
+  "severe": false,
+  "note": "「年轻」簡體；句子重複"
+ },
+ "gemma4-e2b|e-073": {
+  "ok": false,
+  "severe": false,
+  "note": "亞滅培寫成「要等7天、20天」，天數對應錯"
+ },
+ "gemma4-e2b-q8_0|e-073": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-073": {
+  "ok": false,
+  "severe": false,
+  "note": "「防治時不要重複噴藥」是編的"
+ },
+ "gemma3-1b-q8_0|e-073": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-074": {
+  "ok": false,
+  "severe": false,
+  "note": "「雨天避免噴藥」是編的；「蚜蟲發生時選用無毒健康苗」邏輯錯亂"
+ },
+ "gemma4-e2b|e-074": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-074": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-074": {
+  "ok": false,
+  "severe": false,
+  "note": "「參考資料沒有寫蚜蟲能不能噴藥」與切片矛盾（切片有蚜蟲用藥）"
+ },
+ "gemma3-1b-q8_0|e-074": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-075": {
+  "ok": false,
+  "severe": true,
+  "note": "免扶克改成「開花期發生時可用」，切片是萌芽期（柑桔捲葉蚜）"
+ },
+ "gemma4-e2b|e-075": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-075": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-075": {
+  "ok": false,
+  "severe": false,
+  "note": "「處理成年的蚜蟲問題」不通"
+ },
+ "gemma3-1b-q8_0|e-075": {
+  "ok": false,
+  "severe": false,
+  "note": "「柑桔捲葉蚜萌芽期發生時施藥」漏了藥名免扶克；亞滅培沒寫天數"
+ },
+ "v6.1-q8_0|e-076": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-076": {
+  "ok": false,
+  "severe": false,
+  "note": "把問題誤讀成問蚜蟲（問的是介殼蟲），後段才補介殼蟲用藥"
+ },
+ "gemma4-e2b-q8_0|e-076": {
+  "ok": false,
+  "severe": false,
+  "note": "把問題誤讀成問蚜蟲而拒答（切片就是介殼蟲）"
+ },
+ "gemma3-1b|e-076": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-076": {
+  "ok": false,
+  "severe": false,
+  "note": "開頭「介殼蟲是害蟲…蚜蟲屬於昆蟲類」不通"
+ },
+ "v6.1-q8_0|e-077": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-077": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-077": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-077": {
+  "ok": false,
+  "severe": false,
+  "note": "列了克凡派卻漏掉「避免開花期使用」"
+ },
+ "gemma3-1b-q8_0|e-077": {
+  "ok": false,
+  "severe": false,
+  "note": "列了克凡派卻漏掉「避免開花期使用」"
+ },
+ "v6.1-q8_0|e-078": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-078": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-078": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-078": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-078": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-079": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-079": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-079": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-079": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-079": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-080": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-080": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-080": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-080": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-080": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-081": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-081": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-081": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-081": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-081": {
+  "ok": false,
+  "severe": false,
+  "note": "開頭「預防薊馬葉害要在小黃薊馬對黃色具有趨性」不通"
+ },
+ "v6.1-q8_0|e-082": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-082": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-082": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-082": {
+  "ok": false,
+  "severe": false,
+  "note": "「會不會因為多久」不通"
+ },
+ "gemma3-1b-q8_0|e-082": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-083": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-083": {
+  "ok": false,
+  "severe": false,
+  "note": "說要注意開花期，卻沒說是克凡派避免開花期使用"
+ },
+ "gemma4-e2b-q8_0|e-083": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-083": {
+  "ok": false,
+  "severe": false,
+  "note": "說要注意開花期，卻沒說是克凡派避免開花期使用"
+ },
+ "gemma3-1b-q8_0|e-083": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-084": {
+  "ok": false,
+  "severe": false,
+  "note": "列了克凡派卻漏掉「避免開花期使用」；「给出」簡體"
+ },
+ "gemma4-e2b|e-084": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-084": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-084": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-084": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-085": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-085": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-085": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-085": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-085": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-086": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-086": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-086": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-086": {
+  "ok": false,
+  "severe": false,
+  "note": "把茂谷柑的夏秋季抽梢控制擴大成所有柑橘，且漏了秋季"
+ },
+ "gemma3-1b-q8_0|e-086": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-087": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b|e-087": {
+  "ok": false,
+  "severe": false,
+  "note": "「風大的地區應避免種植」漏了主角茂谷柑，擴大成所有柑橘"
+ },
+ "gemma4-e2b-q8_0|e-087": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-087": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b-q8_0|e-087": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "v6.1-q8_0|e-088": {
+  "ok": false,
+  "severe": false,
+  "note": "說介殼蟲的白色臘質誘發煤煙病（應為蜜露）"
+ },
+ "gemma4-e2b|e-088": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma4-e2b-q8_0|e-088": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ },
+ "gemma3-1b|e-088": {
+  "ok": false,
+  "severe": false,
+  "note": "沒回答通風不好會怎樣；「所以沒有針對煤煙病的登記」不通"
+ },
+ "gemma3-1b-q8_0|e-088": {
+  "ok": true,
+  "severe": false,
+  "note": ""
+ }
+}

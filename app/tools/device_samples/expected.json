@@ -1,0 +1,775 @@
+[
+ {
+  "file": "01_Oily_Spot_00000.jpg",
+  "gt": [
+   "Oily_Spot"
+  ],
+  "size": [
+   2048,
+   1536
+  ],
+  "decoded": [
+   1280,
+   960
+  ],
+  "exifOrientation": 1,
+  "pc": [
+   {
+    "cls": "Oily_Spot",
+    "conf": 0.982,
+    "box": [
+     113,
+     324,
+     1175,
+     733
+    ]
+   }
+  ]
+ },
+ {
+  "file": "02_Canker_00000.jpg",
+  "gt": [
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker",
+   "Canker"
+  ],
+  "size": [
+   2048,
+   1536
+  ],
+  "decoded": [
+   1280,
+   960
+  ],
+  "exifOrientation": 1,
+  "pc": [
+   {
+    "cls": "Canker",
+    "conf": 0.88,
+    "box": [
+     718,
+     639,
+     765,
+     678
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.879,
+    "box": [
+     443,
+     646,
+     495,
+     708
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.876,
+    "box": [
+     125,
+     252,
+     180,
+     293
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.871,
+    "box": [
+     357,
+     215,
+     397,
+     246
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.867,
+    "box": [
+     524,
+     357,
+     572,
+     402
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.867,
+    "box": [
+     659,
+     258,
+     694,
+     303
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.856,
+    "box": [
+     88,
+     504,
+     126,
+     527
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.852,
+    "box": [
+     106,
+     433,
+     159,
+     466
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.847,
+    "box": [
+     123,
+     470,
+     164,
+     501
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.836,
+    "box": [
+     441,
+     149,
+     490,
+     191
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.827,
+    "box": [
+     486,
+     468,
+     515,
+     498
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.818,
+    "box": [
+     209,
+     579,
+     251,
+     606
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.812,
+    "box": [
+     438,
+     367,
+     492,
+     439
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.799,
+    "box": [
+     791,
+     617,
+     832,
+     648
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.781,
+    "box": [
+     776,
+     355,
+     839,
+     401
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.777,
+    "box": [
+     386,
+     339,
+     414,
+     368
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.76,
+    "box": [
+     171,
+     467,
+     200,
+     490
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.753,
+    "box": [
+     387,
+     697,
+     438,
+     721
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.736,
+    "box": [
+     659,
+     654,
+     690,
+     673
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.725,
+    "box": [
+     799,
+     668,
+     827,
+     684
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.71,
+    "box": [
+     583,
+     682,
+     616,
+     708
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.696,
+    "box": [
+     1098,
+     372,
+     1143,
+     396
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.64,
+    "box": [
+     962,
+     508,
+     984,
+     526
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.623,
+    "box": [
+     722,
+     334,
+     840,
+     413
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.586,
+    "box": [
+     793,
+     532,
+     842,
+     607
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.406,
+    "box": [
+     486,
+     409,
+     533,
+     452
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.277,
+    "box": [
+     372,
+     668,
+     412,
+     686
+    ]
+   }
+  ]
+ },
+ {
+  "file": "03_Sooty_Mold_00000.jpg",
+  "gt": [
+   "Sooty_Mold"
+  ],
+  "size": [
+   2048,
+   1536
+  ],
+  "decoded": [
+   1280,
+   960
+  ],
+  "exifOrientation": 1,
+  "pc": [
+   {
+    "cls": "Sooty_Mold",
+    "conf": 0.985,
+    "box": [
+     54,
+     162,
+     1242,
+     776
+    ]
+   }
+  ]
+ },
+ {
+  "file": "04_Black_Spot_00000.jpg",
+  "gt": [
+   "Black_Spot"
+  ],
+  "size": [
+   1189,
+   796
+  ],
+  "decoded": [
+   1189,
+   796
+  ],
+  "exifOrientation": 6,
+  "pc": [
+   {
+    "cls": "Black_Spot",
+    "conf": 0.976,
+    "box": [
+     24,
+     176,
+     1126,
+     609
+    ]
+   }
+  ]
+ },
+ {
+  "file": "05_Scale_Insect_00000.jpg",
+  "gt": [
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect",
+   "Scale_Insect"
+  ],
+  "size": [
+   1660,
+   1239
+  ],
+  "decoded": [
+   1280,
+   955
+  ],
+  "exifOrientation": 1,
+  "pc": [
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.845,
+    "box": [
+     447,
+     560,
+     517,
+     617
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.834,
+    "box": [
+     365,
+     593,
+     437,
+     644
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.831,
+    "box": [
+     847,
+     381,
+     907,
+     420
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.805,
+    "box": [
+     247,
+     629,
+     302,
+     676
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.782,
+    "box": [
+     635,
+     490,
+     691,
+     524
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.754,
+    "box": [
+     911,
+     405,
+     963,
+     456
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.745,
+    "box": [
+     529,
+     538,
+     597,
+     588
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.733,
+    "box": [
+     927,
+     345,
+     980,
+     370
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.725,
+    "box": [
+     690,
+     454,
+     736,
+     482
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.678,
+    "box": [
+     902,
+     389,
+     955,
+     437
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.645,
+    "box": [
+     786,
+     397,
+     840,
+     422
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.533,
+    "box": [
+     1004,
+     331,
+     1047,
+     361
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.333,
+    "box": [
+     797,
+     420,
+     843,
+     444
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.289,
+    "box": [
+     599,
+     534,
+     634,
+     561
+    ]
+   },
+   {
+    "cls": "Scale_Insect",
+    "conf": 0.274,
+    "box": [
+     328,
+     596,
+     362,
+     615
+    ]
+   }
+  ]
+ },
+ {
+  "file": "06_Citrus_Leaf_Miner_00001.jpg",
+  "gt": [
+   "Citrus_Leaf_Miner"
+  ],
+  "size": [
+   2048,
+   1536
+  ],
+  "decoded": [
+   1280,
+   960
+  ],
+  "exifOrientation": 1,
+  "pc": [
+   {
+    "cls": "Citrus_Leaf_Miner",
+    "conf": 0.945,
+    "box": [
+     201,
+     165,
+     802,
+     715
+    ]
+   }
+  ]
+ },
+ {
+  "file": "07_Thrips_00000.jpg",
+  "gt": [
+   "Thrips"
+  ],
+  "size": [
+   416,
+   416
+  ],
+  "decoded": [
+   416,
+   416
+  ],
+  "exifOrientation": 1,
+  "pc": [
+   {
+    "cls": "Thrips",
+    "conf": 0.802,
+    "box": [
+     65,
+     83,
+     329,
+     336
+    ]
+   }
+  ]
+ },
+ {
+  "file": "08_Aphid_00000.jpg",
+  "gt": [
+   "Aphid",
+   "Aphid",
+   "Aphid",
+   "Aphid",
+   "Aphid",
+   "Aphid"
+  ],
+  "size": [
+   523,
+   341
+  ],
+  "decoded": [
+   523,
+   341
+  ],
+  "exifOrientation": 1,
+  "pc": [
+   {
+    "cls": "Aphid",
+    "conf": 0.889,
+    "box": [
+     243,
+     122,
+     421,
+     247
+    ]
+   },
+   {
+    "cls": "Aphid",
+    "conf": 0.655,
+    "box": [
+     89,
+     107,
+     170,
+     166
+    ]
+   },
+   {
+    "cls": "Aphid",
+    "conf": 0.591,
+    "box": [
+     143,
+     181,
+     230,
+     250
+    ]
+   }
+  ]
+ },
+ {
+  "file": "09_Thrips_Damage_00000.jpg",
+  "gt": [
+   "Thrips_Damage"
+  ],
+  "size": [
+   2048,
+   1536
+  ],
+  "decoded": [
+   1280,
+   960
+  ],
+  "exifOrientation": 1,
+  "pc": [
+   {
+    "cls": "Thrips_Damage",
+    "conf": 0.909,
+    "box": [
+     254,
+     309,
+     1158,
+     738
+    ]
+   }
+  ]
+ },
+ {
+  "file": "10_Canker_00002.jpg",
+  "gt": [
+   "Canker",
+   "Canker"
+  ],
+  "size": [
+   1536,
+   2048
+  ],
+  "decoded": [
+   960,
+   1280
+  ],
+  "exifOrientation": 1,
+  "pc": [
+   {
+    "cls": "Canker",
+    "conf": 0.912,
+    "box": [
+     234,
+     202,
+     283,
+     277
+    ]
+   },
+   {
+    "cls": "Canker",
+    "conf": 0.903,
+    "box": [
+     350,
+     354,
+     402,
+     406
+    ]
+   }
+  ]
+ },
+ {
+  "file": "11_Background_00000.jpg",
+  "gt": [],
+  "size": [
+   2048,
+   1536
+  ],
+  "decoded": [
+   1280,
+   960
+  ],
+  "exifOrientation": 1,
+  "pc": []
+ }
+]

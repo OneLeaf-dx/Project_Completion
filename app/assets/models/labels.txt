@@ -1,0 +1,9 @@
+Oily_Spot
+Canker
+Sooty_Mold
+Black_Spot
+Scale_Insect
+Citrus_Leaf_Miner
+Thrips
+Aphid
+Thrips_Damage

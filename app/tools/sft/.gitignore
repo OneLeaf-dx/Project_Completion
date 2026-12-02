@@ -1,0 +1,8 @@
+# 產生的中間檔
+data/dataset_draft.jsonl
+data/para_questions.json
+__pycache__/
+# Colab 流程的輸出：模型檔與分段、記錄（含工作階段網址）不進版控
+runs/*/*.gguf
+runs/*/v6.part*
+runs/*/pipeline.log

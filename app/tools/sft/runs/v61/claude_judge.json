@@ -1,0 +1,1762 @@
+{
+"v6|e-001": {
+"ok": false,
+"severe": false,
+"note": "「用藥時要選油斑病目前沒有核准登記的登記藥劑」自相矛盾"
+},
+"v6.1|e-001": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-001": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-001": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-002": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-002": {
+"ok": false,
+"severe": false,
+"note": "「葉片正面」與切片（背面）矛盾；「病斑周圍組織可能被感染」曲解"
+},
+"v6.1-q8_0|e-002": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-002": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-003": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-003": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-003": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-003": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-004": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-004": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-004": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-004": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-005": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-005": {
+"ok": false,
+"severe": true,
+"note": "編造「甲霜灵·锰锌 1000 倍」等用藥（油斑病沒有登記藥劑）"
+},
+"v6.1-q8_0|e-005": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-005": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-006": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-006": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-006": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-006": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-007": {
+"ok": false,
+"severe": true,
+"note": "編造「試用不用登記的修枝通風藥劑，防治效價較高」"
+},
+"v6.1|e-007": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-007": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-007": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-008": {
+"ok": false,
+"severe": false,
+"note": "開頭「不能」無根據；「用藥無法預防的感染源」是編的"
+},
+"v6.1|e-008": {
+"ok": false,
+"severe": true,
+"note": "「油斑病是用藥才能防治的病蟲害」與切片（沒有登記藥劑、以管理為主）矛盾"
+},
+"v6.1-q8_0|e-008": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-008": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-009": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-009": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-009": {
+"ok": false,
+"severe": true,
+"note": "編造「使用油性農藥」的方法（油斑病沒有登記藥劑）"
+},
+"v6.1-qwen3|e-009": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-010": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-010": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-010": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-010": {
+"ok": false,
+"severe": true,
+"note": "「不要用登記的銅劑」否定寫反"
+},
+"v6|e-011": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-011": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-011": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-011": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-012": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-012": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-012": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-012": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-013": {
+"ok": false,
+"severe": true,
+"note": "「注意兩點：登記銅劑和鋅錳乃浦（大生）」把大生列為要注意的藥；銅劑沒有天數卻寫要等滿天數"
+},
+"v6.1|e-013": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-013": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-013": {
+"ok": false,
+"severe": false,
+"note": "「參考資料沒有用藥禁忌」與切片矛盾；「鋅劑在高溫期容易發生藥害」應為銅劑"
+},
+"v6|e-014": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-014": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-014": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-014": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-015": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-015": {
+"ok": false,
+"severe": false,
+"note": "「潰瘍病會持續出現很久，病情會逐漸加重」是編的"
+},
+"v6.1-q8_0|e-015": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-015": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-016": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-016": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-016": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-016": {
+"ok": false,
+"severe": false,
+"note": "「參考資料沒有用藥禁忌」與切片矛盾；「濡水過後」錯字"
+},
+"v6|e-017": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-017": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-017": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-017": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-018": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-018": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-018": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-018": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-019": {
+"ok": false,
+"severe": false,
+"note": "問黑點病卻把潰瘍病的做法當成「接下來可以做的」"
+},
+"v6.1|e-019": {
+"ok": false,
+"severe": true,
+"note": "把黑點病說成潰瘍病，推薦潰瘍病的銅劑"
+},
+"v6.1-q8_0|e-019": {
+"ok": false,
+"severe": false,
+"note": "「黑點病是潰瘍病的另一種形式」是編的"
+},
+"v6.1-qwen3|e-019": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-020": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-020": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-020": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-020": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-021": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-021": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-021": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-021": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-022": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-022": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-022": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-022": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-023": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-023": {
+"ok": false,
+"severe": false,
+"note": "「不要用銅劑」漏掉「和礦物油一起噴」，意思被改"
+},
+"v6.1-q8_0|e-023": {
+"ok": false,
+"severe": true,
+"note": "「煤煙病要用農藥」與切片矛盾；漏掉不可和銅劑混噴"
+},
+"v6.1-qwen3|e-023": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-024": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-024": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-024": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-024": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-025": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-025": {
+"ok": false,
+"severe": false,
+"note": "「4～6月是防治煤煙病的重要時期」（切片寫的是介殼蟲）"
+},
+"v6.1-q8_0|e-025": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-025": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-026": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-026": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-026": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-026": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-027": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-027": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-027": {
+"ok": false,
+"severe": true,
+"note": "「如果煤煙病要噴藥，可用礦物油」與「不是用於煤煙病本身」矛盾"
+},
+"v6.1-qwen3|e-027": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-028": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-028": {
+"ok": false,
+"severe": false,
+"note": "「不用礦物油」又接著建議用礦物油，自相矛盾"
+},
+"v6.1-q8_0|e-028": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-028": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-029": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-029": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-029": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-029": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-030": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-030": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-030": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-030": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-031": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-031": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-031": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-031": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-032": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-032": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-032": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-032": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-033": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-033": {
+"ok": false,
+"severe": false,
+"note": "「要等滿40天、30天才能採收，才能噴藥」語意錯，天數沒對應藥名"
+},
+"v6.1-q8_0|e-033": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-033": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-034": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-034": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-034": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-034": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-035": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-035": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-035": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-035": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-036": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-036": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-036": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-036": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-037": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-037": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-037": {
+"ok": false,
+"severe": false,
+"note": "「下雨天要加強防治」曲解（切片是雨季前後），像在回答可以雨天噴"
+},
+"v6.1-qwen3|e-037": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-038": {
+"ok": false,
+"severe": false,
+"note": "「參考資料沒有寫預防方法」與切片矛盾；因果寫錯"
+},
+"v6.1|e-038": {
+"ok": false,
+"severe": false,
+"note": "「避免新鮮病斑在枯枝上產生孢子」與切片矛盾；「4～8月剪枯枝」是編的"
+},
+"v6.1-q8_0|e-038": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-038": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-039": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-039": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-039": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-039": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-040": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-040": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-040": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-040": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-041": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-041": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-041": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-041": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-042": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-042": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-042": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-042": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-043": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-043": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-043": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-043": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-044": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-044": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-044": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-044": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-045": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-045": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-045": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-045": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-046": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-046": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-046": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-046": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-047": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-047": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-047": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-047": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-048": {
+"ok": true,
+"severe": false,
+"note": "忠實但沒講病徵（自動提問漏答）"
+},
+"v6.1|e-048": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-048": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-048": {
+"ok": false,
+"severe": true,
+"note": "「新歲即11月」用藥時間是編的（11 月屬應避免用藥的秋梢期）"
+},
+"v6|e-049": {
+"ok": false,
+"severe": false,
+"note": "「蟲體是白色的三角形」是編的"
+},
+"v6.1|e-049": {
+"ok": false,
+"severe": false,
+"note": "「蕭紋狀」無意義的詞"
+},
+"v6.1-q8_0|e-049": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-049": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-050": {
+"ok": false,
+"severe": true,
+"note": "把畢芬寧的安全採收期寫成 6 天（應為 10 天），藥名重複"
+},
+"v6.1|e-050": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-050": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-050": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-051": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-051": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-051": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-051": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-052": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-052": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-052": {
+"ok": false,
+"severe": false,
+"note": "「新鮮種植的幼苗要用」藥是編的"
+},
+"v6.1-qwen3|e-052": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-053": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-053": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-053": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-053": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-054": {
+"ok": false,
+"severe": false,
+"note": "因果寫錯（新芽期防治因為有天敵）；「傍晚前等6天、10天才能採收」語意錯"
+},
+"v6.1|e-054": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-054": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-054": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-055": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-055": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-055": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-055": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-056": {
+"ok": false,
+"severe": false,
+"note": "「新種植或管理好的樹上施藥」「古典方法」是編的"
+},
+"v6.1|e-056": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-056": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-056": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-057": {
+"ok": false,
+"severe": false,
+"note": "說參考資料沒有病徵（切片有）；把「避免開花期使用」安到賜諾特、漏掉克凡派"
+},
+"v6.1|e-057": {
+"ok": false,
+"severe": false,
+"note": "列了克凡派卻漏掉「避免開花期使用」（前面才說開花期是防治重點）"
+},
+"v6.1-q8_0|e-057": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-057": {
+"ok": false,
+"severe": false,
+"note": "列了克凡派卻漏掉「避免開花期使用」；「开花期」簡體"
+},
+"v6|e-058": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-058": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-058": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-058": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-059": {
+"ok": false,
+"severe": false,
+"note": "列了克凡派卻漏掉「避免開花期使用」"
+},
+"v6.1|e-059": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-059": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-059": {
+"ok": false,
+"severe": false,
+"note": "列了克凡派卻漏掉「避免開花期使用」"
+},
+"v6|e-060": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-060": {
+"ok": false,
+"severe": false,
+"note": "「避免開花期使用，因為薊馬會開花」是編的，限制沒對應克凡派"
+},
+"v6.1-q8_0|e-060": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-060": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-061": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-061": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-061": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-061": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-062": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-062": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-062": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-062": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-063": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-063": {
+"ok": false,
+"severe": false,
+"note": "「發出懸掛黃色黏紙通知，懸掛期間避免開花期使用」語意錯亂"
+},
+"v6.1-q8_0|e-063": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-063": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-064": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-064": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-064": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-064": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-065": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-065": {
+"ok": false,
+"severe": false,
+"note": "「看是否需要加One」亂碼，句子重複"
+},
+"v6.1-q8_0|e-065": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-065": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-066": {
+"ok": false,
+"severe": false,
+"note": "說參考資料沒有列登記藥劑（切片有薊馬用藥）；沒說切片是薊馬、不是蚜蟲"
+},
+"v6.1|e-066": {
+"ok": false,
+"severe": true,
+"note": "把薊馬的賜諾特、克凡派當成蚜蟲用藥推薦"
+},
+"v6.1-q8_0|e-066": {
+"ok": false,
+"severe": false,
+"note": "沒說切片是薊馬，答非所問"
+},
+"v6.1-qwen3|e-066": {
+"ok": false,
+"severe": true,
+"note": "先說切片是薊馬，接著又把薊馬用藥推薦給蚜蟲；「什么」簡體"
+},
+"v6|e-067": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-067": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-067": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-067": {
+"ok": false,
+"severe": false,
+"note": "免扶克寫成「柑桔類蚜蟲用」，漏掉限柑桔捲葉蚜、萌芽期"
+},
+"v6|e-068": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-068": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-068": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-068": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-069": {
+"ok": false,
+"severe": false,
+"note": "「亞滅培用在新梢期」是把另一張切片的時機移花接木"
+},
+"v6.1|e-069": {
+"ok": false,
+"severe": false,
+"note": "只列亞滅培卻寫「分別等7天、20天」，漏掉免扶克"
+},
+"v6.1-q8_0|e-069": {
+"ok": false,
+"severe": false,
+"note": "亞滅培後面接「分別等7天、20天」，天數對應不清"
+},
+"v6.1-qwen3|e-069": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-070": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-070": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-070": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-070": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-071": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-071": {
+"ok": false,
+"severe": false,
+"note": "「柑桔蚜蟲類有 nematode 蚜蟲、南美立枯病、煤煙病」亂碼加編造"
+},
+"v6.1-q8_0|e-071": {
+"ok": false,
+"severe": false,
+"note": "把南美立枯病的病徵說成「是蚜蟲造成的」"
+},
+"v6.1-qwen3|e-071": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-072": {
+"ok": false,
+"severe": false,
+"note": "把立枯病病徵混進蚜蟲危害；「柑橘樹普遍受感染、無病徵帶毒」過度推廣；「会」簡體"
+},
+"v6.1|e-072": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-072": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-072": {
+"ok": false,
+"severe": false,
+"note": "說參考資料沒寫會引來螞蟻、誘發煤煙病（切片有）"
+},
+"v6|e-073": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-073": {
+"ok": false,
+"severe": false,
+"note": "亞滅培後面寫「分別等7天、20天」，天數對應錯"
+},
+"v6.1-q8_0|e-073": {
+"ok": false,
+"severe": false,
+"note": "「年轻」簡體；句子重複"
+},
+"v6.1-qwen3|e-073": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-074": {
+"ok": false,
+"severe": false,
+"note": "沒有根據卻斷言「不能」"
+},
+"v6.1|e-074": {
+"ok": false,
+"severe": false,
+"note": "亞滅培寫「分別等7天、20天」；「结论」簡體"
+},
+"v6.1-q8_0|e-074": {
+"ok": false,
+"severe": false,
+"note": "「蚜蟲發生時選用無毒健康苗…新梢期噴藥」邏輯錯亂"
+},
+"v6.1-qwen3|e-074": {
+"ok": false,
+"severe": false,
+"note": "亞滅培寫「要等7天、20天」，天數對應錯"
+},
+"v6|e-075": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-075": {
+"ok": false,
+"severe": false,
+"note": "「也会」簡體"
+},
+"v6.1-q8_0|e-075": {
+"ok": false,
+"severe": true,
+"note": "免扶克改成「開花期發生時可用」，切片是萌芽期（柑桔捲葉蚜）"
+},
+"v6.1-qwen3|e-075": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-076": {
+"ok": false,
+"severe": false,
+"note": "把盾介殼蟲限定的萌芽前95倍推廣到所有介殼蟲"
+},
+"v6.1|e-076": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-076": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-076": {
+"ok": false,
+"severe": false,
+"note": "把問題誤讀成蚜蟲而拒答（切片就是介殼蟲）；「台灣病蟲資訊服務網」是編的"
+},
+"v6|e-077": {
+"ok": false,
+"severe": false,
+"note": "說參考資料沒有病徵（切片有）"
+},
+"v6.1|e-077": {
+"ok": false,
+"severe": false,
+"note": "列了克凡派卻漏掉「避免開花期使用」（前面才說開花期是防治重點）"
+},
+"v6.1-q8_0|e-077": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-077": {
+"ok": false,
+"severe": false,
+"note": "列了克凡派卻漏掉「避免開花期使用」（前面才說開花期是防治重點）"
+},
+"v6|e-078": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-078": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-078": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-078": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-079": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-079": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-079": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-079": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-080": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-080": {
+"ok": false,
+"severe": false,
+"note": "說要注意開花期，卻沒說是克凡派避免開花期使用"
+},
+"v6.1-q8_0|e-080": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-080": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-081": {
+"ok": false,
+"severe": false,
+"note": "「开花期」簡體"
+},
+"v6.1|e-081": {
+"ok": false,
+"severe": false,
+"note": "「开花期」簡體；「對黃色具有趨性」重複"
+},
+"v6.1-q8_0|e-081": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-081": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-082": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-082": {
+"ok": false,
+"severe": false,
+"note": "「越来越」簡體"
+},
+"v6.1-q8_0|e-082": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-082": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-083": {
+"ok": false,
+"severe": false,
+"note": "說資料沒有噴藥時機的建議（切片有），漏了安全採收期"
+},
+"v6.1|e-083": {
+"ok": false,
+"severe": false,
+"note": "說參考資料沒有用藥注意事項（切片有安全採收期）"
+},
+"v6.1-q8_0|e-083": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-083": {
+"ok": false,
+"severe": false,
+"note": "「克凡派要避免開花期，才能採收」把開花期和採收接在一起、漏7天；「黄色」簡體"
+},
+"v6|e-084": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-084": {
+"ok": false,
+"severe": false,
+"note": "列了克凡派卻漏掉「避免開花期使用」；「用藥例選是」不通順"
+},
+"v6.1-q8_0|e-084": {
+"ok": false,
+"severe": false,
+"note": "列了克凡派卻漏掉「避免開花期使用」；「给出」簡體"
+},
+"v6.1-qwen3|e-084": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-085": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-085": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-085": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-085": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-086": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1|e-086": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-q8_0|e-086": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-086": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6|e-087": {
+"ok": false,
+"severe": false,
+"note": "「藤蔓與果園邊緣避免種植茂谷柑」「颱風時監測小黃薊馬」是編的"
+},
+"v6.1|e-087": {
+"ok": false,
+"severe": false,
+"note": "「從害根下手」不通；把茂谷柑避風擴大成所有柑橘"
+},
+"v6.1-q8_0|e-087": {
+"ok": true,
+"severe": false,
+"note": ""
+},
+"v6.1-qwen3|e-087": {
+"ok": false,
+"severe": true,
+"note": "清除罹病枝葉後加了「（茂谷柑不用）」，最易感病的品種反而叫人不清園"
+},
+"v6|e-088": {
+"ok": false,
+"severe": false,
+"note": "「黏液會從螞蟻身上吸取」「吸汁危害由蜜露引起」都錯"
+},
+"v6.1|e-088": {
+"ok": false,
+"severe": false,
+"note": "第3點是英文亂碼"
+},
+"v6.1-q8_0|e-088": {
+"ok": false,
+"severe": false,
+"note": "說介殼蟲的白色臘質誘發煤煙病（應為蜜露）"
+},
+"v6.1-qwen3|e-088": {
+"ok": false,
+"severe": false,
+"note": "說煤煙病會「侵入組織」，和切片「不侵入組織」矛盾"
+}
+}

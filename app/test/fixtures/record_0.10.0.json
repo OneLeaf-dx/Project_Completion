@@ -1,0 +1,117 @@
+{
+  "schema": "oneleaf-result/1",
+  "appVersion": "0.10.0（25）",
+  "exportedAt": "2026-10-18T09:53:37.171774",
+  "device": {
+    "model": "LENOVO TB373FU",
+    "soc": "Mediatek MT8792",
+    "android": "16（API 36）",
+    "ram": "7.5 GB",
+    "cpuCores": 8
+  },
+  "params": {
+    "detectorModel": "fp32i640",
+    "scoreThreshold": 0.25,
+    "llmRuntime": "auto",
+    "llmModel": "citrusSlmV61Q8",
+    "llm": {
+      "temperature": 0.3,
+      "repeatPenalty": 1.05,
+      "penaltyLastN": 64,
+      "maxAnswerTokens": 400
+    },
+    "ragEnabled": true,
+    "ragTopK": 2,
+    "exportPhoto": true,
+    "detectorAsset": "v13__fp32__i640__e2e1.tflite",
+    "inputSize": 640,
+    "threads": 4,
+    "llmThreads": 4,
+    "contextSize": 2048,
+    "changesFromDefault": []
+  },
+  "photo": {
+    "name": "1000000973.jpg",
+    "included": true,
+    "source": [
+      1189,
+      796
+    ],
+    "decoded": [
+      1189,
+      796
+    ]
+  },
+  "timingsMs": {
+    "decode": 34,
+    "engine wait": 0,
+    "letterbox": 19,
+    "inference": 100,
+    "capture-to-result": 153
+  },
+  "detectionError": null,
+  "detections": [
+    {
+      "class": "Black_Spot",
+      "name": "黑點病",
+      "score": 0.9766,
+      "boxPx": [
+        23,
+        176,
+        1126,
+        609
+      ]
+    }
+  ],
+  "conversation": [
+    {
+      "question": "【參考切片】：\n【椪柑/茂谷柑 柑橘黑點病 (診斷病徵與淚斑)】病徵:葉片、枝條與果實上出現密集突起的黑褐色沙粒狀小點，又稱沙皮病，用手觸摸有粗糙感；果實上病斑多時會連結成淚斑或深褐色泥塊狀病斑。 防治:4～8月間施用登記藥劑保護，例如：80%鋅錳乃浦可濕性粉劑500倍（安全採收期40天）、22.7%腈硫醌水懸劑1000倍（安全採收期30天），也就是最後一次施藥後要分別等40天、30天才能採收。實際用藥以農藥資訊服務網最新登記為準，使用前詳細查看農藥標示。\n【椪柑/茂谷柑 柑橘黑點病 (雨水風力傳播與防治時期)】病徵:黑點病與雨水關係最密切：孢子經雨水及風力散播，果面有雨滴時病菌才能侵入（25℃時約12～16小時）；春梢萌芽期與幼果期遇連綿陰雨時發病最嚴重。 防治:雨季前後加強防治；自謝花後到果實直徑約8公分前，綠色果實都可能被感染，應依登記藥劑的使用時期在4～8月施藥保護。\n\n【提問】：我的柑橘被辨識出黑點病（真菌性病害），有哪些病徵？該怎麼防治？",
+      "displayQuestion": null,
+      "answer": "黑點病會在葉片、枝條與果實上出現密集突起的黑褐色沙粒狀小點，用手觸摸有粗糙感；果實上病斑多時會連結成淚斑或深褐色泥塊狀病斑。\n防治：\n1. 黑點病與雨水關係最密切，雨季前後加強防治；自謝花後到果實直徑約8公分前，綠色果實都可能被感染。\n2. 4～8月間施用登記藥劑保護，例如80%鋅錳乃浦可濕性粉劑500倍、22.7%腈硫醌水懸劑1000倍，最後一次施藥後要分別等40天、30天才能採收。\n實際用藥以農藥資訊服務網最新登記為準，使用前詳細查看農藥標示。",
+      "fromModel": true,
+      "note": null,
+      "failed": false,
+      "trimmed": false,
+      "corrections": [],
+      "engineWaitMs": 0,
+      "runtime": "llamaCpp",
+      "model": "citrus-slm-v6.1-q8_0.gguf",
+      "stats": {
+        "promptTokens": 495,
+        "reusedTokens": 114,
+        "historyTurns": 0,
+        "firstTokenMs": 3657,
+        "lastTokenMs": 9406,
+        "totalMs": 9433,
+        "tokens": 197,
+        "decodeTokensPerSecond": 34.09288571925552,
+        "stopReason": "模型結束"
+      },
+      "params": {
+        "temperature": 0.3,
+        "repeatPenalty": 1.05,
+        "penaltyLastN": 64,
+        "maxAnswerTokens": 400
+      },
+      "rag": {
+        "enabled": true,
+        "topK": 2,
+        "status": "allowed",
+        "latencyMs": 0.2,
+        "slices": [
+          {
+            "id": "melanose_symptoms",
+            "disease": "柑橘黑點病 (診斷病徵與淚斑)",
+            "score": 20.0
+          },
+          {
+            "id": "melanose_rain_timing",
+            "disease": "柑橘黑點病 (雨水風力傳播與防治時期)",
+            "score": 22.0
+          }
+        ]
+      },
+      "prompt": "<|im_start|>system\n你是一位台灣柑橘果樹病蟲害專家。請嚴格依據所提供的【參考切片】回答問題，整理成流暢專業的建議。若切片中未記載某項資訊（如拉丁學名、特殊藥劑或安全採收期），請明確告知或僅陳述已知事實，嚴禁憑空猜測或自行捏造。若問題非柑橘作物或非農業領域，請禮貌拒答。<|im_end|>\n<|im_start|>user\n【參考切片】：\n【椪柑/茂谷柑 柑橘黑點病 (診斷病徵與淚斑)】病徵:葉片、枝條與果實上出現密集突起的黑褐色沙粒狀小點，又稱沙皮病，用手觸摸有粗糙感；果實上病斑多時會連結成淚斑或深褐色泥塊狀病斑。 防治:4～8月間施用登記藥劑保護，例如：80%鋅錳乃浦可濕性粉劑500倍（安全採收期40天）、22.7%腈硫醌水懸劑1000倍（安全採收期30天），也就是最後一次施藥後要分別等40天、30天才能採收。實際用藥以農藥資訊服務網最新登記為準，使用前詳細查看農藥標示。\n【椪柑/茂谷柑 柑橘黑點病 (雨水風力傳播與防治時期)】病徵:黑點病與雨水關係最密切：孢子經雨水及風力散播，果面有雨滴時病菌才能侵入（25℃時約12～16小時）；春梢萌芽期與幼果期遇連綿陰雨時發病最嚴重。 防治:雨季前後加強防治；自謝花後到果實直徑約8公分前，綠色果實都可能被感染，應依登記藥劑的使用時期在4～8月施藥保護。\n\n【提問】：我的柑橘被辨識出黑點病（真菌性病害），有哪些病徵？該怎麼防治？<|im_end|>\n<|im_start|>assistant\n"
+    }
+  ]
+}

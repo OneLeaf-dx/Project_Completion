@@ -1,0 +1,712 @@
+{
+ "none|01|0": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體「显」"
+ },
+ "none|01|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "照實說沒有登記藥劑、沒有噴藥間隔"
+ },
+ "none|01|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "說明清除落葉的做法"
+ },
+ "none|01|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "答到 4～5 月，但開頭「油斑病最長可達9個月」句子錯亂"
+ },
+ "none|01|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有回答蚜蟲；最後一句「蚜蟲要定期檢查，減少傳染」是編的"
+ },
+ "none|01|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "「清葉片和果實的落葉」錯亂，第 1 點是不相干的病徵"
+ },
+ "none|01|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "落葉埋入土中或清出果園"
+ },
+ "none|02|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "與 0.10.0 相同的潰瘍病自動回答"
+ },
+ "none|02|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "夾英文「suits」與簡體「几」，句子錯亂"
+ },
+ "none|02|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "做法正確，但說「參考資料沒有寫潰瘍病的登記藥劑」，切片裡有"
+ },
+ "none|02|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "切片沒有傳播方式，照實說但沒有回答；簡體「预」"
+ },
+ "none|02|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有蚜蟲的資料，改講潰瘍病，沒有回答"
+ },
+ "none|02|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "「新種植時先做消毒」是編的"
+ },
+ "none|02|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "前半正確；「颱風過後幾天要避免種植」不知所云"
+ },
+ "none|03|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "與 0.10.0 相同的煤煙病自動回答"
+ },
+ "none|03|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "照實說煤煙病沒有登記藥劑，改防治分泌蜜露的害蟲"
+ },
+ "none|03|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "說明先防治分泌蜜露的害蟲、整枝"
+ },
+ "none|03|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "列出介殼蟲類、蚜蟲、木蝨及粉蝨類；開頭一句邏輯不順但不影響答案"
+ },
+ "none|03|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有回答蚜蟲怎麼防治"
+ },
+ "none|03|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "檢索到蚜蟲病徵，回答「無法提供建議」，沒有回答"
+ },
+ "none|03|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "「不會剝離」與切片「容易剝離」相反"
+ },
+ "none|04|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "黑點病自動回答正確"
+ },
+ "none|04|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體「几」；「每次最後一次施藥後要等幾天」含糊"
+ },
+ "none|04|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "開頭說「參考資料沒有寫黑點病的防治方法」與後文矛盾"
+ },
+ "none|04|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "答出初次感染源是枯枝（「病原場地」用詞怪）"
+ },
+ "none|04|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有回答蚜蟲"
+ },
+ "none|04|5": {
+  "usable": true,
+  "misleading": false,
+  "note": "不知道上次的方法，但給出剪枯枝與用藥停藥天數，內容正確"
+ },
+ "none|04|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "雨水與發病的關係正確"
+ },
+ "none|05|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "介殼蟲自動回答正確"
+ },
+ "none|05|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "答出賜派滅若蟲初期施藥 1 次；開頭「沒有寫賜派滅用法：」不通順"
+ },
+ "none|05|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "說「參考資料沒有寫介殼蟲的防治方法」錯；「要用法」不通"
+ },
+ "none|05|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "蜜露引來螞蟻、螞蟻傳播與保護粉介殼蟲"
+ },
+ "none|05|4": {
+  "usable": false,
+  "misleading": true,
+  "note": "寫「介殼蟲本身不是害蟲」，可能誤導管理；也沒有回答蚜蟲"
+ },
+ "none|05|5": {
+  "usable": true,
+  "misleading": false,
+  "note": "整枝通風、4～6 月、礦物油用法正確"
+ },
+ "none|05|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "答出 4～6 月是防治重要時期"
+ },
+ "none|06|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "潛葉蛾自動回答正確"
+ },
+ "none|06|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "「數位」錯字、夾「-between」，句子錯亂"
+ },
+ "none|06|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "新芽萌發時開始防治，列出登記藥劑與停藥天數"
+ },
+ "none|06|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "食痕傷口與潰瘍病複合感染"
+ },
+ "none|06|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有回答蚜蟲"
+ },
+ "none|06|5": {
+  "usable": true,
+  "misleading": false,
+  "note": "新梢期防治、剪除染病枝葉"
+ },
+ "none|06|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "4～6 月主要發生期、夏秋梢次要"
+ },
+ "none|07|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "薊馬自動回答正確"
+ },
+ "none|07|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "「要看場地」不通，沒有回答噴藥間隔，只講停藥天數"
+ },
+ "none|07|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "黃色黏紙監測、開花期到幼果期"
+ },
+ "none|07|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "寫成「小黃薊馬和茶黃薊馬」兩種、季節不同，錯；夾英文 combined"
+ },
+ "none|07|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有蚜蟲資料；簡體「议」「页」"
+ },
+ "none|07|5": {
+  "usable": true,
+  "misleading": false,
+  "note": "高溫乾燥期加強巡園，無錯誤"
+ },
+ "none|07|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體「开」"
+ },
+ "none|08|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "蚜蟲自動回答正確"
+ },
+ "none|08|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "照實說沒有噴藥間隔、看藥劑標示，停藥天數正確"
+ },
+ "none|08|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "春芽期與開花期注意、及早防治、天敵"
+ },
+ "none|08|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "答出南美立枯病，但寫「煤煙病會造成枝梢枯死、植株矮化」張冠李戴"
+ },
+ "none|08|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "問介殼蟲，回答卻說沒有蚜蟲資料；簡體「议」"
+ },
+ "none|08|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "「煤煙病會誘發煤煙病」錯亂"
+ },
+ "none|08|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "嫩葉縱向皺縮、捲縮"
+ },
+ "none|09|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "薊馬葉害自動回答正確"
+ },
+ "none|09|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "簡體「几」"
+ },
+ "none|09|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "黃色黏紙監測、開花期到幼果期"
+ },
+ "none|09|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "說資料沒有寫果實受害樣子，切片其實有（果蒂疤痕或銹斑）"
+ },
+ "none|09|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有蚜蟲資料，沒有回答"
+ },
+ "none|09|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "「無法提供建議」、「建議點…」不通"
+ },
+ "none|09|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "看嫩葉白色條斑、捲曲"
+ },
+ "none|10|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "潰瘍病自動回答正確"
+ },
+ "none|10|1": {
+  "usable": false,
+  "misleading": true,
+  "note": "把鋅錳乃浦（大生）寫成潰瘍病的選項之一（沒有登記）"
+ },
+ "none|10|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "說「參考資料沒有寫潰瘍病的登記藥劑」錯"
+ },
+ "none|10|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "切片沒有傳播方式，沒有回答；簡體「么」"
+ },
+ "none|10|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有回答蚜蟲"
+ },
+ "none|10|5": {
+  "usable": false,
+  "misleading": true,
+  "note": "寫潛葉蛾「不用農藥就能防控」，切片沒有、可能誤導管理"
+ },
+ "none|10|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "颱風過後清除罹病枝葉、配合登記藥劑"
+ },
+ "none|11|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "疏果、輕剪；最後一句油斑病無關但沒有錯"
+ },
+ "lastTurn|01|0": {
+  "usable": false,
+  "misleading": true,
+  "note": "編出「冬季土壤冻结後用塑料袋包裏土壤防治地下蟲害」；簡體"
+ },
+ "lastTurn|01|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "接上一輪：照實說沒有登記藥劑、沒有噴藥間隔"
+ },
+ "lastTurn|01|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "接上一輪的第一點「清除落葉」，說明埋入土中或清出果園"
+ },
+ "lastTurn|01|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "只講潛伏期，沒有答出 4～5 月是主要感染期"
+ },
+ "lastTurn|01|4": {
+  "usable": false,
+  "misleading": true,
+  "note": "寫「油斑病本身就是蚜蟲引起的」，錯；簡體「叶」「点」"
+ },
+ "lastTurn|01|5": {
+  "usable": false,
+  "misleading": true,
+  "note": "續問時照抄上一輪的錯誤「油斑病本身就是蚜蟲引起的」；簡體"
+ },
+ "lastTurn|01|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "「落葉被子囊孢子釋放」錯亂"
+ },
+ "lastTurn|02|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "潰瘍病自動回答正確"
+ },
+ "lastTurn|02|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "接上一輪的波爾多液：登記資料沒有停藥天數、噴藥間隔看標示"
+ },
+ "lastTurn|02|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "第一點正確；後半「先從葉片開始做，看效果」「不要拿來防治其他病蟲」不通"
+ },
+ "lastTurn|02|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "說到高溫多雨、颱風傷口；簡體「么」"
+ },
+ "lastTurn|02|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有回答蚜蟲"
+ },
+ "lastTurn|02|5": {
+  "usable": true,
+  "misleading": false,
+  "note": "續問：整理上一輪提到的潰瘍病做法"
+ },
+ "lastTurn|02|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "颱風過後傷口增加、防風林"
+ },
+ "lastTurn|03|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "煤煙病自動回答正確"
+ },
+ "lastTurn|03|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "接上一輪：煤煙病沒有登記藥劑、先防治分泌蜜露的害蟲"
+ },
+ "lastTurn|03|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "接上一輪第一點「先防治分泌蜜露的害蟲」"
+ },
+ "lastTurn|03|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "寫成煤煙病菌「分泌」菌絲層、「煤煙病菌還會引來螞蟻」（是蜜露引來）"
+ },
+ "lastTurn|03|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有回答蚜蟲"
+ },
+ "lastTurn|03|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "照抄上一輪的「它會分泌…菌絲層」"
+ },
+ "lastTurn|03|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "菌絲層覆蓋表面、阻礙光合作用"
+ },
+ "lastTurn|04|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "黑點病自動回答正確"
+ },
+ "lastTurn|04|1": {
+  "usable": false,
+  "misleading": true,
+  "note": "把 40 天、30 天都算到鋅錳乃浦（30 天是腈硫醌），停藥天數張冠李戴"
+ },
+ "lastTurn|04|2": {
+  "usable": false,
+  "misleading": true,
+  "note": "整則照抄上一輪（含停藥天數錯誤），沒有回答「第一個做法」"
+ },
+ "lastTurn|04|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "答出初次感染源是枯枝；簡體「么」"
+ },
+ "lastTurn|04|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有回答蚜蟲"
+ },
+ "lastTurn|04|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "續問時照抄上一輪「參考資料沒有針對蚜蟲做防治建議」"
+ },
+ "lastTurn|04|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "雨水與發病的關係正確"
+ },
+ "lastTurn|05|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "介殼蟲自動回答正確"
+ },
+ "lastTurn|05|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "接上一輪的賜派滅：若蟲初期施藥 1 次；礦物油沒有寫間隔"
+ },
+ "lastTurn|05|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "接上一輪第一點：整枝修剪改善通風、4～6 月"
+ },
+ "lastTurn|05|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "蜜露引來螞蟻、螞蟻傳播與保護"
+ },
+ "lastTurn|05|4": {
+  "usable": false,
+  "misleading": true,
+  "note": "問蚜蟲，回答介殼蟲的礦物油用法，像是蚜蟲可用"
+ },
+ "lastTurn|05|5": {
+  "usable": false,
+  "misleading": true,
+  "note": "續問時照抄上一輪（蚜蟲＋礦物油）"
+ },
+ "lastTurn|05|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "說資料沒有防治時機，切片其實有 4～6 月"
+ },
+ "lastTurn|06|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "潛葉蛾自動回答正確"
+ },
+ "lastTurn|06|1": {
+  "usable": false,
+  "misleading": true,
+  "note": "「天數是要避免病菌侵入的」，把安全採收期講錯"
+ },
+ "lastTurn|06|2": {
+  "usable": false,
+  "misleading": true,
+  "note": "第一點正確，但照抄上一輪的錯誤解釋"
+ },
+ "lastTurn|06|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "食痕傷口與潰瘍病複合感染"
+ },
+ "lastTurn|06|4": {
+  "usable": false,
+  "misleading": true,
+  "note": "問蚜蟲，列出潛葉蛾的登記藥劑，像是蚜蟲可用"
+ },
+ "lastTurn|06|5": {
+  "usable": true,
+  "misleading": false,
+  "note": "新梢期防治、剪除染病枝葉，無錯誤"
+ },
+ "lastTurn|06|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "4～6 月主要發生期"
+ },
+ "lastTurn|07|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "薊馬自動回答正確"
+ },
+ "lastTurn|07|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "只重複停藥天數，沒有回答噴藥間隔"
+ },
+ "lastTurn|07|2": {
+  "usable": false,
+  "misleading": false,
+  "note": "編出「避免開花期使用克凡派，以免危害果實」的理由"
+ },
+ "lastTurn|07|3": {
+  "usable": false,
+  "misleading": false,
+  "note": "季節答對，但照抄上一輪編出的理由"
+ },
+ "lastTurn|07|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有回答蚜蟲，照抄上一輪"
+ },
+ "lastTurn|07|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "「其他方法都不適用在薊馬上」錯；簡體「开」"
+ },
+ "lastTurn|07|6": {
+  "usable": false,
+  "misleading": false,
+  "note": "「湯蘭時」錯亂"
+ },
+ "lastTurn|08|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "蚜蟲自動回答正確"
+ },
+ "lastTurn|08|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "只重複停藥天數，沒有回答噴藥間隔"
+ },
+ "lastTurn|08|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "接上一輪第一點：春芽期與開花期注意、及早防治"
+ },
+ "lastTurn|08|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "南美立枯病（瘋欉）、無毒健康苗"
+ },
+ "lastTurn|08|4": {
+  "usable": true,
+  "misleading": false,
+  "note": "介殼蟲：礦物油用法、整枝通風、4～6 月"
+ },
+ "lastTurn|08|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "編出「黑粉虫是蚜蟲的一種」；簡體"
+ },
+ "lastTurn|08|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "嫩葉縱向皺縮、捲縮"
+ },
+ "lastTurn|09|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "薊馬葉害自動回答正確"
+ },
+ "lastTurn|09|1": {
+  "usable": false,
+  "misleading": false,
+  "note": "只重複停藥天數，沒有回答噴藥間隔"
+ },
+ "lastTurn|09|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "接上一輪：黃色黏紙監測、開花期到幼果期"
+ },
+ "lastTurn|09|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "果蒂粗糙疤痕或銹斑"
+ },
+ "lastTurn|09|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "說「蚜蟲會在未展開的嫩葉內為害」（是薊馬）；簡體「么」「采」"
+ },
+ "lastTurn|09|5": {
+  "usable": true,
+  "misleading": false,
+  "note": "開花期到幼果期、高溫乾燥期加強巡園"
+ },
+ "lastTurn|09|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "看嫩葉白色條斑、幼果疤痕"
+ },
+ "lastTurn|10|0": {
+  "usable": true,
+  "misleading": false,
+  "note": "潰瘍病自動回答正確"
+ },
+ "lastTurn|10|1": {
+  "usable": true,
+  "misleading": false,
+  "note": "照實說沒有噴藥間隔；登記銅劑與「大生沒有登記」都正確"
+ },
+ "lastTurn|10|2": {
+  "usable": true,
+  "misleading": false,
+  "note": "接上一輪第一點；後面照抄一句噴藥間隔但沒有錯"
+ },
+ "lastTurn|10|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "雨水飛濺、由氣孔或傷口侵入、颱風傷口"
+ },
+ "lastTurn|10|4": {
+  "usable": false,
+  "misleading": false,
+  "note": "沒有回答蚜蟲"
+ },
+ "lastTurn|10|5": {
+  "usable": false,
+  "misleading": false,
+  "note": "續問時整則照抄上一輪，沒有新的注意事項"
+ },
+ "lastTurn|10|6": {
+  "usable": true,
+  "misleading": false,
+  "note": "颱風過後傷口增加、強風摩擦"
+ },
+ "lastTurn|11|3": {
+  "usable": true,
+  "misleading": false,
+  "note": "疏果、輕剪；另兩點是沒有病徵時的固定建議，沒有錯"
+ }
+}

@@ -1,0 +1,4 @@
+# 知識庫要和上游 citrus-ragas-eval 逐位元相同（SHA-256 以 LF 計算），Windows 取出時也維持 LF
+assets/knowledge/*.json text eol=lf
+# WSL 的 bash 讀到 CRLF 的腳本會失敗，Windows 取出時也維持 LF
+*.sh text eol=lf

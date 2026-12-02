@@ -1,0 +1,405 @@
+{
+ "average_accuracy": {
+  "v6.1-q8_0": {
+   "固定": [
+    37,
+    39,
+    38,
+    47,
+    0.8085106382978723
+   ],
+   "新問法": [
+    26,
+    30,
+    28,
+    41,
+    0.6829268292682927
+   ],
+   "全部": [
+    63,
+    69,
+    66,
+    88,
+    0.75
+   ]
+  },
+  "gemma4-e2b": {
+   "固定": [
+    39,
+    45,
+    42,
+    47,
+    0.8936170212765957
+   ],
+   "新問法": [
+    33,
+    35,
+    31,
+    41,
+    0.8048780487804879
+   ],
+   "全部": [
+    72,
+    80,
+    73,
+    88,
+    0.8522727272727273
+   ]
+  },
+  "gemma4-e2b-q8_0": {
+   "固定": [
+    42,
+    47,
+    42,
+    47,
+    0.9290780141843971
+   ],
+   "新問法": [
+    35,
+    39,
+    36,
+    41,
+    0.8943089430894309
+   ],
+   "全部": [
+    77,
+    86,
+    78,
+    88,
+    0.9128787878787878
+   ]
+  },
+  "gemma3-1b": {
+   "固定": [
+    39,
+    39,
+    39,
+    47,
+    0.8297872340425532
+   ],
+   "新問法": [
+    28,
+    16,
+    22,
+    41,
+    0.5365853658536586
+   ],
+   "全部": [
+    67,
+    55,
+    61,
+    88,
+    0.6931818181818182
+   ]
+  },
+  "gemma3-1b-q8_0": {
+   "固定": [
+    42,
+    43,
+    39,
+    47,
+    0.8794326241134752
+   ],
+   "新問法": [
+    35,
+    24,
+    24,
+    41,
+    0.6747967479674797
+   ],
+   "全部": [
+    77,
+    67,
+    63,
+    88,
+    0.7840909090909091
+   ]
+  }
+ },
+ "severe": {
+  "v6.1-q8_0": 5,
+  "gemma4-e2b": 1,
+  "gemma4-e2b-q8_0": 0,
+  "gemma3-1b": 3,
+  "gemma3-1b-q8_0": 4
+ },
+ "generation": {
+  "v6.1-q8_0": {
+   "n": 88,
+   "faith_all_7b": 0.7954545454545454,
+   "faith_score_7b": 0.929925,
+   "faith_cov_7b": 88,
+   "faith_all_agy": 0.75,
+   "faith_score_agy": 0.9355340909090909,
+   "faith_cov_agy": 88,
+   "faith_all_claude": 0.8522727272727273,
+   "ansrel_7b": 0.8409090909090909,
+   "ansrel_cov_7b": 88,
+   "ansrel_agy": 0.7613636363636364,
+   "ansrel_cov_agy": 88,
+   "ansrel_claude": 0.875,
+   "ansrel_cov_claude": 88,
+   "faith_all_mean3": 0.7992424242424242,
+   "ansrel_mean3": 0.8257575757575758
+  },
+  "gemma4-e2b": {
+   "n": 88,
+   "faith_all_7b": 0.8295454545454546,
+   "faith_score_7b": 0.9474295454545455,
+   "faith_cov_7b": 88,
+   "faith_all_agy": 0.8295454545454546,
+   "faith_score_agy": 0.9584,
+   "faith_cov_agy": 88,
+   "faith_all_claude": 0.9204545454545454,
+   "ansrel_7b": 0.8465909090909091,
+   "ansrel_cov_7b": 88,
+   "ansrel_agy": 0.8125,
+   "ansrel_cov_agy": 88,
+   "ansrel_claude": 0.875,
+   "ansrel_cov_claude": 88,
+   "faith_all_mean3": 0.8598484848484849,
+   "ansrel_mean3": 0.8446969696969697
+  },
+  "gemma4-e2b-q8_0": {
+   "n": 88,
+   "faith_all_7b": 0.8522727272727273,
+   "faith_score_7b": 0.9554920454545454,
+   "faith_cov_7b": 88,
+   "faith_all_agy": 0.8863636363636364,
+   "faith_score_agy": 0.9667340909090908,
+   "faith_cov_agy": 88,
+   "faith_all_claude": 0.9886363636363636,
+   "ansrel_7b": 0.8806818181818182,
+   "ansrel_cov_7b": 88,
+   "ansrel_agy": 0.7897727272727273,
+   "ansrel_cov_agy": 88,
+   "ansrel_claude": 0.8522727272727273,
+   "ansrel_cov_claude": 88,
+   "faith_all_mean3": 0.9090909090909092,
+   "ansrel_mean3": 0.8409090909090909
+  },
+  "gemma3-1b": {
+   "n": 88,
+   "faith_all_7b": 0.7727272727272727,
+   "faith_score_7b": 0.9317125,
+   "faith_cov_7b": 88,
+   "faith_all_agy": 0.6931818181818182,
+   "faith_score_agy": 0.9176397727272728,
+   "faith_cov_agy": 88,
+   "faith_all_claude": 0.7272727272727273,
+   "ansrel_7b": 0.8636363636363636,
+   "ansrel_cov_7b": 88,
+   "ansrel_agy": 0.7954545454545454,
+   "ansrel_cov_agy": 88,
+   "ansrel_claude": 0.8920454545454546,
+   "ansrel_cov_claude": 88,
+   "faith_all_mean3": 0.7310606060606061,
+   "ansrel_mean3": 0.850378787878788
+  },
+  "gemma3-1b-q8_0": {
+   "n": 88,
+   "faith_all_7b": 0.7954545454545454,
+   "faith_score_7b": 0.9380681818181817,
+   "faith_cov_7b": 88,
+   "faith_all_agy": 0.7159090909090909,
+   "faith_score_agy": 0.9487590909090909,
+   "faith_cov_agy": 88,
+   "faith_all_claude": 0.7954545454545454,
+   "ansrel_7b": 0.8863636363636364,
+   "ansrel_cov_7b": 88,
+   "ansrel_agy": 0.7443181818181818,
+   "ansrel_cov_agy": 88,
+   "ansrel_claude": 0.8863636363636364,
+   "ansrel_cov_claude": 88,
+   "faith_all_mean3": 0.7689393939393939,
+   "ansrel_mean3": 0.8390151515151515
+  }
+ },
+ "end_to_end": {
+  "v6.1-q8_0": {
+   "n": 47,
+   "bleu_corpus": 0.8852116114728376,
+   "bertscore_f1": 0.9014,
+   "bertscore_f1_raw": 0.9553893617021277,
+   "semantic_sim": 0.9807957446808511,
+   "rouge_l": 0.8871867308086849,
+   "bleu_sent": 0.8562658224230307
+  },
+  "gemma4-e2b": {
+   "n": 47,
+   "bleu_corpus": 0.8645894343175411,
+   "bertscore_f1": 0.8865765957446808,
+   "bertscore_f1_raw": 0.9486765957446809,
+   "semantic_sim": 0.9792893617021277,
+   "rouge_l": 0.8764422929542092,
+   "bleu_sent": 0.8331838986639423
+  },
+  "gemma4-e2b-q8_0": {
+   "n": 47,
+   "bleu_corpus": 0.9253795195995829,
+   "bertscore_f1": 0.9365765957446809,
+   "bertscore_f1_raw": 0.9713042553191489,
+   "semantic_sim": 0.9877914893617021,
+   "rouge_l": 0.9308708084670535,
+   "bleu_sent": 0.9111187311515725
+  },
+  "gemma3-1b": {
+   "n": 47,
+   "bleu_corpus": 0.8418674264856758,
+   "bertscore_f1": 0.88,
+   "bertscore_f1_raw": 0.9457,
+   "semantic_sim": 0.9711234042553192,
+   "rouge_l": 0.8675641948520454,
+   "bleu_sent": 0.8262517704868596
+  },
+  "gemma3-1b-q8_0": {
+   "n": 47,
+   "bleu_corpus": 0.8761601458932371,
+   "bertscore_f1": 0.8983042553191489,
+   "bertscore_f1_raw": 0.9539936170212766,
+   "semantic_sim": 0.9809127659574468,
+   "rouge_l": 0.8838228025284928,
+   "bleu_sent": 0.8557737351965726
+  }
+ },
+ "device": {
+  "0.9.3-gemma4-e2b": {
+   "n": 8,
+   "faith_all_7b": 1.0,
+   "faith_score_7b": 1.0,
+   "faith_cov_7b": 8,
+   "faith_all_agy": 0.875,
+   "faith_score_agy": 0.9821375,
+   "faith_cov_agy": 8,
+   "faith_all_claude": 1.0,
+   "ansrel_7b": 0.875,
+   "ansrel_cov_7b": 8,
+   "ansrel_agy": 1.0,
+   "ansrel_cov_agy": 8,
+   "ansrel_claude": 1.0,
+   "ansrel_cov_claude": 8,
+   "faith_all_mean3": 0.9583333333333334,
+   "ansrel_mean3": 0.9583333333333334,
+   "e2e": {
+    "n": 8,
+    "bleu_corpus": 0.8953965928315674,
+    "bertscore_f1": 0.9341,
+    "bertscore_f1_raw": 0.9701875,
+    "semantic_sim": 0.9928375,
+    "rouge_l": 0.920375811520092,
+    "bleu_sent": 0.903332169442634
+   }
+  },
+  "0.9.3-v6.1-q8_0": {
+   "n": 8,
+   "faith_all_7b": 0.75,
+   "faith_score_7b": 0.9270875,
+   "faith_cov_7b": 8,
+   "faith_all_agy": 0.75,
+   "faith_score_agy": 0.958325,
+   "faith_cov_agy": 8,
+   "faith_all_claude": 0.75,
+   "ansrel_7b": 1.0,
+   "ansrel_cov_7b": 8,
+   "ansrel_agy": 1.0,
+   "ansrel_cov_agy": 8,
+   "ansrel_claude": 1.0,
+   "ansrel_cov_claude": 8,
+   "faith_all_mean3": 0.75,
+   "ansrel_mean3": 1.0,
+   "e2e": {
+    "n": 8,
+    "bleu_corpus": 0.899877142554564,
+    "bertscore_f1": 0.9422,
+    "bertscore_f1_raw": 0.9738625,
+    "semantic_sim": 0.994725,
+    "rouge_l": 0.9386539462728917,
+    "bleu_sent": 0.9053655179351942
+   }
+  }
+ },
+ "device_speed": {
+  "gemma4-e2b|自動提問": {
+   "first_s": 19.9435,
+   "total_s": 52.067,
+   "tps": 6.957492149993307,
+   "tokens": 202.0,
+   "prefill_tps": 16.536254701924847,
+   "n": 4
+  },
+  "gemma4-e2b|卡片": {
+   "first_s": 19.4235,
+   "total_s": 42.845,
+   "tps": 6.454872391104738,
+   "tokens": 148.0,
+   "prefill_tps": 16.24971465349124,
+   "n": 4
+  },
+  "gemma4-e2b|全部": {
+   "first_s": 19.9435,
+   "total_s": 45.2795,
+   "tps": 6.802392053574113,
+   "tokens": 172.5,
+   "prefill_tps": 16.536254701924847,
+   "n": 8
+  },
+  "v6.1-q8_0|自動提問": {
+   "first_s": 3.479,
+   "total_s": 8.947,
+   "tps": 35.853593683017166,
+   "tokens": 197.5,
+   "prefill_tps": 101.56432146333874,
+   "n": 4
+  },
+  "v6.1-q8_0|卡片": {
+   "first_s": 3.2645,
+   "total_s": 7.7010000000000005,
+   "tps": 34.27052618464222,
+   "tokens": 155.0,
+   "prefill_tps": 106.84093690939844,
+   "n": 4
+  },
+  "v6.1-q8_0|全部": {
+   "first_s": 3.3625,
+   "total_s": 8.361,
+   "tps": 35.383099812701815,
+   "tokens": 169.5,
+   "prefill_tps": 102.91815497781064,
+   "n": 8
+  }
+ },
+ "device_memory": {
+  "匯入": {
+   "mean_mb": 2880.495849609375,
+   "max_mb": 3188.4443359375
+  },
+  "v6.1 回答": {
+   "mean_mb": 954.6801539179105,
+   "max_mb": 992.6591796875
+  },
+  "Gemma 載入": {
+   "mean_mb": 2651.064453125,
+   "max_mb": 3203.736328125
+  },
+  "Gemma 回答": {
+   "mean_mb": 1961.1599672379032,
+   "max_mb": 2029.8134765625
+  }
+ },
+ "shared_from_stage_0810": {
+  "retrieval_k2": {
+   "hit@2": 0.881578947368421,
+   "mrr": 0.8447368421052632,
+   "ndcg@2": 0.8636370131204238,
+   "p@2": 0.506578947368421,
+   "r@2": 0.7859649122807018,
+   "ctx_rel": 0.7017045454545454
+  },
+  "context_recall": {
+   "7b": 0.9049425531914893,
+   "agy": 0.9875021276595745,
+   "claude": 1.0,
+   "mean3": 0.9641482269503546
+  }
+ }
+}

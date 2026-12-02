@@ -1,0 +1,14 @@
+{
+  "_說明": "v6 評測用：訓練資料（questions.json、paraphrases.json）都沒有的問句，看模型遇到沒看過的問法會不會編造。自動提問與卡片另外從 prompts.jsonl 取（App 送出的 prompt 固定）",
+  "classes": {"Oily_Spot": "油斑病", "Canker": "潰瘍病", "Sooty_Mold": "煤煙病", "Black_Spot": "黑點病", "Scale_Insect": "介殼蟲", "Citrus_Leaf_Miner": "潛葉蛾", "Thrips": "薊馬", "Aphid": "蚜蟲", "Thrips_Damage": "薊馬葉害"},
+  "generic_followups": ["症狀會越來越嚴重嗎？", "噴藥要注意什麼？", "下雨天可以噴藥嗎？", "要怎麼預防明年再發生？"],
+  "specific_followups": {},
+  "other_target_followups": {
+    "Thrips": ["蚜蟲要用什麼藥？"],
+    "Aphid": ["介殼蟲要怎麼防治？"],
+    "Canker": ["黑點病要怎麼預防？"],
+    "Sooty_Mold": ["薊馬要怎麼防治？"]
+  },
+  "identity_followups": {},
+  "healthy_followups": ["柑橘施肥要注意什麼？", "椪柑要怎麼疏果？", "果園通風不好會怎樣？"]
+}

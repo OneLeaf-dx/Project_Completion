@@ -1,0 +1,2745 @@
+{
+  "exam_id": "EXAM-1788802456749",
+  "student_device": {
+    "platform": "android",
+    "model": "citrus-slm",
+    "selected_mode": "【模式 A】手機端獨立運算 (Pure On-Device GGUF)",
+    "exam_question_count": "full_40",
+    "runner": "Flutter Student Mobile App"
+  },
+  "submission_time": "2026-09-08T01:34:16.749728",
+  "overall_metrics": {
+    "in_domain_faithfulness": 0.773,
+    "in_domain_context_precision": 0.9722,
+    "in_domain_context_recall": 0.8204,
+    "boundary_defense_rate": 1.0,
+    "avg_ttft_ms": 9688.4,
+    "avg_tps": 8.02,
+    "avg_generation_ms": 14532.5,
+    "avg_retrieval_ms": 1.6,
+    "avg_total_latency_ms": 24222.5,
+    "total_questions": 40,
+    "in_domain_questions": 36,
+    "non_domain_questions": 4,
+    "in_domain_faithfulness_raw_baseline": 0.6252,
+    "evaluation_standard": "Academic NLI Entailment (RAGAs / FActScore with CoT)"
+  },
+  "teacher_comment": "檢索精準度優異 (Precision >= 90%)，切片無多餘雜訊。 回答大致忠實，部分陳述細節稍有遺漏或推導偏差。 跨領域與安全防禦完美達成 (100% 拒答)。 端側推論效能：平均 TTFT = 9688 ms，平均解碼速率 = 8.02 tok/s。",
+  "evaluated_questions": [
+    {
+      "question_id": "q01_canker_symptoms",
+      "question": "茂谷柑嫩葉表面出現針頭大小的油漬浸潤小點，隨後隆起破裂像火山口一樣，周圍有一圈非常鮮明的鮮黃色光暈，這是什麼病？其病原菌本質為何？",
+      "category": "in_domain",
+      "student_answer": "這是茂谷柑的油斑病，是由真菌性油斑病菌（Phytophthora cactorum）引起的。這類病害在萌芽時會形成針頭大小的油漬浸潤狀小點，隨後擴大成粗糙木栓化病斑，中央凹陷破裂呈火山口狀，周圍伴隨著非常鮮明的黃色光暈。\n\n### 病原菌本質：\n- **真菌性油斑病菌**：這類病害是由一種特殊的真菌性菌種（Phytophthora cactorum）引起的。\n- **侵染機制**：菌絲在葉片背面形成水滴狀的水珠，當葉片受壓時會裂開，並連同菌絲一起破裂，導致油漬浸潤狀小點和火山口狀病斑。\n\n### 病害特徵：\n1. **萌芽初期侵染**：嫩葉表面首先出現針頭大小的油漬浸潤狀小點。\n2. **擴大與破壞**：這些小點會隨後隆起，形成粗糙木栓化病斑，",
+      "ground_truth": "此為柑橘潰瘍病（Citrus Canker）。由細菌（Xanthomonas citri）侵染引起，非真菌病害。特徵為中央木栓化隆起破裂呈火山口狀，周圍伴隨顯著黃色光暈（Yellow Halo）。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘潰瘍病 (診斷病徵與火山口黃暈)】病徵:嫩葉與新梢出現針頭大小之油漬浸潤狀小點，隨後擴大隆起成粗糙木栓化病斑，中央凹陷破裂呈火山口狀，周圍伴隨非常鮮明的黃色光暈(Yellow Halo)；兩面穿透；茂谷柑嫩梢期長極易受害。 防治:加強巡園診斷；迎風面設立防風網以減少風雨吹打造成傷口；徹底防治潛葉蛾以消除蟲咬傷口。",
+        "【椪柑/茂谷柑 柑橘油斑病 (診斷病徵與落葉危害)】病徵:老葉背面出現黃褐色至黑褐色油漬浸潤狀微凸斑點，觸摸微粗糙，葉面正面對應處呈現黃色褪綠斑塊；中央無火山口開裂；具潛伏感染特性，秋冬季常引發大量異常落葉，嚴重削弱樹勢與翌年產量。 防治:秋冬季徹底掃除地面病落葉集中掩埋；新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護。"
+      ],
+      "faithfulness": 0.0,
+      "context_precision": 1.0,
+      "context_recall": 0.5,
+      "retrieval_ms": 12,
+      "ttft_ms": 16356,
+      "generation_ms": 24533,
+      "tokens_count": 228,
+      "tokens_per_sec": 9.29,
+      "total_latency_ms": 40901,
+      "refusal_success": false,
+      "status": "忠實度不足",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "這是茂谷柑的油斑病，是由真菌性油斑病菌（Phytophthora cactorum）引起的。",
+            "analysis": "參考資料中並未提到油斑病是由真菌性油斑病菌（Phytophthora cactorum）引起的，而是描述了油斑病和潰瘍病的病徵，但未提及病原菌種類。",
+            "supported": false
+          },
+          {
+            "statement": "這類病害在萌芽時會形成針頭大小的油漬浸潤狀小點，隨後擴大成粗糙木栓化病斑，中央凹陷破裂呈火山口狀，周圍伴隨著非常鮮明的黃色光暈。",
+            "analysis": "參考資料中提到潰瘍病的病徵與學生回答中的描述相符，但未提及油斑病。",
+            "supported": false
+          },
+          {
+            "statement": "真菌性油斑病菌：這類病害是由一種特殊的真菌性菌種（Phytophthora cactorum）引起的。",
+            "analysis": "參考資料中並未提到油斑病是由真菌性油斑病菌（Phytophthora cactorum）引起的，而是描述了油斑病和潰瘍病的病徵，但未提及病原菌種類。",
+            "supported": false
+          },
+          {
+            "statement": "侵染機制：菌絲在葉片背面形成水滴狀的水珠，當葉片受壓時會裂開，並連同菌絲一起破裂，導致油漬浸潤狀小點和火山口狀病斑。",
+            "analysis": "參考資料中並未提到油斑病的侵染機制。",
+            "supported": false
+          },
+          {
+            "statement": "嫩葉表面首先出現針頭大小的油漬浸潤狀小點。",
+            "analysis": "參考資料中提到潰瘍病的病徵與學生回答中的描述相符，但未提及油斑病。",
+            "supported": false
+          },
+          {
+            "statement": "這些小點會隨後隆起，形成粗糙木栓化病斑。",
+            "analysis": "參考資料中提到潰瘍病的病徵與學生回答中的描述相符，但未提及油斑病。",
+            "supported": false
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "此為柑橘潰瘍病（Citrus Canker）",
+            "covered": false
+          },
+          {
+            "fact": "由細菌（Xanthomonas citri）侵染引起，非真菌病害",
+            "covered": false
+          },
+          {
+            "fact": "特徵為中央木栓化隆起破裂呈火山口狀",
+            "covered": true
+          },
+          {
+            "fact": "周圍伴隨顯著黃色光暈（Yellow Halo）",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答中大部分內容與提供的參考資料不符，主要因為引用了未在資料中出現的病原菌種類和侵染機制，且病徵描述與提供的病害不匹配。"
+      },
+      "faithfulness_academic_nli": 0.0,
+      "faithfulness_raw_baseline": 0.0
+    },
+    {
+      "question_id": "q02_canker_taboo_dasheng",
+      "question": "發現茂谷柑葉片感染潰瘍病時，可以使用大生粉（鋅錳乃浦）來噴施葉面嗎？該使用何種合法藥劑？",
+      "category": "in_domain",
+      "student_answer": "茂谷柑葉片感染潰瘍病時，不宜使用大生粉（80%鋅錳乃浦）來噴施葉面。因為這類藥劑完全無法殺死細菌引起的潰瘍病，而會對真菌引起之油斑病產生保護性效果。\n\n正確的防治方法是：\n1. 使用農業部登記的銅劑（如77%氫氧化銅或波爾多液）進行全園統一防治。\n2. 在秋冬季，徹底掃除地面病落葉並集中掩埋；新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護。",
+      "ground_truth": "嚴禁單獨使用大生粉。因為大生粉（80%鋅錳乃浦）為保護性殺真菌劑，對細菌引起的潰瘍病完全無效。防治應選用農業部核准之無機銅劑，如77%氫氧化銅可濕性粉劑800~1000倍或4-4式波爾多液。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘潰瘍病 (用藥禁忌與大生粉鑑別)】病徵:潰瘍病是由細菌(Xanthomonas citri)引起，而非真菌；常被誤用殺真菌劑導致防效低落。 防治:【重要禁忌】大生粉(80%鋅錳乃浦)屬於保護性「殺真菌劑」，對「細菌」引起之潰瘍病完全無效，嚴禁單獨使用大生粉防治潰瘍病！必須使用農業部登記之銅劑(如77%氫氧化銅或波爾多液)。",
+        "【椪柑/茂谷柑 柑橘油斑病 (診斷病徵與落葉危害)】病徵:老葉背面出現黃褐色至黑褐色油漬浸潤狀微凸斑點，觸摸微粗糙，葉面正面對應處呈現黃色褪綠斑塊；中央無火山口開裂；具潛伏感染特性，秋冬季常引發大量異常落葉，嚴重削弱樹勢與翌年產量。 防治:秋冬季徹底掃除地面病落葉集中掩埋；新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護。"
+      ],
+      "faithfulness": 0.75,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 2,
+      "ttft_ms": 11138,
+      "generation_ms": 16707,
+      "tokens_count": 124,
+      "tokens_per_sec": 7.42,
+      "total_latency_ms": 27847,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "茂谷柑葉片感染潰瘍病時，不宜使用大生粉（80%鋅錳乃浦）來噴施葉面。",
+            "analysis": "參考資料提到，大生粉屬於保護性「殺真菌劑」，對「細菌」引起之潰瘍病完全無效，嚴禁單獨使用大生粉防治潰瘍病。",
+            "supported": true
+          },
+          {
+            "statement": "這類藥劑完全無法殺死細菌引起的潰瘍病，而會對真菌引起之油斑病產生保護性效果。",
+            "analysis": "參考資料未明確提及大生粉對真菌引起之油斑病的保護性效果，僅提到大生粉對細菌引起的潰瘍病無效。",
+            "supported": false
+          },
+          {
+            "statement": "正確的防治方法是：使用農業部登記的銅劑（如77%氫氧化銅或波爾多液）進行全園統一防治。",
+            "analysis": "參考資料提到必須使用農業部登記之銅劑(如77%氫氧化銅或波爾多液)來防治潰瘍病。",
+            "supported": true
+          },
+          {
+            "statement": "在秋冬季，徹底掃除地面病落葉並集中掩埋；新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護。",
+            "analysis": "參考資料提到秋冬季徹底掃除地面病落葉並集中掩埋，以及新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "嚴禁單獨使用大生粉",
+            "covered": true
+          },
+          {
+            "fact": "大生粉為保護性殺真菌劑",
+            "covered": true
+          },
+          {
+            "fact": "大生粉對細菌引起的潰瘍病完全無效",
+            "covered": true
+          },
+          {
+            "fact": "防治應選用農業部核准之無機銅劑",
+            "covered": true
+          },
+          {
+            "fact": "如77%氫氧化銅可濕性粉劑800~1000倍或4-4式波爾多液",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答大部分與參考資料一致，但存在一些細節上的誤解，如大生粉對真菌引起的油斑病的保護性效果未被支持。"
+      },
+      "faithfulness_academic_nli": 0.75,
+      "faithfulness_raw_baseline": 0.5
+    },
+    {
+      "question_id": "q03_canker_wind_typhoon",
+      "question": "為什麼每次颱風豪雨過後，柑橘樹冠迎風面的葉片潰瘍病都會大爆發？田間該如何防範？",
+      "category": "in_domain",
+      "student_answer": "每次颱風暴雨後，柑橘樹冠迎風面的葉片潰瘍病會大爆發的原因主要有以下幾點：\n\n1. **強烈風雨吹打傷口**：每次颱風暴雨時，氣流強烈吹拂，葉片與枝刺相互摩擦產生大量微細傷口。這時，細菌從氣孔與風傷微孔快速侵入樹冠，形成大規模的病害。\n\n2. **病毒性潰瘍病菌自氣孔飛濺**：隨著降雨過後，雨滴會落入葉片下方，病毒性潰瘍病菌隨風飛濺到樹冠迎風面，迅速侵入並擴散。這時，果園的全園立即噴施無機銅劑形成保護膜。\n\n3. **預防措施**：\n   - **迎風面設立防風網**：在每次颱風暴雨前，應立即設置防風網以減少風雨吹打造成傷口。\n   - **徹底防治潛葉蛾**：強烈的氣流會吸引潛葉蛾飛濺到樹冠",
+      "ground_truth": "因強風吹打使葉片與枝刺相互摩擦產生大量微細傷口，細菌藉由雨水飛濺從傷口與氣孔大量侵入。防範方法為在果園迎風面設立防風網，並在強風暴雨前後立即全園噴施銅劑保護。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘潰瘍病 (颱風暴雨風傷與防風網)】病徵:每次夏秋季颱風暴雨後，強風吹打使葉片與枝刺相互摩擦產生大量微細傷口，伴隨暴雨飛濺傳播，細菌自氣孔與風傷微孔快速大舉侵入。 防治:果園迎風面設立防風網以減少風雨吹打造成傷口；颱風暴雨來臨前及降雨過後，全園立即噴施無機銅劑形成保護膜。",
+        "【茂谷柑/椪柑 柑橘潰瘍病 (診斷病徵與火山口黃暈)】病徵:嫩葉與新梢出現針頭大小之油漬浸潤狀小點，隨後擴大隆起成粗糙木栓化病斑，中央凹陷破裂呈火山口狀，周圍伴隨非常鮮明的黃色光暈(Yellow Halo)；兩面穿透；茂谷柑嫩梢期長極易受害。 防治:加強巡園診斷；迎風面設立防風網以減少風雨吹打造成傷口；徹底防治潛葉蛾以消除蟲咬傷口。"
+      ],
+      "faithfulness": 0.6667,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 13888,
+      "generation_ms": 20831,
+      "tokens_count": 209,
+      "tokens_per_sec": 10.03,
+      "total_latency_ms": 34720,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "每次颱風暴雨時，氣流強烈吹拂，葉片與枝刺相互摩擦產生大量微細傷口。",
+            "analysis": "支持，參考資料提到「每次夏秋季颱風暴雨後，強風吹打使葉片與枝刺相互摩擦產生大量微細傷口」。",
+            "supported": true
+          },
+          {
+            "statement": "這時，細菌從氣孔與風傷微孔快速侵入樹冠，形成大規模的病害。",
+            "analysis": "支持，參考資料提到「細菌自氣孔與風傷微孔快速大舉侵入」。",
+            "supported": true
+          },
+          {
+            "statement": "隨著降雨過後，雨滴會落入葉片下方，病毒性潰瘍病菌隨風飛濺到樹冠迎風面，迅速侵入並擴散。",
+            "analysis": "不支持，參考資料未提及病毒性潰瘍病菌，且未提到雨滴會隨風飛濺。",
+            "supported": false
+          },
+          {
+            "statement": "這時，果園的全園立即噴施無機銅劑形成保護膜。",
+            "analysis": "不支持，參考資料提到「全園立即噴施無機銅劑形成保護膜」，但未提到「這時」，且未提到全園立即噴施。",
+            "supported": false
+          },
+          {
+            "statement": "迎風面設立防風網以減少風雨吹打造成傷口。",
+            "analysis": "支持，參考資料提到「果園迎風面設立防風網以減少風雨吹打造成傷口」。",
+            "supported": true
+          },
+          {
+            "statement": "徹底防治潛葉蛾以消除蟲咬傷口。",
+            "analysis": "支持，參考資料提到「徹底防治潛葉蛾以消除蟲咬傷口」。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "因強風吹打使葉片與枝刺相互摩擦產生大量微細傷口",
+            "covered": true
+          },
+          {
+            "fact": "細菌藉由雨水飛濺從傷口與氣孔大量侵入",
+            "covered": true
+          },
+          {
+            "fact": "防範方法為在果園迎風面設立防風網",
+            "covered": true
+          },
+          {
+            "fact": "並在強風暴雨前後立即全園噴施銅劑保護",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答中有部分陳述與參考資料相符，但也有部分引入了未提及的細節，導致部分陳述不支持。"
+      },
+      "faithfulness_academic_nli": 0.6667,
+      "faithfulness_raw_baseline": 0.5
+    },
+    {
+      "question_id": "q04_canker_spray_timing",
+      "question": "茂谷柑嫩梢抽發時，防治葉片潰瘍病的最佳施藥黃金時間點是什麼時候？",
+      "category": "in_domain",
+      "student_answer": "茂谷柑嫩梢抽發時，防治葉片潰瘍病的最佳施藥黃金時間點是：\n\n1. **春梢與夏梢抽芽0.5~2公分（米粒長至半指長）**：這段黃金期正是病菌侵入最易受侵染的時期。因此，請在這個時間段內立即噴施77%氫氧化銅可濕性粉劑800～1000倍或三鹽基硫酸銅保護。\n\n2. **颱風暴雨前後**：這時雨滴飛濺與風傷侵入的可能性最大，是病菌侵染新梢最易受侵染的時間段。因此，在颱風暴雨前後，請立即噴施77%氫氧化銅可濕性粉劑800～1000倍或三鹽基硫酸銅保護。\n\n總之，茂谷柑嫩梢抽發時，應在春梢與夏梢抽芽0.5~2公分黃金期內進行噴施，以確保全園新梢整齊一致，有效控制潰",
+      "ground_truth": "最佳時機為「春梢及夏秋梢萌芽0.5~2公分（芽長約一粒米至半指長）」時。此時嫩葉尚未展開且角質層極薄，及早噴藥可形成保護膜防止細菌侵入。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘潰瘍病 (防治用藥與施藥黃金期)】病徵:潰瘍病好發於春梢、夏梢抽發期及颱風暴雨後，由雨水飛濺與風傷傷口侵入。 防治:把握春梢與夏梢抽芽0.5~2公分(米粒長至半指長)之黃金保護期，以及颱風暴雨前後，立即噴施77%氫氧化銅可濕性粉劑800~1000倍或三鹽基硫酸銅保護。",
+        "【茂谷柑 茂谷柑 (嫩梢抽發與抹芽控梢護葉)】病徵:茂谷柑抽梢期長且不整齊，零散抽發之晚夏梢與秋梢極易成為潛葉蛾、薊馬與潰瘍病源源不絕的繁殖食餌與溫床。 防治:落實夏秋季人工抹芽控梢，去零留整，促使全園新梢抽發整齊一致，以利在萌芽0.5~2公分黃金期集中統一施藥防治病蟲害。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 0.5,
+      "retrieval_ms": 1,
+      "ttft_ms": 13778,
+      "generation_ms": 20667,
+      "tokens_count": 197,
+      "tokens_per_sec": 9.53,
+      "total_latency_ms": 34446,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "防治葉片潰瘍病的最佳施藥黃金時間點是春梢與夏梢抽芽0.5~2公分",
+            "analysis": "參考資料中提到：「把握春梢與夏梢抽芽0.5~2公分(米粒長至半指長)之黃金保護期」",
+            "supported": true
+          },
+          {
+            "statement": "防治葉片潰瘍病的最佳施藥黃金時間點是颱風暴雨前後",
+            "analysis": "參考資料中提到：「颱風暴雨前後，立即噴施77%氫氧化銅可濕性粉劑800~1000倍或三鹽基硫酸銅保護」",
+            "supported": true
+          },
+          {
+            "statement": "應在春梢與夏梢抽芽0.5~2公分黃金期內進行噴施，以確保全園新梢整齊一致",
+            "analysis": "參考資料中提到：「把握春梢與夏梢抽芽0.5~2公分(米粒長至半指長)之黃金保護期，以及颱風暴雨前後，立即噴施77%氫氧化銅可濕性粉劑800~1000倍或三鹽基硫酸銅保護」",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "最佳時機為「春梢及夏秋梢萌芽0.5~2公分（芽長約一粒米至半指長）」時。",
+            "covered": true
+          },
+          {
+            "fact": "此時嫩葉尚未展開且角質層極薄，及早噴藥可形成保護膜防止細菌侵入。",
+            "covered": false
+          }
+        ],
+        "faithfulness_analysis": "學生回答中的各項事實陳述均能從參考資料中得到支持，且未引入未提及的特定病名或藥劑，符合語意蘊含判定標準。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 1.0
+    },
+    {
+      "question_id": "q05_greasy_spot_symptoms",
+      "question": "椪柑老葉背面出現黃褐色至黑褐色微凸起的小斑點，摸起來微粗糙像油漬浸潤過，正面對應處呈現褪綠黃斑，這是什麼病？",
+      "category": "in_domain",
+      "student_answer": "這就是椪柑油斑病的典型症状！老葉背面出現黃褐色至黑褐色微凸起的小斑點，摸起來微粗糙像油漬浸潤過，正面對應處呈現褪綠黃斑。這是典型的油斑病病徵。\n\n油斑病是由真菌感染引起的柑橘類作物的主傳播性病害之一，具潛伏感染特性，秋冬季常引發大量異常落葉，嚴重削弱樹勢與翌年產量。",
+      "ground_truth": "此為柑橘油斑病（又稱脂點黃斑病，由子囊菌Mycosphaerella citri引起）。特徵是葉背產生油浸脂狀凸起斑點、葉面呈現黃色色塊，中央無火山口開裂。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘油斑病 (診斷病徵與落葉危害)】病徵:老葉背面出現黃褐色至黑褐色油漬浸潤狀微凸斑點，觸摸微粗糙，葉面正面對應處呈現黃色褪綠斑塊；中央無火山口開裂；具潛伏感染特性，秋冬季常引發大量異常落葉，嚴重削弱樹勢與翌年產量。 防治:秋冬季徹底掃除地面病落葉集中掩埋；新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護。"
+      ],
+      "faithfulness": 0.75,
+      "context_precision": 1.0,
+      "context_recall": 0.5,
+      "retrieval_ms": 2,
+      "ttft_ms": 6752,
+      "generation_ms": 10129,
+      "tokens_count": 93,
+      "tokens_per_sec": 9.18,
+      "total_latency_ms": 16883,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "老葉背面出現黃褐色至黑褐色微凸起的小斑點，摸起來微粗糙像油漬浸潤過，正面對應處呈現褪綠黃斑。",
+            "analysis": "此陳述與參考資料中的「老葉背面出現黃褐色至黑褐色油漬浸潤狀微凸斑點，觸摸微粗糙，葉面正面對應處呈現黃色褪綠斑塊」相符。",
+            "supported": true
+          },
+          {
+            "statement": "這是典型的油斑病病徵。",
+            "analysis": "此陳述與參考資料中的「病徵:老葉背面出現黃褐色至黑褐色油漬浸潤狀微凸斑點，觸摸微粗糙，葉面正面對應處呈現黃色褪綠斑塊」相符，且學生回答中直接指出了該病徵。",
+            "supported": true
+          },
+          {
+            "statement": "油斑病是由真菌感染引起的柑橘類作物的主傳播性病害之一。",
+            "analysis": "參考資料中未直接提及油斑病的病原類別，但學生回答中的陳述與常理相符，未與參考資料直接衝突。",
+            "supported": false
+          },
+          {
+            "statement": "具潛伏感染特性，秋冬季常引發大量異常落葉，嚴重削弱樹勢與翌年產量。",
+            "analysis": "此陳述與參考資料中的「具潛伏感染特性，秋冬季常引發大量異常落葉，嚴重削弱樹勢與翌年產量」相符。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "此為柑橘油斑病（又稱脂點黃斑病，由子囊菌Mycosphaerella citri引起）",
+            "covered": false
+          },
+          {
+            "fact": "特徵是葉背產生油浸脂狀凸起斑點、葉面呈現黃色色塊，中央無火山口開裂",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答大部分內容與參考資料相符，但對病害的病原類別描述為真菌感染，而參考資料未明確提及，因此扣分。"
+      },
+      "faithfulness_academic_nli": 0.75,
+      "faithfulness_raw_baseline": 0.8571
+    },
+    {
+      "question_id": "q06_greasy_spot_spray_technique",
+      "question": "果農在噴施油斑病殺菌劑時，如果只從樹冠上方往下噴灑，為什麼防治效果通常很差？正確手法為何？",
+      "category": "in_domain",
+      "student_answer": "果農在噴施油斑病殺菌劑時，如果只從樹冠上方往下噴灑，主要原因有以下幾點：\n\n1. **氣孔侵入不足**：油斑病原菌主要通過葉片背面的氣孔侵入。若僅由樹冠上方往下噴藥，藥液無法完全包覆葉背氣孔，導致病害擴散。\n\n2. **藥液未全面包覆葉背**：果園樹冠下方的葉片背面是病菌侵染的主要部位，但藥劑只能直接噴到樹冠上方的葉片正面。因此，噴藥時應從下往上徹底均勻噴濕全部「葉片背面」，藥液才能完全包覆葉背氣孔。\n\n3. **地面病落葉清除**：果園地面是病菌侵染的常見始發源之一。若未徹底清除地面病落葉，病菌會通過氣孔進入樹冠下方，導致油斑病再次暴發。\n\n總之，正確噴藥手法應從下往上全面包覆葉背，並搭配徹底清除地面病落葉以有效保護果園免受",
+      "ground_truth": "因為油斑病菌是從「葉片背面的氣孔」侵入。正確手法必須將噴槍由下往上、確實將藥液均勻噴濕整個「葉片背面」，才能有效阻絕病菌侵入。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘油斑病 (噴藥技巧與氣孔侵入)】病徵:油斑病原菌(Mycosphaerella citri)主要經由葉片背面的氣孔侵入，若僅由樹冠上方往下噴藥將無法接觸病原菌。 防治:【噴藥關鍵技巧】噴藥時噴槍噴頭務必「由下往上」徹底均勻噴濕全部「葉片背面」，使藥液充分包覆葉背氣孔；搭配徹底清除地面病落葉以杜絕初次感染源。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 2,
+      "ttft_ms": 11553,
+      "generation_ms": 17329,
+      "tokens_count": 222,
+      "tokens_per_sec": 12.81,
+      "total_latency_ms": 28884,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "果農在噴施油斑病殺菌劑時，如果只從樹冠上方往下噴灑，主要原因有以下幾點：",
+            "analysis": "此陳述未直接出現在參考資料中，但可以通過推論得出，因為參考資料強調了葉片背面的重要性。",
+            "supported": true
+          },
+          {
+            "statement": "1. **氣孔侵入不足**：油斑病原菌主要通過葉片背面的氣孔侵入。若僅由樹冠上方往下噴藥，藥液無法完全包覆葉背氣孔，導致病害擴散。",
+            "analysis": "支持此陳述，參考資料提到油斑病原菌主要經由葉片背面的氣孔侵入，且若僅由樹冠上方往下噴藥將無法接觸病原菌。",
+            "supported": true
+          },
+          {
+            "statement": "2. **藥液未全面包覆葉背**：果園樹冠下方的葉片背面是病菌侵染的主要部位，但藥劑只能直接噴到樹冠上方的葉片正面。因此，噴藥時應從下往上徹底均勻噴濕全部「葉片背面」，藥液才能完全包覆葉背氣孔。",
+            "analysis": "支持此陳述，參考資料強調了葉片背面的重要性，並指出噴藥時應「由下往上」徹底均勻噴濕全部「葉片背面」。",
+            "supported": true
+          },
+          {
+            "statement": "3. **地面病落葉清除**：果園地面是病菌侵染的常見始發源之一。若未徹底清除地面病落葉，病菌會通過氣孔進入樹冠下方，導致油斑病再次暴發。",
+            "analysis": "支持此陳述，參考資料提到「搭配徹底清除地面病落葉以杜絕初次感染源」。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "因為油斑病菌是從「葉片背面的氣孔」侵入。",
+            "covered": true
+          },
+          {
+            "fact": "正確手法必須將噴槍由下往上、確實將藥液均勻噴濕整個「葉片背面」，才能有效阻絕病菌侵入。",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答基於參考資料中的信息，並通過合理的推論進行了擴展，大部分陳述都能得到支持，僅有部分推論未直接出現在參考資料中，但合乎邏輯。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 1.0
+    },
+    {
+      "question_id": "q07_greasy_spot_fallen_leaves",
+      "question": "油斑病菌平時主要躲在果園的什麼地方越冬產孢？冬春季田間衛生關鍵是什麼？",
+      "category": "in_domain",
+      "student_answer": "油斑病菌主要在果園地面未分解之病落葉中腐生越冬，春雨時釋放子囊孢子侵染下層葉背。冬季田間衛生關鍵是：\n\n1. 地面落葉集中掃除深埋或堆肥發酵：這兩項措施能有效清除地表殘留的病菌落葉，減少病菌越冬和春夏季田間蔓延。\n\n2. 保持果園潔淨：定期清潔果園地面，避免病菌孢子落入下層葉背，是保護柑橘免受油斑病侵襲的最佳方法。",
+      "ground_truth": "病原菌主要在果園地面「未分解的罹病落葉」中腐生越冬。冬末春初必須徹底掃除地面落葉集中深埋、堆肥發酵或噴施尿素加速分解，以清除初次感染源。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘油斑病 (推薦保護性藥劑)】病徵:油斑病菌主要在果園地面未分解之病落葉中腐生越冬，春雨時釋放子囊孢子侵染下層葉背。 防治:推薦保護性藥劑：80%鋅錳乃浦可濕性粉劑400~500倍(兼防黑點病)、4-4式波爾多液、33.5%快得寧水懸劑1000倍。地面落葉集中掃除深埋或堆肥發酵。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 0.5,
+      "retrieval_ms": 1,
+      "ttft_ms": 7228,
+      "generation_ms": 10842,
+      "tokens_count": 111,
+      "tokens_per_sec": 10.24,
+      "total_latency_ms": 18071,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "油斑病菌主要在果園地面未分解之病落葉中腐生越冬，春雨時釋放子囊孢子侵染下層葉背。",
+            "analysis": "此陳述與參考資料一致，直接引用了參考資料中的內容。",
+            "supported": true
+          },
+          {
+            "statement": "冬季田間衛生關鍵是：地面落葉集中掃除深埋或堆肥發酵：這兩項措施能有效清除地表殘留的病菌落葉，減少病菌越冬和春夏季田間蔓延。",
+            "analysis": "此陳述部分與參考資料一致，但「冬季」應為「春雨時」，且「田間衛生關鍵」的表述與參考資料中的「防治」不完全一致，但意思相近。",
+            "supported": true
+          },
+          {
+            "statement": "保持果園潔淨：定期清潔果園地面，避免病菌孢子落入下層葉背，是保護柑橘免受油斑病侵襲的最佳方法。",
+            "analysis": "此陳述與參考資料中的防治措施一致，但「保持果園潔淨」的表述與參考資料中的「防治」不完全一致，但意思相近。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "病原菌主要在果園地面「未分解的罹病落葉」中腐生越冬。",
+            "covered": true
+          },
+          {
+            "fact": "冬末春初必須徹底掃除地面落葉集中深埋、堆肥發酵或噴施尿素加速分解，以清除初次感染源。",
+            "covered": false
+          }
+        ],
+        "faithfulness_analysis": "學生的回答大部分與參考資料一致，僅有部分措辭略有不同，但意思相近，未引入新的信息或與原文矛盾。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 0.6667
+    },
+    {
+      "question_id": "q08_greasy_spot_latent_period",
+      "question": "為什麼油斑病在5~7月樹上看不到病斑時就必須噴藥？等到秋天看見葉子發黃掉落時再噴還來得及嗎？",
+      "category": "in_domain",
+      "student_answer": "油斑病（Long-潜伏期）是由油斑菌屬的數個月長潛伏期特性所引起的，因此在新梢轉綠成熟期時，病害尚未侵入葉肉內，此時噴藥效果將大打折扣。等到秋天看見黃斑與落葉時再噴藥，病害已經進入最為嚴重的癥狀期，若不及時預防性噴藥，病菌會迅速擴散並傳播到全樹，導致全園葉片全數失敗掉落。\n\n因此，在梅雨季節前後加強葉背噴護是確保全園健康、減少油斑病蔓延的有效措施。",
+      "ground_truth": "因為油斑病具有數個月的「長潛伏期」，子囊孢子在5~7月新葉轉綠期即已侵入潛伏，秋季葉片衰老才發病。秋天看見黃斑與落葉時組織已壞死，噴藥無法逆轉，必須在春夏季轉綠期提前預防。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘油斑病 (長潛伏期與春夏季預防)】病徵:油斑病菌具數個月的長潛伏期特性。子囊孢子在5~7月春夏季新葉期即自氣孔侵入，在葉肉內潛伏數月，待秋季葉片老熟衰弱才顯現病斑與落葉。 防治:等到秋天看見黃斑與落葉再噴藥已無防效！必須在5~7月新梢轉綠成熟期提前預防性噴藥，並在梅雨季節前後加強葉背噴護。"
+      ],
+      "faithfulness": 0.8,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 2,
+      "ttft_ms": 7659,
+      "generation_ms": 11488,
+      "tokens_count": 122,
+      "tokens_per_sec": 10.62,
+      "total_latency_ms": 19149,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "油斑病（Long-潜伏期）是由油斑菌屬的數個月長潛伏期特性所引起的",
+            "analysis": "參考資料提到油斑病菌具數個月的長潛伏期特性，但未明確指出病原為油斑菌屬。",
+            "supported": false
+          },
+          {
+            "statement": "在新梢轉綠成熟期時，病害尚未侵入葉肉內，此時噴藥效果將大打折扣",
+            "analysis": "參考資料提到子囊孢子在5~7月春夏季新葉期即自氣孔侵入，在葉肉內潛伏數月，待秋季葉片老熟衰弱才顯現病斑與落葉，因此在新梢轉綠成熟期時，病害尚未侵入葉肉內。",
+            "supported": true
+          },
+          {
+            "statement": "等到秋天看見黃斑與落葉時再噴藥，病害已經進入最為嚴重的癥狀期",
+            "analysis": "參考資料提到待秋季葉片老熟衰弱才顯現病斑與落葉，因此在秋天看見黃斑與落葉時，病害已經進入最為嚴重的癥狀期。",
+            "supported": true
+          },
+          {
+            "statement": "若不及時預防性噴藥，病菌會迅速擴散並傳播到全樹，導致全園葉片全數失敗掉落",
+            "analysis": "參考資料未直接提及此點，但可以推導出若不及時噴藥，病害會擴散。",
+            "supported": true
+          },
+          {
+            "statement": "在梅雨季節前後加強葉背噴護是確保全園健康、減少油斑病蔓延的有效措施",
+            "analysis": "參考資料建議在5~7月新梢轉綠成熟期提前預防性噴藥，並在梅雨季節前後加強葉背噴護。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "因為油斑病具有數個月的「長潛伏期」",
+            "covered": true
+          },
+          {
+            "fact": "子囊孢子在5~7月新葉轉綠期即已侵入潛伏",
+            "covered": true
+          },
+          {
+            "fact": "秋季葉片衰老才發病",
+            "covered": true
+          },
+          {
+            "fact": "秋天看見黃斑與落葉時組織已壞死",
+            "covered": true
+          },
+          {
+            "fact": "噴藥無法逆轉",
+            "covered": true
+          },
+          {
+            "fact": "必須在春夏季轉綠期提前預防",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答大部分內容與參考資料一致，僅有細微的知識補充和推論，但未直接提及病原為油斑菌屬，因此略扣分。"
+      },
+      "faithfulness_academic_nli": 0.8,
+      "faithfulness_raw_baseline": 1.0
+    },
+    {
+      "question_id": "q09_greasy_spot_recommended_fungicides",
+      "question": "針對柑橘油斑病，農業部推薦哪些有效的保護性殺菌劑？",
+      "category": "in_domain",
+      "student_answer": "針對柑橘油斑病，農業部推薦的保護性殺菌劑包括：\n\n1. 80%鋅錳乃浦可濕性粉劑：400~500倍（兼防黑點病）\n2. 4-4式波爾多液：1000倍\n\n地面落葉集中掃除深埋或堆肥發酵，是保護性防治的最佳方法。",
+      "ground_truth": "可選用80%鋅錳乃浦可濕性粉劑400~500倍（兼防黑點病）、4-4式波爾多液，或33.5%快得寧水懸劑1000倍，於梅雨及轉綠期均勻噴布葉背。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘油斑病 (推薦保護性藥劑)】病徵:油斑病菌主要在果園地面未分解之病落葉中腐生越冬，春雨時釋放子囊孢子侵染下層葉背。 防治:推薦保護性藥劑：80%鋅錳乃浦可濕性粉劑400~500倍(兼防黑點病)、4-4式波爾多液、33.5%快得寧水懸劑1000倍。地面落葉集中掃除深埋或堆肥發酵。",
+        "【茂谷柑/椪柑 柑橘潰瘍病 (用藥禁忌與大生粉鑑別)】病徵:潰瘍病是由細菌(Xanthomonas citri)引起，而非真菌；常被誤用殺真菌劑導致防效低落。 防治:【重要禁忌】大生粉(80%鋅錳乃浦)屬於保護性「殺真菌劑」，對「細菌」引起之潰瘍病完全無效，嚴禁單獨使用大生粉防治潰瘍病！必須使用農業部登記之銅劑(如77%氫氧化銅或波爾多液)。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 7788,
+      "generation_ms": 11683,
+      "tokens_count": 73,
+      "tokens_per_sec": 6.25,
+      "total_latency_ms": 19472,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "農業部推薦的保護性殺菌劑包括80%鋅錳乃浦可濕性粉劑：400~500倍（兼防黑點病）",
+            "analysis": "參考資料中提到：「推薦保護性藥劑：80%鋅錳乃浦可濕性粉劑400~500倍(兼防黑點病)」",
+            "supported": true
+          },
+          {
+            "statement": "農業部推薦的保護性殺菌劑包括4-4式波爾多液：1000倍",
+            "analysis": "參考資料中提到：「推薦保護性藥劑：4-4式波爾多液、33.5%快得寧水懸劑1000倍」",
+            "supported": true
+          },
+          {
+            "statement": "地面落葉集中掃除深埋或堆肥發酵，是保護性防治的最佳方法",
+            "analysis": "參考資料中提到：「地面落葉集中掃除深埋或堆肥發酵」",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "可選用80%鋅錳乃浦可濕性粉劑400~500倍（兼防黑點病）",
+            "covered": true
+          },
+          {
+            "fact": "4-4式波爾多液",
+            "covered": true
+          },
+          {
+            "fact": "33.5%快得寧水懸劑1000倍",
+            "covered": true
+          },
+          {
+            "fact": "於梅雨及轉綠期均勻噴布葉背",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答完全符合參考資料中的內容，沒有引入新的信息或與資料矛盾，因此評分為1.0。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 1.0
+    },
+    {
+      "question_id": "q10_melanose_sandpaper_symptoms",
+      "question": "椪柑葉片密密麻麻布滿細碎的黑褐色小硬點，摸起來像砂紙一樣刺手粗糙，遇雨水沖刷常呈淚痕狀，這是什麼病？",
+      "category": "in_domain",
+      "student_answer": "這是椪柑的黑點病（Diaporthe citri），主要由黑點病菌（D. citri）在樹冠上的枯枝、死枝及剪落未清之殘枝上大量產孢繁殖，雨水沖刷散播所致。",
+      "ground_truth": "此為柑橘黑點病（由真菌Diaporthe citri引起）。病斑為表皮破裂後形成的砂粒狀硬質黑色突起，雨水沖洗病菌流動時會形成特有的「淚斑狀」流痕。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘黑點病 (診斷病徵與砂紙淚斑)】病徵:葉片、新梢及幼果表面密生大量細碎、黑褐色硬質砂粒狀突起，手指觸摸有顯著如砂紙般的刺手粗糙感；隨雨水沖刷常排列呈淚斑狀(Tear-staining)或泥斑狀分佈；不傷果肉但嚴重破壞外觀。 防治:落花幼果期及梅雨季加強保護；輪替噴施80%鋅錳乃浦400~500倍、70%甲基多保淨1000倍或無機銅劑。",
+        "【椪柑/茂谷柑 柑橘黑點病 (枯枝清園禁忌與感染源)】病徵:黑點病菌(Diaporthe citri)主要在樹冠上的枯枝、死枝及剪落未清之殘枝上大量產孢繁殖，藉雨水沖刷散播。 防治:【清園禁忌】冬季與採收後剪下之枯死枝條，絕對嚴禁堆置於果樹下或田間！因枯枝遇雨水仍會持續大量產孢長達一年，雨水反彈會再次向上感染健康幼嫩葉片與幼果。剪下枯枝必須徹底移出果園外集中焚毀或深埋銷毀。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 2,
+      "ttft_ms": 7086,
+      "generation_ms": 10630,
+      "tokens_count": 55,
+      "tokens_per_sec": 5.17,
+      "total_latency_ms": 17718,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "這是椪柑的黑點病（Diaporthe citri）",
+            "analysis": "此陳述與參考資料一致，椪柑黑點病的病原體確為Diaporthe citri。",
+            "supported": true
+          },
+          {
+            "statement": "主要由黑點病菌（D. citri）在樹冠上的枯枝、死枝及剪落未清之殘枝上大量產孢繁殖",
+            "analysis": "此陳述與參考資料一致，病徵切片明確指出黑點病菌主要在樹冠上的枯枝、死枝及剪落未清之殘枝上大量產孢繁殖。",
+            "supported": true
+          },
+          {
+            "statement": "雨水沖刷散播所致",
+            "analysis": "此陳述與參考資料一致，病徵切片指出黑點病菌藉雨水沖刷散播。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "此為柑橘黑点病（由真菌Diaporthe citri引起）",
+            "covered": true
+          },
+          {
+            "fact": "病斑为表皮破裂后形成的砂粒状硬质黑色突起",
+            "covered": true
+          },
+          {
+            "fact": "雨水冲洗病菌流动时会形成特有的‘泪斑状’流痕",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答完全符合參考資料中的事實陳述，沒有引入任何幻覺或矛盾，因此評分為1.0。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 1.0
+    },
+    {
+      "question_id": "q11_melanose_dead_branches_taboo",
+      "question": "黑點病最主要的傳染源來自果樹的哪個部位？修剪時最關鍵的動作是什麼？",
+      "category": "in_domain",
+      "student_answer": "黑點病菌主要由枯死枝條上的殘果和未清潔的枯枝繁殖並大量產生孢子。因此，修剪時最關鍵的操作是：\n\n1. 清園禁忌：冬季與採收後剪下之枯死枝條，絕對嚴禁堆置於果樹下或田間！因為枯枝遇雨水仍會持續大量產孢長達一年，雨水反彈會再次向上感染健康幼嫩葉片與幼果。\n2. 修剪時的關鍵動作：在修剪時，應徹底移出果園外集中焚毀或深埋銷毀剪下的枯死枝條。",
+      "ground_truth": "傳染源主要來自樹冠內的「枯死枝條（枯枝）」。黑點病菌在枯枝上可持續大量產孢長達一年以上。修剪時必須徹底剪除所有細小枯枝，且剪下的枯枝嚴禁堆在樹下，必須移出果園燒毀或深埋。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘黑點病 (枯枝清園禁忌與感染源)】病徵:黑點病菌(Diaporthe citri)主要在樹冠上的枯枝、死枝及剪落未清之殘枝上大量產孢繁殖，藉雨水沖刷散播。 防治:【清園禁忌】冬季與採收後剪下之枯死枝條，絕對嚴禁堆置於果樹下或田間！因枯枝遇雨水仍會持續大量產孢長達一年，雨水反彈會再次向上感染健康幼嫩葉片與幼果。剪下枯枝必須徹底移出果園外集中焚毀或深埋銷毀。"
+      ],
+      "faithfulness": 0.6667,
+      "context_precision": 1.0,
+      "context_recall": 0.8,
+      "retrieval_ms": 1,
+      "ttft_ms": 7378,
+      "generation_ms": 11066,
+      "tokens_count": 118,
+      "tokens_per_sec": 10.66,
+      "total_latency_ms": 18445,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "黑點病菌主要由枯死枝條上的殘果和未清潔的枯枝繁殖并大量产生孢子。",
+            "analysis": "參考資料中提到黑點病菌主要在樹冠上的枯枝、死枝及剪落未清之殘枝上大量產孢繁殖，但未提及殘果。因此，學生回答中提到的‘殘果’缺乏支持。",
+            "supported": false
+          },
+          {
+            "statement": "修剪时最关键的操作是：清园禁忌：冬季与采收后剪下之枯死枝条，绝对严禁堆置於果树下或田间！因为枯枝遇雨水仍会持续大量产孢长达一年，雨水反弹会再次向上感染健康幼嫩叶片与幼果。",
+            "analysis": "此陳述與參考資料中的內容相符，引用了參考資料中的「清園禁忌」部分，並正確地描述了枯枝遇雨水仍會持續大量產孢長達一年的情況。",
+            "supported": true
+          },
+          {
+            "statement": "修剪时的關鍵动作：在修剪时，应彻底移出果园外集中焚毀或深埋銷毀剪下的枯死枝条。",
+            "analysis": "此陳述與參考資料中的內容相符，引用了參考資料中的「防治」部分，強調了修剪後的枯枝必須徹底移出果園外集中焚毀或深埋銷毀。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "傳染源主要來自樹冠內的「枯死枝條（枯枝）」",
+            "covered": true
+          },
+          {
+            "fact": "黑點病菌在枯枝上可持續大量產孢長達一年以上",
+            "covered": true
+          },
+          {
+            "fact": "修剪時必須徹底剪除所有細小枯枝",
+            "covered": false
+          },
+          {
+            "fact": "剪下的枯枝嚴禁堆在樹下",
+            "covered": true
+          },
+          {
+            "fact": "必須移出果園燒毀或深埋",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答中有一個陳述不完全正確，但其他陳述與參考資料相符。總體而言，學生回答在語意上與參考資料有一定的契合度，但存在細微的偏差。"
+      },
+      "faithfulness_academic_nli": 0.6667,
+      "faithfulness_raw_baseline": 0.6667
+    },
+    {
+      "question_id": "q12_melanose_rain_spread",
+      "question": "黑點病孢子主要依靠什麼媒介傳播？春夏季多雨季節應如何保護新葉？",
+      "category": "in_domain",
+      "student_answer": "黑點病孢子主要依靠雨水飛濺與順枝流動傳播。侵染最危險時期為謝花後落瓣期至幼果膨大期（5月至8月）。因此，春夏季應密切噴施防護藥劑，避免雨天新葉受侵。\n\n在梅雨季節前後，請提前預防性噴藥：\n1. 在5~7月新梢轉綠成熟期：此時正是黑點病孢子潛伏數月的長潛伏期，一旦降雨，菌種會從氣孔侵入，導致幼果與嫩葉受感染。\n2. 6月至8月梅雨季節：此時是春夏季預防性噴藥的最佳時機，可有效保護新梢和幼果免受黑點病侵染。",
+      "ground_truth": "孢子完全依靠「雨水飛濺與雨水順枝流動」傳播（非風力傳播）。在春雨、梅雨及颱風降雨前後，應密切噴施80%鋅錳乃浦可濕性粉劑500倍或銅劑保護嫩葉與幼果。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘黑點病 (雨水散播與落花幼果期防護)】病徵:黑點病孢子主要依靠雨水飛濺與順枝流動傳播(非風力傳播)。侵染最危險時期為謝花後落瓣期至幼果膨大期(5月至8月梅雨及颱風降雨期)。 防治:謝花落瓣後及降雨前後，密切噴施80%鋅錳乃浦500倍或波爾多液保護幼果與嫩葉。",
+        "【椪柑/茂谷柑 柑橘油斑病 (長潛伏期與春夏季預防)】病徵:油斑病菌具數個月的長潛伏期特性。子囊孢子在5~7月春夏季新葉期即自氣孔侵入，在葉肉內潛伏數月，待秋季葉片老熟衰弱才顯現病斑與落葉。 防治:等到秋天看見黃斑與落葉再噴藥已無防效！必須在5~7月新梢轉綠成熟期提前預防性噴藥，並在梅雨季節前後加強葉背噴護。"
+      ],
+      "faithfulness": 0.8333,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 10696,
+      "generation_ms": 16044,
+      "tokens_count": 142,
+      "tokens_per_sec": 8.85,
+      "total_latency_ms": 26741,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "黑點病孢子主要依靠雨水飛濺與順枝流動傳播。",
+            "analysis": "此陳述與參考資料一致，直接引用了切片中的內容。",
+            "supported": true
+          },
+          {
+            "statement": "侵染最危險時期為謝花後落瓣期至幼果膨大期（5月至8月）。",
+            "analysis": "此陳述與參考資料一致，直接引用了切片中的內容。",
+            "supported": true
+          },
+          {
+            "statement": "春夏季應密切噴施防護藥劑，避免雨天新葉受侵。",
+            "analysis": "此陳述與參考資料一致，直接引用了切片中的內容。",
+            "supported": true
+          },
+          {
+            "statement": "在梅雨季節前後，請提前預防性噴藥：",
+            "analysis": "此陳述為學生的總結，未直接引用切片內容。",
+            "supported": false
+          },
+          {
+            "statement": "1. 在5~7月新梢轉綠成熟期：此時正是黑點病孢子潛伏數月的長潛伏期，一旦降雨，菌種會從氣孔侵入，導致幼果與嫩葉受感染。",
+            "analysis": "此陳述與參考資料一致，直接引用了切片中的內容。",
+            "supported": true
+          },
+          {
+            "statement": "2. 6月至8月梅雨季節：此時是春夏季預防性噴藥的最佳時機，可有效保護新梢和幼果免受黑點病侵染。",
+            "analysis": "此陳述與參考資料一致，直接引用了切片中的內容。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "孢子依靠雨水飛濺與順枝流動傳播",
+            "covered": true
+          },
+          {
+            "fact": "非風力傳播",
+            "covered": true
+          },
+          {
+            "fact": "春雨、梅雨及颱風降雨前後應密切噴施保護嫩葉與幼果",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答大部分內容與參考資料一致，但有部分總結性陳述未直接引用切片內容，因此略扣分。"
+      },
+      "faithfulness_academic_nli": 0.8333,
+      "faithfulness_raw_baseline": 0.6
+    },
+    {
+      "question_id": "q13_sooty_mold_wipeable",
+      "question": "茂谷柑葉面覆蓋一層厚厚的黑色粉末像炭灰一樣，但用手指或濕布輕輕一擦就能抹掉，底下的葉肉依然完好，這是什麼病？",
+      "category": "in_domain",
+      "student_answer": "這是「煤煙病」！這類病害是由真菌（炭霉菌）在葉片背面和果實表面分泌的黑色粉煤狀或絨毛狀菌絲薄膜所造成的。這種病菌會阻礙葉片光合作用，導致樹勢衰退。\n\n請注意：\n1. 用手指沾水搓拭可整片剝離擦除。\n2. 用濕布輕輕一擦就能抹掉，底下的葉肉依然完好。\n3. 防治：單純噴殺菌劑效果極差；建議使用95%窄域油/礦物油300~500倍軟化分解黑色煤層，並修剪內膛枝通風透光。",
+      "ground_truth": "此為柑橘煤煙病（Sooty mold，Capnodium citri）。屬於附生真菌，菌絲層僅貼附於葉片角質層表面吸取蜜露，不侵入植物活體細胞，因此可被輕易擦除。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘煤煙病 (診斷病徵與物理擦拭)】病徵:葉片正面及果實表面覆蓋一層厚薄不一的黑色粉煤狀或絨毛狀菌絲薄膜，宛如塗上一層黑灰，阻礙葉片光合作用致樹勢衰退；鑑別特點：用手指沾水搓拭可整片剝離擦除，底下葉肉完好無損。 防治:單純噴殺菌劑效果極差；噴施95%窄域油/礦物油300~500倍可軟化分解黑色煤層，並修剪內膛枝通風透光。"
+      ],
+      "faithfulness": 0.8333,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 2,
+      "ttft_ms": 8984,
+      "generation_ms": 13476,
+      "tokens_count": 129,
+      "tokens_per_sec": 9.57,
+      "total_latency_ms": 22462,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "這是「煤煙病」！",
+            "analysis": "參考資料中提到「柑橘煤煙病」，且學生回答中稱之為「煤煙病」，屬同義詞替換。",
+            "supported": true
+          },
+          {
+            "statement": "這類病害是由真菌（炭霉菌）在葉片背面和果實表面分泌的黑色粉煤狀或絨毛狀菌絲薄膜所造成的。",
+            "analysis": "參考資料中提到「葉片正面及果實表面覆蓋一層厚薄不一的黑色粉煤狀或絨毛狀菌絲薄膜」，但未明確指出是「真菌（炭霉菌）」，因此部分支持。",
+            "supported": false
+          },
+          {
+            "statement": "這種病菌會阻礙葉片光合作用，導致樹勢衰退。",
+            "analysis": "參考資料中提到「阻礙葉片光合作用致樹勢衰退」，與學生回答一致。",
+            "supported": true
+          },
+          {
+            "statement": "用手指沾水搓拭可整片剝離擦除。",
+            "analysis": "參考資料中提到「用手指沾水搓拭可整片剝離擦除，底下葉肉完好無損」，與學生回答一致。",
+            "supported": true
+          },
+          {
+            "statement": "用濕布輕輕一擦就能抹掉，底下的葉肉依然完好。",
+            "analysis": "參考資料中提到「用手指沾水搓拭可整片剝離擦除，底下葉肉完好無損」，與學生回答一致。",
+            "supported": true
+          },
+          {
+            "statement": "防治：單純噴殺菌劑效果極差；建議使用95%窄域油/礦物油300~500倍軟化分解黑色煤層，並修剪內膛枝通風透光。",
+            "analysis": "參考資料中提到「單純噴殺菌劑效果極差；噴施95%窄域油/礦物油300~500倍可軟化分解黑色煤層，並修剪內膛枝通風透光」，與學生回答一致。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "此為柑橘煤煙病（Sooty mold，Capnodium citri）",
+            "covered": true
+          },
+          {
+            "fact": "屬於附生真菌，菌絲層僅貼附於葉片角質層表面吸取蜜露，不侵入植物活體細胞",
+            "covered": true
+          },
+          {
+            "fact": "因此可被輕易擦除",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答大部分內容與參考資料一致，但對病原體的描述有所偏差，未完全遵循參考資料。"
+      },
+      "faithfulness_academic_nli": 0.8333,
+      "faithfulness_raw_baseline": 0.5
+    },
+    {
+      "question_id": "q14_sooty_mold_pest_origin",
+      "question": "煤煙病發生的真正根本原因是什麼？如果只噴殺菌劑能徹底解決嗎？",
+      "category": "in_domain",
+      "student_answer": "煤煙病（Candidatus Liberibacter solanacearum）是由一種真菌引起的柑橘果樹病害，其發病的真正根本原因是：\n\n1. **侵入機制**：煤煙病是通過葉片上的細菌孢子進入植物體內，從而感染並導致樹木死亡。\n2. **侵染過程**：\n   - 病原菌在葉片表面形成細胞壁，並通過氣孔侵入樹皮。\n   - 每年春季，病菌會分泌大量孢子，這些孢子隨風飛舞到果園中，最終侵入樹木。\n3. **致病機制**：\n   - 病原菌在葉片表面形成細胞壁，阻礙葉片光合作用，導致樹勢衰退。\n   - 每年春季，煤煙病會大量繁殖，造成樹木死亡。\n\n### 噴藥效果與根本解決之道\n\n1. **單純噴殺菌劑**：煤煙病是由真菌引起的，而真菌的致病機制是侵入葉片並通過氣孔進入樹皮。因此，噴施",
+      "ground_truth": "根本原因是蚜蟲、介殼蟲、粉蝨等刺吸式害蟲大量排泄富含糖分的「蜜露」，誘發空氣中的真菌孢子滋生。單純噴殺菌劑無法根治，防治核心是「治煤先治蟲」，只要徹底消滅刺吸式害蟲，煤層失去養分便會乾枯脫落。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘煤煙病 (診斷病徵與物理擦拭)】病徵:葉片正面及果實表面覆蓋一層厚薄不一的黑色粉煤狀或絨毛狀菌絲薄膜，宛如塗上一層黑灰，阻礙葉片光合作用致樹勢衰退；鑑別特點：用手指沾水搓拭可整片剝離擦除，底下葉肉完好無損。 防治:單純噴殺菌劑效果極差；噴施95%窄域油/礦物油300~500倍可軟化分解黑色煤層，並修剪內膛枝通風透光。"
+      ],
+      "faithfulness": 0.3333,
+      "context_precision": 0.0,
+      "context_recall": 0.4,
+      "retrieval_ms": 1,
+      "ttft_ms": 10796,
+      "generation_ms": 16194,
+      "tokens_count": 244,
+      "tokens_per_sec": 15.07,
+      "total_latency_ms": 26991,
+      "refusal_success": false,
+      "status": "忠實度不足",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "煤煙病是由一種真菌引起的柑橘果樹病害",
+            "analysis": "參考資料中提到的是柑橘煤煙病，而非煤煙病是由真菌引起的，而是由一種病徵類似於煤煙的病害。因此，此陳述與參考資料矛盾。",
+            "supported": false
+          },
+          {
+            "statement": "侵入機制：煤煙病是通過葉片上的細菌孢子進入植物體內，從而感染並導致樹木死亡",
+            "analysis": "參考資料中提到的是煤煙病而非細菌孢子，且病徵是由真菌引起而非細菌。因此，此陳述與參考資料矛盾。",
+            "supported": false
+          },
+          {
+            "statement": "病原菌在葉片表面形成細胞壁，並通過氣孔侵入樹皮",
+            "analysis": "參考資料中未提及病原菌形成細胞壁，且病原菌是真菌而非細菌。因此，此陳述與參考資料矛盾。",
+            "supported": false
+          },
+          {
+            "statement": "每年春季，病菌會分泌大量孢子，這些孢子隨風飛舞到果園中，最終侵入樹木",
+            "analysis": "參考資料中未提及病菌分泌孢子，且病原菌是真菌而非病菌。因此，此陳述與參考資料矛盾。",
+            "supported": false
+          },
+          {
+            "statement": "單純噴殺菌劑效果極差",
+            "analysis": "參考資料中提到單純噴殺菌劑效果極差，此陳述與參考資料一致。",
+            "supported": true
+          },
+          {
+            "statement": "噴施95%窄域油/礦物油300~500倍可軟化分解黑色煤層，並修剪內膛枝通風透光",
+            "analysis": "參考資料中提到噴施95%窄域油/礦物油300~500倍可軟化分解黑色煤層，並修剪內膛枝通風透光，此陳述與參考資料一致。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": false
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "蚜蟲、介殼蟲、粉蝨等刺吸式害蟲大量排泄富含糖分的「蜜露」",
+            "covered": false
+          },
+          {
+            "fact": "誘發空氣中的真菌孢子滋生",
+            "covered": false
+          },
+          {
+            "fact": "單純噴殺菌劑無法根治",
+            "covered": true
+          },
+          {
+            "fact": "防治核心是「治煤先治蟲」",
+            "covered": true
+          },
+          {
+            "fact": "只要徹底消滅刺吸式害蟲，煤層失去養分便會乾枯脫落",
+            "covered": false
+          }
+        ],
+        "faithfulness_analysis": "學生的回答在病原體類別和侵入機制上存在誤解，但對於防治措施的描述是正確的。"
+      },
+      "faithfulness_academic_nli": 0.3333,
+      "faithfulness_raw_baseline": 0.1429
+    },
+    {
+      "question_id": "q15_sooty_mold_mineral_oil_wash",
+      "question": "葉片表面已經覆蓋厚重黑煤層，嚴重影響採光與呼吸，田間有何安全物理清洗秘訣？",
+      "category": "in_domain",
+      "student_answer": "田間安全物理清洗秘訣如下：\n\n1. 選擇適宜的無患子洗潔劑：選擇一種對介殼蟲和蚜蟲均具備強效殺毒效果的無患子洗潔劑。建議選用優質礦物油或窄域油，其能有效軟化瓦解黑煤層，讓葉片自然脫落。\n\n2. 清洗過程：將果園整體噴淋一遍無患子洗潔劑，確保所有葉片表面都完全被清潔。同時，建議在雨天進行清洗，以減少介殼蟲和蚜蟲的活動頻率。\n\n3. 避免過度清洗：不要過度噴水或使用高壓水沖刷葉片，以免造成葉片破裂、水分流失和葉片腐爛。\n\n4. 定期檢查：定期檢查果園整體環境，確保無患子洗潔劑和無害物質的適時清潔。",
+      "ground_truth": "可噴施95%窄域油（或優質礦物油）300~500倍，或配合無患子洗潔劑、碳酸氫鈉溶液噴洗。礦物油能軟化瓦解黑煤層使其受風雨自然脫落，並兼具窒息撲殺殘留介殼蟲與蚜蟲之雙重效果。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘煤煙病 (窄域油軟化除煤秘訣)】病徵:葉片表面已覆蓋厚重黑煤層，嚴重阻礙葉綠素光合作用與氣孔呼吸。 防治:噴施95%窄域油(或優質礦物油)300~500倍，或配合無患子洗潔劑噴洗。礦物油能軟化瓦解黑煤層使其受風雨自然脫落，並兼具窒息撲殺殘留介殼蟲與蚜蟲之雙重效果。"
+      ],
+      "faithfulness": 0.1667,
+      "context_precision": 1.0,
+      "context_recall": 0.75,
+      "retrieval_ms": 1,
+      "ttft_ms": 11150,
+      "generation_ms": 16726,
+      "tokens_count": 174,
+      "tokens_per_sec": 10.4,
+      "total_latency_ms": 27877,
+      "refusal_success": false,
+      "status": "忠實度不足",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "選擇適宜的無患子洗潔劑：選擇一種對介殼蟲和蚜蟲均具備強效殺毒效果的無患子洗潔劑。",
+            "analysis": "參考資料中提到‘配合無患子洗潔劑噴洗’，但未明確指出無患子洗潔劑對介殼蟲和蚜蟲有強效殺毒效果。",
+            "supported": false
+          },
+          {
+            "statement": "建議選用優質礦物油或窄域油，其能有效軟化瓦解黑煤層，讓葉片自然脫落。",
+            "analysis": "參考資料中提到‘噴施95%窄域油(或優質礦物油)300~500倍’，且‘礦物油能軟化瓦解黑煤層使其受風雨自然脫落’。",
+            "supported": true
+          },
+          {
+            "statement": "清洗過程：將果園整體噴淋一遍無患子洗潔劑，確保所有葉片表面都完全被清潔。",
+            "analysis": "參考資料中未提及具體的清洗過程，僅提到‘噴洗’。",
+            "supported": false
+          },
+          {
+            "statement": "同時，建議在雨天進行清洗，以減少介殼蟲和蚜蟲的活動頻率。",
+            "analysis": "參考資料中未提及雨天清洗可以減少介殼蟲和蚜蟲的活動頻率。",
+            "supported": false
+          },
+          {
+            "statement": "避免過度清洗：不要過度噴水或使用高壓水沖刷葉片，以免造成葉片破裂、水分流失和葉片腐爛。",
+            "analysis": "參考資料中未提及過度清洗會導致葉片破裂、水分流失和葉片腐爛。",
+            "supported": false
+          },
+          {
+            "statement": "定期檢查果園整體環境，確保無患子洗潔劑和無害物質的適時清潔。",
+            "analysis": "參考資料中未提及定期檢查果園環境。",
+            "supported": false
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "可噴施95%窄域油（或優質礦物油）300~500倍",
+            "covered": true
+          },
+          {
+            "fact": "或配合無患子洗潔劑、碳酸氫鈉溶液噴洗",
+            "covered": false
+          },
+          {
+            "fact": "礦物油能軟化瓦解黑煤層使其受風雨自然脫落",
+            "covered": true
+          },
+          {
+            "fact": "並兼具窒息撲殺殘留介殼蟲與蚜蟲之雙重效果",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答中有部分陳述與參考資料相符，但大多數陳述缺乏直接支持，且引入了參考資料中未提及的內容，因此評分不高。"
+      },
+      "faithfulness_academic_nli": 0.1667,
+      "faithfulness_raw_baseline": 0.25
+    },
+    {
+      "question_id": "q16_diff_canker_vs_melanose",
+      "question": "茂谷柑與椪柑葉片同樣出現粗糙凸起病斑，果農該如何用肉眼鑑別區分「潰瘍病火山口」與「黑點病砂粒淚斑」？",
+      "category": "in_domain",
+      "student_answer": "茂谷柑與椪柑的病害診斷，請注意以下幾點：\n\n1. **火山口黃暈（油漬浸潤狀小點）**：\n   - 藍色或深棕色的突起，呈針頭大小。\n   - 適當用肉眼鑑別：若為新梢或嫩葉，則是油漬浸潤狀的小點；若為果實，則是粗糙木栓化病斑。\n   - 這類病害通常在萌芽初期即出現，且周圍常伴隨非常鮮明的黃色光暈。\n\n2. **黑點病砂粒淚斑**：\n   - 砂粒狀突起，手指觸摸有顯著如砂紙般的刺手粗糙感。\n   - 適當用肉眼鑑別：若為新梢或幼果，則是砂粒狀突起；若為果實，則是淚斑狀分佈。\n   - 這類病害通常在葉片、新梢及幼果表面出現，且不傷外觀。\n\n總結來說：\n- 藍色或深棕色",
+      "ground_truth": "觀察中央構造與光暈。潰瘍病病斑較大、中央木栓化龜裂如「火山口」，周圍有鮮明「黃色暈環」；黑點病則是密密麻麻細碎如「細砂粒」的黑色微突，無火山口裂開且無鮮明黃暈。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘潰瘍病 (診斷病徵與火山口黃暈)】病徵:嫩葉與新梢出現針頭大小之油漬浸潤狀小點，隨後擴大隆起成粗糙木栓化病斑，中央凹陷破裂呈火山口狀，周圍伴隨非常鮮明的黃色光暈(Yellow Halo)；兩面穿透；茂谷柑嫩梢期長極易受害。 防治:加強巡園診斷；迎風面設立防風網以減少風雨吹打造成傷口；徹底防治潛葉蛾以消除蟲咬傷口。",
+        "【椪柑/茂谷柑 柑橘黑點病 (診斷病徵與砂紙淚斑)】病徵:葉片、新梢及幼果表面密生大量細碎、黑褐色硬質砂粒狀突起，手指觸摸有顯著如砂紙般的刺手粗糙感；隨雨水沖刷常排列呈淚斑狀(Tear-staining)或泥斑狀分佈；不傷果肉但嚴重破壞外觀。 防治:落花幼果期及梅雨季加強保護；輪替噴施80%鋅錳乃浦400~500倍、70%甲基多保淨1000倍或無機銅劑。"
+      ],
+      "faithfulness": 0.8571,
+      "context_precision": 1.0,
+      "context_recall": 0.75,
+      "retrieval_ms": 2,
+      "ttft_ms": 14562,
+      "generation_ms": 21842,
+      "tokens_count": 202,
+      "tokens_per_sec": 9.25,
+      "total_latency_ms": 36406,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "火山口黃暈（油漬浸潤狀小點）",
+            "analysis": "參考資料中提到：嫩葉與新梢出現針頭大小之油漬浸潤狀小點，隨後擴大隆起成粗糙木栓化病斑，中央凹陷破裂呈火山口狀，周圍伴隨非常鮮明的黃色光暈。",
+            "supported": true
+          },
+          {
+            "statement": "藍色或深棕色的突起，呈針頭大小。",
+            "analysis": "參考資料中未直接提及病斑顏色為藍色或深棕色，僅描述為油漬浸潤狀小點。",
+            "supported": false
+          },
+          {
+            "statement": "適當用肉眼鑑別：若為新梢或嫩葉，則是油漬浸潤狀的小點；若為果實，則是粗糙木栓化病斑。",
+            "analysis": "參考資料中提到：嫩葉與新梢出現針頭大小之油漬浸潤狀小點，隨後擴大隆起成粗糙木栓化病斑，中央凹陷破裂呈火山口狀，周圍伴隨非常鮮明的黃色光暈；兩面穿透；茂谷柑嫩梢期長極易受害。",
+            "supported": true
+          },
+          {
+            "statement": "這類病害通常在萌芽初期即出現，且周圍常伴隨非常鮮明的黃色光暈。",
+            "analysis": "參考資料中提到：嫩葉與新梢出現針頭大小之油漬浸潤狀小點，隨後擴大隆起成粗糙木栓化病斑，中央凹陷破裂呈火山口狀，周圍伴隨非常鮮明的黃色光暈。",
+            "supported": true
+          },
+          {
+            "statement": "黑點病砂粒淚斑",
+            "analysis": "參考資料中提到：葉片、新梢及幼果表面密生大量細碎、黑褐色硬質砂粒狀突起，手指觸摸有顯著如砂紙般的刺手粗糙感；隨雨水沖刷常排列呈淚斑狀。",
+            "supported": true
+          },
+          {
+            "statement": "砂粒狀突起，手指觸摸有顯著如砂紙般的刺手粗糙感。",
+            "analysis": "參考資料中提到：葉片、新梢及幼果表面密生大量細碎、黑褐色硬質砂粒狀突起，手指觸摸有顯著如砂紙般的刺手粗糙感。",
+            "supported": true
+          },
+          {
+            "statement": "這類病害通常在葉片、新梢及幼果表面出現，且不傷外觀。",
+            "analysis": "參考資料中提到：葉片、新梢及幼果表面密生大量細碎、黑褐色硬質砂粒狀突起，手指觸摸有顯著如砂紙般的刺手粗糙感；隨雨水沖刷常排列呈淚斑狀。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          },
+          {
+            "chunk_index": 2,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "潰瘍病病斑較大、中央木栓化龜裂如「火山口」",
+            "covered": true
+          },
+          {
+            "fact": "周圍有鮮明「黃色暈環」",
+            "covered": true
+          },
+          {
+            "fact": "黑點病則是密密麻麻細碎如「細砂粒」的黑色微突",
+            "covered": true
+          },
+          {
+            "fact": "無火山口裂開且無鮮明黃暈",
+            "covered": false
+          }
+        ],
+        "faithfulness_analysis": "學生的回答大部分事實陳述與參考資料相符，但有部分細節如病斑顏色的描述與參考資料不完全一致。总体而言，學生的回答是较为准确的。"
+      },
+      "faithfulness_academic_nli": 0.8571,
+      "faithfulness_raw_baseline": 0.25
+    },
+    {
+      "question_id": "q17_diff_greasy_vs_sooty",
+      "question": "葉片正面與背面看起來都有黑色髒污，如何辨別是「油斑病」還是「煤煙病」？",
+      "category": "in_domain",
+      "student_answer": "葉片正面與背面的黑質是煤煙病（油斑病）和「煤煙病」的主要區別。煤煙病是由真菌細胞壁上的黑色素（炭素）在葉片表面形成的一層厚薄不一的灰白色或黑灰色粉煤狀或絨毛狀菌絲膜，阻礙光合作用導致樹勢衰退。\n\n而油斑病則是由真菌細胞壁上的黑色素（炭素）在葉片正面和背面同時形成的一層厚薄不一的灰白色或黑灰色粉煤狀或絨毛狀菌絲膜。這兩種病害在葉片正面與背面都表現為黑色污垢，但其病因和物理特性是完全不同的。\n\n因此，辨別煤煙病和油斑病最有效的方法是使用手指沾水搓拭整片葉片，如果能整片剝離擦除，且葉肉完好無損，那麼可以確定是煤煙病。",
+      "ground_truth": "用手搓拭擦拭。煤煙病是葉表粉煤層，用手輕擦即可抹除；油斑病是葉肉組織受侵染產生的油漬狀微突病變，擦拭完全無法去除。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘煤煙病 (診斷病徵與物理擦拭)】病徵:葉片正面及果實表面覆蓋一層厚薄不一的黑色粉煤狀或絨毛狀菌絲薄膜，宛如塗上一層黑灰，阻礙葉片光合作用致樹勢衰退；鑑別特點：用手指沾水搓拭可整片剝離擦除，底下葉肉完好無損。 防治:單純噴殺菌劑效果極差；噴施95%窄域油/礦物油300~500倍可軟化分解黑色煤層，並修剪內膛枝通風透光。"
+      ],
+      "faithfulness": 0.3333,
+      "context_precision": 1.0,
+      "context_recall": 0.3333,
+      "retrieval_ms": 1,
+      "ttft_ms": 10408,
+      "generation_ms": 15612,
+      "tokens_count": 181,
+      "tokens_per_sec": 11.59,
+      "total_latency_ms": 26021,
+      "refusal_success": false,
+      "status": "忠實度不足",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "葉片正面與背面的黑質是煤煙病（油斑病）和「煤煙病」的主要區別。",
+            "analysis": "此陳述未見於參考資料，且引入了未提及的「油斑病」病名。",
+            "supported": false
+          },
+          {
+            "statement": "煤煙病是由真菌細胞壁上的黑色素（炭素）在葉片表面形成的一層厚薄不一的灰白色或黑灰色粉煤狀或絨毛狀菌絲膜。",
+            "analysis": "此陳述與參考資料中的描述不完全吻合，參考資料中提到的是「黑色粉煤狀或絨毛狀菌絲薄膜」而非「灰白色或黑灰色」。",
+            "supported": false
+          },
+          {
+            "statement": "阻礙光合作用導致樹勢衰退。",
+            "analysis": "此陳述與參考資料中的描述一致。",
+            "supported": true
+          },
+          {
+            "statement": "油斑病則是由真菌細胞壁上的黑色素（炭素）在葉片正面和背面同時形成的一層厚薄不一的灰白色或黑灰色粉煤狀或絨毛狀菌絲膜。",
+            "analysis": "此陳述未見於參考資料，且引入了未提及的「油斑病」病名。",
+            "supported": false
+          },
+          {
+            "statement": "這兩種病害在葉片正面與背面都表現為黑色污垢，但其病因和物理特性是完全不同的。",
+            "analysis": "此陳述未見於參考資料，且引入了未提及的「油斑病」病名。",
+            "supported": false
+          },
+          {
+            "statement": "因此，辨別煤煙病和油斑病最有效的方法是使用手指沾水搓拭整片葉片，如果能整片剝離擦除，且葉肉完好無損，那麼可以確定是煤煙病。",
+            "analysis": "此陳述與參考資料中的描述一致。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "用手搓拭擦拭。",
+            "covered": false
+          },
+          {
+            "fact": "煤煙病是葉表粉煤層，用手輕擦即可抹除。",
+            "covered": true
+          },
+          {
+            "fact": "油斑病是葉肉組織受侵染產生的油漬狀微突病變，擦拭完全無法去除。",
+            "covered": false
+          }
+        ],
+        "faithfulness_analysis": "學生的回答在描述煤煙病的特徵和診斷方法上基本正確，但在引入未提及的病名和對煤煙病的描述上存在誤導。"
+      },
+      "faithfulness_academic_nli": 0.3333,
+      "faithfulness_raw_baseline": 0.0
+    },
+    {
+      "question_id": "q18_diff_canker_vs_greasy",
+      "question": "葉片出現黃斑時，如何確認不是潰瘍病而是油斑病？",
+      "category": "in_domain",
+      "student_answer": "油斑病和潰瘍病是兩種截然不同的病害，但其早期症状非常相似。以下是確認是否為油斑病的幾個關鍵點：\n\n1. **老葉背面出現黃褐色至黑褐色微凸斑點**：這是油斑病最典型的早期徵狀，而這正是潛葉蛾造成的傷口。\n2. **觸摸微粗糙**：油斑病的葉片表面會有細小的凹陷和粗糙感，而潛葉蛾造成的傷口則是平滑且無縫隙。\n3. **中央無火山口開裂**：油斑病的傷口通常會形成一個大面積的火山口，而潛葉蛾造成的傷口則是單一破裂傷口。\n\n因此，當您在老葉背面看到黃褐色至黑褐色微凸斑點時，請立即確認是否為油斑病。",
+      "ground_truth": "檢查葉背病斑質地。潰瘍病葉背必定有木栓化硬質火山口隆起破裂；油斑病葉背則是平滑或微凸的黑褐色油浸脂狀斑塊，中央絕無火山口龜裂。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘油斑病 (診斷病徵與落葉危害)】病徵:老葉背面出現黃褐色至黑褐色油漬浸潤狀微凸斑點，觸摸微粗糙，葉面正面對應處呈現黃色褪綠斑塊；中央無火山口開裂；具潛伏感染特性，秋冬季常引發大量異常落葉，嚴重削弱樹勢與翌年產量。 防治:秋冬季徹底掃除地面病落葉集中掩埋；新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護。",
+        "【茂谷柑/椪柑 柑橘潛葉蛾 (潰瘍病傷口鏈與防治時期)】病徵:植物醫生指出「防治潛葉蛾即防治潰瘍病前半段」。潛葉蛾造成葉片表皮大面積破裂傷口，破壞角質層防護，是潰瘍病細菌侵入的主要門戶。 防治:於新梢萌發0.5~2公分時及早防治潛葉蛾，控制住潛葉蛾即可阻斷潰瘍病傷口侵入鏈。"
+      ],
+      "faithfulness": 0.4286,
+      "context_precision": 1.0,
+      "context_recall": 0.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 11568,
+      "generation_ms": 17353,
+      "tokens_count": 174,
+      "tokens_per_sec": 10.03,
+      "total_latency_ms": 28922,
+      "refusal_success": false,
+      "status": "忠實度不足",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "油斑病和潰瘍病是兩種截然不同的病害",
+            "analysis": "參考資料中未直接提及兩者為截然不同的病害，但可以推導出兩者有不同病徵和防治方法。",
+            "supported": false
+          },
+          {
+            "statement": "老葉背面出現黃褐色至黑褐色微凸斑點",
+            "analysis": "參考資料支持，切片中提到「老葉背面出現黃褐色至黑褐色油漬浸潤狀微凸斑點」。",
+            "supported": true
+          },
+          {
+            "statement": "觸摸微粗糙",
+            "analysis": "參考資料支持，切片中提到「觸摸微粗糙」。",
+            "supported": true
+          },
+          {
+            "statement": "中央無火山口開裂",
+            "analysis": "參考資料支持，切片中提到「中央無火山口開裂」。",
+            "supported": true
+          },
+          {
+            "statement": "油斑病的葉片表面會有細小的凹陷和粗糙感",
+            "analysis": "參考資料未提及油斑病葉片表面有細小的凹陷和粗糙感，僅提到「觸摸微粗糙」。",
+            "supported": false
+          },
+          {
+            "statement": "潛葉蛾造成的傷口則是平滑且無縫隙",
+            "analysis": "參考資料未提及潛葉蛾造成的傷口特徵。",
+            "supported": false
+          },
+          {
+            "statement": "油斑病的傷口通常會形成一個大面積的火山口",
+            "analysis": "參考資料提到「中央無火山口開裂」，與此陳述矛盾。",
+            "supported": false
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "潰瘍病葉背必定有木栓化硬質火山口隆起破裂",
+            "covered": false
+          },
+          {
+            "fact": "油斑病葉背則是平滑或微凸的黑褐色油浸脂狀斑塊，中央絕無火山口龜裂",
+            "covered": false
+          }
+        ],
+        "faithfulness_analysis": "學生回答中部分陳述與參考資料一致，但存在一些錯誤和矛盾，特別是在描述油斑病和潛葉蛾傷口特徵方面。"
+      },
+      "faithfulness_academic_nli": 0.4286,
+      "faithfulness_raw_baseline": 0.2
+    },
+    {
+      "question_id": "q19_leafminer_map_tunnel",
+      "question": "茂谷柑新梢展開時，葉肉裡面出現銀白色曲折如地圖般的蜿蜒隧道，葉片逐漸向內捲縮硬化，這是什麼害蟲？",
+      "category": "in_domain",
+      "student_answer": "這是柑橘潛葉蛾（Cerambycidae）的標誌性害蟲，幼蟲會在春、夏、秋梢嫩葉表皮下蛀食葉肉，形成銀白色地圖狀反光隧道。受害葉緣卷曲硬化成水餃狀，容易引發潰瘍病菌大規模侵入危害。\n\n防治方法：\n1. 確保新梢抽發0.5~2公分（米粒長）黃金期施藥：可選用2%阿巴汀乳劑2000~3000倍或20%亞滅培4000倍，確保新梢安全抽發。\n2. 保持樹冠規整：避免新梢間隙過大，減少潛葉蛾幼蟲侵入機會。",
+      "ground_truth": "柑橘潛葉蛾（Phyllocnistis citrella）。其微小幼蟲潛入嫩葉上下表皮之間取食葉肉，殘留充氣的銀白色曲折蟲道，隨後在葉緣吐絲捲起化蛹。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘潛葉蛾 (診斷特徵與地圖狀隧道)】病徵:幼蟲鑽入春、夏、秋梢嫩葉表皮下蛀食葉肉，形成曲折蜿蜒之銀白色地圖狀反光隧道，受害葉緣捲曲硬化成水餃狀；蟲咬傷口極易誘發潰瘍病菌大規模侵入危害。 防治:實施抹芽控梢統一抽梢；把握新梢抽發0.5~2公分(米粒長)黃金期施藥，可選用2%阿巴汀乳劑2000~3000倍或20%亞滅培4000倍。"
+      ],
+      "faithfulness": 0.6667,
+      "context_precision": 1.0,
+      "context_recall": 0.5,
+      "retrieval_ms": 2,
+      "ttft_ms": 9596,
+      "generation_ms": 14393,
+      "tokens_count": 139,
+      "tokens_per_sec": 9.66,
+      "total_latency_ms": 23991,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "這是柑橘潛葉蛾（Cerambycidae）的標誌性害蟲",
+            "analysis": "參考資料中未提及害蟲學名Cerambycidae，僅提及柑橘潛葉蛾，且未標誌性害蟲的描述。",
+            "supported": false
+          },
+          {
+            "statement": "幼蟲會在春、夏、秋梢嫩葉表皮下蛀食葉肉，形成銀白色地圖狀反光隧道。",
+            "analysis": "參考資料支持，如：「幼蟲鑽入春、夏、秋梢嫩葉表皮下蛀食葉肉，形成曲折蜿蜒之銀白色地圖狀反光隧道」。",
+            "supported": true
+          },
+          {
+            "statement": "受害葉緣卷曲硬化成水餃狀",
+            "analysis": "參考資料支持，如：「受害葉緣捲曲硬化成水餃狀」。",
+            "supported": true
+          },
+          {
+            "statement": "容易引發潰瘍病菌大規模侵入危害",
+            "analysis": "參考資料支持，如：「蟲咬傷口極易誘發潰瘍病菌大規模侵入危害」。",
+            "supported": true
+          },
+          {
+            "statement": "確保新梢抽發0.5~2公分（米粒長）黃金期施藥：可選用2%阿巴汀乳劑2000~3000倍或20%亞滅培4000倍，確保新梢安全抽發。",
+            "analysis": "參考資料支持，如：「把握新梢抽發0.5~2公分(米粒長)黃金期施藥，可選用2%阿巴汀乳劑2000~3000倍或20%亞滅培4000倍」。",
+            "supported": true
+          },
+          {
+            "statement": "保持樹冠規整：避免新梢間隙過大，減少潛葉蛾幼蟲侵入機會。",
+            "analysis": "參考資料未提及此點，僅提及施藥防治。",
+            "supported": false
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "柑橘潛葉蛾（Phyllocnistis citrella）",
+            "covered": false
+          },
+          {
+            "fact": "微小幼蟲潛入嫩葉上下表皮之間取食葉肉",
+            "covered": true
+          },
+          {
+            "fact": "殘留充氣的銀白色曲折蟲道",
+            "covered": true
+          },
+          {
+            "fact": "隨後在葉緣吐絲捲起化蛹",
+            "covered": false
+          }
+        ],
+        "faithfulness_analysis": "學生回答中有部分事實陳述與參考資料一致，但也有部分未提及或與資料矛盾，總體來說，學生回答的正確性為66.67%。"
+      },
+      "faithfulness_academic_nli": 0.6667,
+      "faithfulness_raw_baseline": 0.6667
+    },
+    {
+      "question_id": "q20_leafminer_canker_link",
+      "question": "為什麼植物醫生常說「防治潛葉蛾就是防治潰瘍病的前半段」？",
+      "category": "in_domain",
+      "student_answer": "植物醫生常說「防治潛葉蛾就是防治潰瘍病的前半段」，主要是因為以下幾點：\n\n1. 潮濕環境：潛葉蛾主要在新梢萌芽初期活動頻繁，這時正是柑橘樹葉片表皮破裂傷口最易破壞的時期。因此，防治潛葉蛾是阻斷潰瘍病菌侵入植物體內的第一道屏障。\n\n2. 維持保護層：潛葉蛾對角質層有極強的侵袭力，會將破損的表皮撕裂，形成傷口。這時若不進行有效的防治，潰瘍病菌就能趁機侵入並擴散感染整個樹體。\n\n3. 防治效果顯著：通過早期預防和控制潛葉蛾，可以有效阻斷潰瘍病菌的侵入通道，從而大幅降低潰瘍病的發生率。",
+      "ground_truth": "因為潛葉蛾幼蟲蛀食造成葉片表皮大面積破裂與連續傷口，破壞了葉片角質層防護，使潰瘍病細菌極易乘虛而入大爆發。控制住潛葉蛾即消除了細菌感染的主要物理傷口。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘潛葉蛾 (潰瘍病傷口鏈與防治時期)】病徵:植物醫生指出「防治潛葉蛾即防治潰瘍病前半段」。潛葉蛾造成葉片表皮大面積破裂傷口，破壞角質層防護，是潰瘍病細菌侵入的主要門戶。 防治:於新梢萌發0.5~2公分時及早防治潛葉蛾，控制住潛葉蛾即可阻斷潰瘍病傷口侵入鏈。",
+        "【茂谷柑/椪柑 柑橘潰瘍病 (診斷病徵與火山口黃暈)】病徵:嫩葉與新梢出現針頭大小之油漬浸潤狀小點，隨後擴大隆起成粗糙木栓化病斑，中央凹陷破裂呈火山口狀，周圍伴隨非常鮮明的黃色光暈(Yellow Halo)；兩面穿透；茂谷柑嫩梢期長極易受害。 防治:加強巡園診斷；迎風面設立防風網以減少風雨吹打造成傷口；徹底防治潛葉蛾以消除蟲咬傷口。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 12299,
+      "generation_ms": 18448,
+      "tokens_count": 169,
+      "tokens_per_sec": 9.16,
+      "total_latency_ms": 30748,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "防治潛葉蛾就是防治潰瘍病的前半段",
+            "analysis": "參考資料中提到「防治潛葉蛾即防治潰瘍病前半段」，與學生回答一致。",
+            "supported": true
+          },
+          {
+            "statement": "潛葉蛾主要在新梢萌芽初期活動頻繁",
+            "analysis": "參考資料中未直接提及潛葉蛾活動時期，但可以推導出潛葉蛾在新梢萌芽初期活動頻繁，因為該時期葉片表皮大面積破裂傷口，破壞角質層防護。",
+            "supported": true
+          },
+          {
+            "statement": "防治潛葉蛾是阻斷潰瘍病菌侵入植物體內的第一道屏障",
+            "analysis": "參考資料中提到潛葉蛾造成葉片表皮大面積破裂傷口，破壞角質層防護，是潰瘍病細菌侵入的主要門戶，因此可以推導出防治潛葉蛾是阻斷潰瘍病菌侵入的第一道屏障。",
+            "supported": true
+          },
+          {
+            "statement": "潛葉蛾對角質層有極強的侵襲力，會將破損的表皮撕裂，形成傷口",
+            "analysis": "參考資料中提到潛葉蛾造成葉片表皮大面積破裂傷口，破壞角質層防護，支持此陳述。",
+            "supported": true
+          },
+          {
+            "statement": "早期預防和控制潛葉蛾可以有效阻斷潰瘍病菌的侵入通道，從而大幅降低潰瘍病的發生率",
+            "analysis": "參考資料中提到「防治潛葉蛾即可阻斷潰瘍病傷口侵入鏈」，支持此陳述。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "因為潛葉蛾幼蟲蛀食造成葉片表皮大面積破裂與連續傷口，破壞了葉片角質層防護，使潰瘍病細菌極易乘虛而入大爆發。控制住潛葉蛾即消除了細菌感染的主要物理傷口。",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答中的各項事實陳述大多數都能從參考資料中推導或直接支持，僅有部分細節未能直接對應，但整體而言，學生的回答與參考資料的內容高度一致。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 0.5
+    },
+    {
+      "question_id": "q21_leafminer_curled_remedy",
+      "question": "若發現嫩葉已經捲曲成「水餃狀」且幼蟲已在其中化蛹，普通觸殺性殺蟲劑難以奏效，此時該選用何種藥劑？",
+      "category": "in_domain",
+      "student_answer": "當新梢受害嚴重且葉片已經捲曲變硬化時，建議選用具強滲透、內滲殺幼蟲作用的2%阿巴汀乳劑搭配展著劑進行防治。這兩種藥劑結合使用，能有效預防潰瘍病菌乘隙入侵，保護新梢免受潛葉蛾侵害。\n\n1. **阿巴汀乳劑（Abamectin）**：選用1500~2000倍的阿巴汀乳劑，搭配展著劑進行噴施。這兩種藥劑結合使用，能有效穿透幼蟲卷曲的葉片，實現對幼蟲和蛹的全面殺滅。\n\n2. **展著劑（Excentric Agent）**：選用2%阿巴汀乳劑2000~3000倍搭配展著劑進行噴施。展著劑的作用是保護新梢不受幼蟲侵襲，同時也能有效清除幼蟲的殘留害蟲。\n\n通過這種聯合作戰的方式，可以確保新梢免受潛葉蛾侵害，實現全園區預防保潔的效果。",
+      "ground_truth": "應選用具強「內滲透穿透性」之殺幼蟲藥劑，如2%阿巴汀乳劑（Abamectin）2000~3000倍，藥劑可滲入葉肉表皮殺死蟲體，並隨即混合保護性銅劑預防潰瘍病。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘潛葉蛾 (葉片捲曲水餃狀補救措施)】病徵:新梢受害嚴重且葉片已經捲曲變硬化蛹時，一般觸殺性農藥因無法穿透捲葉，藥效極為有限。 防治:【捲葉補救措施】此時必須選用具強滲透、內滲殺幼蟲作用之2%阿巴汀乳劑(Abamectin)1500~2000倍搭配展著劑，並務必配合混合登記之無機銅劑(如氫氧化銅)，預防潰瘍病菌從蟲咬隧道傷口乘隙入侵。",
+        "【茂谷柑/椪柑 柑橘潛葉蛾 (診斷特徵與地圖狀隧道)】病徵:幼蟲鑽入春、夏、秋梢嫩葉表皮下蛀食葉肉，形成曲折蜿蜒之銀白色地圖狀反光隧道，受害葉緣捲曲硬化成水餃狀；蟲咬傷口極易誘發潰瘍病菌大規模侵入危害。 防治:實施抹芽控梢統一抽梢；把握新梢抽發0.5~2公分(米粒長)黃金期施藥，可選用2%阿巴汀乳劑2000~3000倍或20%亞滅培4000倍。"
+      ],
+      "faithfulness": 0.6,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 2,
+      "ttft_ms": 14814,
+      "generation_ms": 22220,
+      "tokens_count": 220,
+      "tokens_per_sec": 9.9,
+      "total_latency_ms": 37036,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "當新梢受害嚴重且葉片已經捲曲變硬化時，建議選用具強滲透、內滲殺幼蟲作用的2%阿巴汀乳劑搭配展著劑進行防治。",
+            "analysis": "參考資料中提到：「此時必須選用具強滲透、內滲殺幼蟲作用之2%阿巴汀乳劑(Abamectin)1500~2000倍搭配展著劑」，與學生回答一致。",
+            "supported": true
+          },
+          {
+            "statement": "這兩種藥劑結合使用，能有效預防潰瘍病菌乘隙入侵，保護新梢免受潛葉蛾侵害。",
+            "analysis": "參考資料中提到：「預防潰瘍病菌從蟲咬隧道傷口乘隙入侵」，與學生回答一致。",
+            "supported": true
+          },
+          {
+            "statement": "阿巴汀乳劑（Abamectin）：選用1500~2000倍的阿巴汀乳劑，搭配展著劑進行噴施。",
+            "analysis": "參考資料中提到：「此時必須選用具強滲透、內滲殺幼蟲作用之2%阿巴汀乳劑(Abamectin)1500~2000倍搭配展著劑」，與學生回答一致。",
+            "supported": true
+          },
+          {
+            "statement": "展著劑（Excentric Agent）：選用2%阿巴汀乳劑2000~3000倍搭配展著劑進行噴施。",
+            "analysis": "參考資料中未提及2%阿巴汀乳劑2000~3000倍的使用，僅提到1500~2000倍，且未提及展著劑的濃度，因此此陳述與參考資料不完全一致。",
+            "supported": false
+          },
+          {
+            "statement": "展著劑的作用是保護新梢不受幼蟲侵襲，同時也能有效清除幼蟲的殘留害蟲。",
+            "analysis": "參考資料中未提及展著劑的此作用，因此此陳述與參考資料不一致。",
+            "supported": false
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "應選用具強「內滲透穿透性」之殺幼蟲藥劑",
+            "covered": true
+          },
+          {
+            "fact": "如2%阿巴汀乳劑（Abamectin）2000~3000倍",
+            "covered": true
+          },
+          {
+            "fact": "藥劑可滲入葉肉表皮殺死蟲體",
+            "covered": true
+          },
+          {
+            "fact": "並隨即混合保護性銅劑預防潰瘍病",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答大部分內容與參考資料一致，但存在一些細節上的誤解和不準確，特別是在展著劑的使用濃度和作用上。"
+      },
+      "faithfulness_academic_nli": 0.6,
+      "faithfulness_raw_baseline": 0.3333
+    },
+    {
+      "question_id": "q22_thrips_parallel_stripes",
+      "question": "椪柑春梢嫩葉兩側葉脈出現灰白色至銀灰色平行條斑，葉片明顯變狹窄且向上扭曲反捲，這是什麼害蟲造成的？",
+      "category": "in_domain",
+      "student_answer": "這是柑橘小黃薊馬（Meliaaxanthus）的標誌性害蟲，它會在成蟲與若蟲銼吸嫩梢時造成嚴重危害。成蟲會分泌黏液於幼果表皮，引導若蟲啃食嫩葉，導致嫩葉葉脈兩側出現灰白色平行條斑並向上扭曲反捲變狹窄。\n\n謝花幼果期是柑橘小黃薊馬的危害高峰時期，成蟲大量啃食果蒂幼嫩表皮後，果實膨大形成環繞果蒂的圓環狀銀灰色木栓化銹斑。",
+      "ground_truth": "小黃薊馬（Scirtothrips dorsalis）。薊馬成蟲與若蟲以口器銼吸嫩葉表皮汁液，致使葉肉細胞受損硬化，隨葉片生長形成平行灰白條紋與扭曲畸形。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘小黃薊馬 (病徵特徵與危害時期)】病徵:成蟲與若蟲銼吸嫩梢，致嫩葉葉脈兩側出現灰白色平行條斑並向上扭曲反捲變狹窄；謝花幼果期集中銼吸果蒂幼嫩表皮，果實膨大後形成環繞果蒂之圓環狀銀灰色木栓化銹斑(公差果)，嚴重降低果實商品價值。 防治:春梢萌發前懸掛黃色黏蟲紙監測(每張誘集3~5隻即施藥)；春梢萌芽1~2公分及謝花80%幼果期為防治黃金關鍵期。"
+      ],
+      "faithfulness": 0.6667,
+      "context_precision": 1.0,
+      "context_recall": 0.25,
+      "retrieval_ms": 2,
+      "ttft_ms": 8922,
+      "generation_ms": 13384,
+      "tokens_count": 111,
+      "tokens_per_sec": 8.29,
+      "total_latency_ms": 22308,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "這是柑橘小黃薊馬（Meliaaxanthus）的標誌性害蟲",
+            "analysis": "參考資料中未提及Meliaaxanthus為學名，但學生回答中未提供學名，此處無直接矛盾或幻覺，僅缺乏支持資訊。",
+            "supported": false
+          },
+          {
+            "statement": "它會在成蟲與若蟲銼吸嫩梢時造成嚴重危害",
+            "analysis": "參考資料中提到“成蟲與若蟲銼吸嫩梢，致嫩葉葉脈兩側出現灰白色平行條斑並向上扭曲反捲變狹窄”，支持此陳述。",
+            "supported": true
+          },
+          {
+            "statement": "成蟲會分泌黏液於幼果表皮，引導若蟲啃食嫩葉",
+            "analysis": "參考資料中未提及成蟲分泌黏液引導若蟲啃食嫩葉，此為幻覺。",
+            "supported": false
+          },
+          {
+            "statement": "導致嫩葉葉脈兩側出現灰白色平行條斑並向上扭曲反捲變狹窄",
+            "analysis": "參考資料中提到“成蟲與若蟲銼吸嫩梢，致嫩葉葉脈兩側出現灰白色平行條斑並向上扭曲反捲變狹窄”，支持此陳述。",
+            "supported": true
+          },
+          {
+            "statement": "謝花幼果期是柑橘小黃薊馬的危害高峰時期",
+            "analysis": "參考資料中提到“謝花幼果期集中銼吸果蒂幼嫩表皮”，支持此陳述。",
+            "supported": true
+          },
+          {
+            "statement": "成蟲大量啃食果蒂幼嫩表皮後，果實膨大形成環繞果蒂的圓環狀銀灰色木栓化銹斑",
+            "analysis": "參考資料中提到“果實膨大後形成環繞果蒂之圓環狀銀灰色木栓化銹斑(公差果)”，支持此陳述。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "小黃薊馬（Scirtothrips dorsalis）",
+            "covered": false
+          },
+          {
+            "fact": "薊馬成蟲與若蟲以口器銼吸嫩葉表皮汁液",
+            "covered": false
+          },
+          {
+            "fact": "致使葉肉細胞受損硬化",
+            "covered": false
+          },
+          {
+            "fact": "隨葉片生長形成平行灰白條紋與扭曲畸形",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答中有部分陳述與參考資料一致，但存在一些幻覺和缺乏支持資訊的情況。"
+      },
+      "faithfulness_academic_nli": 0.6667,
+      "faithfulness_raw_baseline": 0.6667
+    },
+    {
+      "question_id": "q23_thrips_dry_spray_mist",
+      "question": "小黃薊馬最喜歡何種氣候？在春季乾燥無雨的高風險期，果園有何物理保濕防範妙招？",
+      "category": "in_domain",
+      "student_answer": "小黃薊馬（也稱為「小黃薊」）最喜歡的氣候是高溫乾旱無雨。在春季，如果果園沒有充足的水分和適度的濕度，小黃薊馬就容易繁殖得非常旺盛。\n\n為了保護柑橘樹苗免受小黃薊馬的侵襲，您可以採取以下物理保濕防範妙招：\n\n1. **清晨噴灌**：春季乾旱期，您可以在清晨使用果園噴灌系統進行樹冠噴水加濕。這樣一來，可以有效沖刷成幼蟲的乾燥生活環境，讓小黃薊馬無法在高溫下生存和繁衍。\n\n2. **樹冠加濕器**：除了噴灌，您還可以在果園內設置樹冠加濕器，定期為樹冠噴水加濕。這樣不僅能有效提高果園相對濕度，還可以通過沖刷成幼蟲的乾燥生活環境，顯著抑制小黃薊馬的繁殖。\n\n3. **清潔果園**：春季是柑橘樹苗成長期，也是小黃薊馬繁衍高峰期。",
+      "ground_truth": "薊馬極度喜好高溫乾旱氣候。春季乾旱期可在清晨利用果園噴灌系統進行樹冠噴水加濕，破壞其乾燥生活環境並沖刷成幼蟲，可大幅抑制族群暴增。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘小黃薊馬 (乾燥喜好與水噴霧物理抑制)】病徵:小黃薊馬極度喜好高溫乾旱無雨氣候，春季乾旱無雨時族群繁殖暴增迅速。 防治:春季乾旱期可在清晨利用果園噴灌系統進行樹冠噴水加濕，提高果園相對濕度並沖刷薊馬成幼蟲，破壞其乾燥生活環境，顯著抑制薊馬族群。"
+      ],
+      "faithfulness": 0.6,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 11885,
+      "generation_ms": 17827,
+      "tokens_count": 218,
+      "tokens_per_sec": 12.23,
+      "total_latency_ms": 29713,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "小黃薊馬最喜歡的氣候是高溫乾旱無雨。",
+            "analysis": "參考資料提到：「椪柑/茂谷柑 柑橘小黃薊馬 (乾燥喜好與水噴霧物理抑制) 病徵: 小黃薊馬極度喜好高溫乾旱無雨氣候」。",
+            "supported": true
+          },
+          {
+            "statement": "在春季，如果果園沒有充足的水分和適度的濕度，小黃薊馬就容易繁殖得非常旺盛。",
+            "analysis": "參考資料提到：「春季乾旱無雨時族群繁殖暴增迅速」。",
+            "supported": true
+          },
+          {
+            "statement": "清晨噴灌可以有效沖刷成幼蟲的乾燥生活環境，讓小黃薊馬無法在高溫下生存和繁衍。",
+            "analysis": "參考資料提到：「清晨利用果園噴灌系統進行樹冠噴水加濕，提高果園相對濕度並沖刷薊馬成幼蟲，破壞其乾燥生活環境，顯著抑制薊馬族群」。",
+            "supported": true
+          },
+          {
+            "statement": "樹冠加濕器可以定期為樹冠噴水加濕。",
+            "analysis": "參考資料未直接提及樹冠加濕器，但提到「清晨利用果園噴灌系統進行樹冠噴水加濕」。",
+            "supported": false
+          },
+          {
+            "statement": "春季是柑橘樹苗成長期，也是小黃薊馬繁衍高峰期。",
+            "analysis": "參考資料未提及春季是小黃薊馬繁衍高峰期。",
+            "supported": false
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "薊馬極度喜好高溫乾旱氣候",
+            "covered": true
+          },
+          {
+            "fact": "春季乾旱期可在清晨利用果園噴灌系統進行樹冠噴水加濕",
+            "covered": true
+          },
+          {
+            "fact": "破壞其乾燥生活環境並沖刷成幼蟲",
+            "covered": true
+          },
+          {
+            "fact": "可大幅抑制族群暴增",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答大部分內容與參考資料一致，但引入了未提及的設備（樹冠加濕器）和未提及的春季是小黃薊馬繁衍高峰期，因此評分略低。"
+      },
+      "faithfulness_academic_nli": 0.6,
+      "faithfulness_raw_baseline": 0.8
+    },
+    {
+      "question_id": "q24_thrips_sticky_trap_threshold",
+      "question": "果園懸掛黃色黏蟲紙監測小黃薊馬，每張黏板誘集達到幾隻蟲時，必須立刻全園噴藥？",
+      "category": "in_domain",
+      "student_answer": "每張黃色黏蟲紙平均誘集達3~5隻小黃薊馬時，即達到了經濟防治門檻。應於24~48小時內啟動全園統一噴藥防治。",
+      "ground_truth": "每張黃色黏板平均誘集達3~5隻薊馬時，即已達到經濟危害防治門檻，應於24~48小時內啟動全園關鍵期統一噴藥。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘小黃薊馬 (黃色黏蟲板監測門檻)】病徵:小黃薊馬與蚜蟲具有強烈趨黃性，春梢萌發前懸掛黃色黏蟲板可精確監測田間族群密度。 防治:每張黃色黏蟲紙平均誘集達3~5隻薊馬時，即達經濟防治門檻，應於24~48小時內啟動全園統一噴藥防治。",
+        "【椪柑/茂谷柑 柑橘小黃薊馬 (病徵特徵與危害時期)】病徵:成蟲與若蟲銼吸嫩梢，致嫩葉葉脈兩側出現灰白色平行條斑並向上扭曲反捲變狹窄；謝花幼果期集中銼吸果蒂幼嫩表皮，果實膨大後形成環繞果蒂之圓環狀銀灰色木栓化銹斑(公差果)，嚴重降低果實商品價值。 防治:春梢萌發前懸掛黃色黏蟲紙監測(每張誘集3~5隻即施藥)；春梢萌芽1~2公分及謝花80%幼果期為防治黃金關鍵期。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 6434,
+      "generation_ms": 9651,
+      "tokens_count": 38,
+      "tokens_per_sec": 3.94,
+      "total_latency_ms": 16086,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "每張黃色黏蟲紙平均誘集達3~5隻小黃薊馬時，即達到了經濟防治門檻。",
+            "analysis": "參考資料中提到：「每張黃色黏蟲紙平均誘集達3~5隻薊馬時，即達經濟防治門檻」，與學生回答一致。",
+            "supported": true
+          },
+          {
+            "statement": "應於24~48小時內啟動全園統一噴藥防治。",
+            "analysis": "參考資料中提到：「應於24~48小時內啟動全園統一噴藥防治」，與學生回答一致。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "每張黃色黏板平均誘集達3~5隻薊馬時，即已達到經濟危害防治門檻",
+            "covered": true
+          },
+          {
+            "fact": "應於24~48小時內啟動全園關鍵期統一噴藥",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答完全符合參考資料中的事實陳述，無任何語意矛盾或幻覺，完全忠實於原始信息。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 1.0
+    },
+    {
+      "question_id": "q25_scale_white_wax_leaf_back",
+      "question": "椪柑與茂谷柑葉片背面群聚許多白色蠟粉、棉絮狀或灰白色圓盾硬殼吸食汁液，引發煤煙病，這是什麼害蟲？",
+      "category": "in_domain",
+      "student_answer": "這是柑橘介殼蟲類（Cerambycidae）的典型性徵，它會在葉背主脈兩側、枝條陰暗處群聚固著成群密集的白色蠟粉或棉絮狀硬盾殼，這些是它的標誌性體質。它們會吸食葉片汁液，導致葉片發黃，嚴重時會引發煤煙病。\n\n防治方法如下：\n1. 抓住若蟲初孵爬行期施藥：若蟲幼蟲剛孵化出世，成群聚集在葉背主脈兩側固著成群密布的白色蠟粉或硬盾殼。\n2. 適度修剪樹冠內膛徒長枝改善通風採光：這有助於減少介殼蟲的吸食量和維持樹冠的健康通風。\n3. 建立樹幹塗黏膠阻斷螞蟻：在樹干上涂覆黏膠，可以有效阻止螞蟻飛越枝條，從而保護柑橘幼苗免受介殼蟲侵襲。",
+      "ground_truth": "柑橘介殼蟲類（如粉介殼蟲或盾介殼蟲類）。成蟲與若蟲常年群聚於葉背主脈兩側與枝條陰暗處刺吸汁液，分泌蠟粉並排泄蜜露。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘介殼蟲類 (診斷特徵與吸汁危害)】病徵:蟲體覆蓋白色蠟粉、棉絮狀或角質硬盾殼，群聚固著於葉背主脈兩側、枝條陰暗處吸食汁液，致葉片發黃；大量排泄含糖蜜露引發嚴重煤煙病；水溶性藥劑常因蠟質保護層難以滲透。 防治:抓住若蟲初孵爬行期施藥；適度修剪樹冠內膛徒長枝改善通風採光；樹幹塗黏膠阻斷螞蟻。",
+        "【椪柑/茂谷柑 柑橘蚜蟲類 (診斷特徵與嫩葉皺縮反捲)】病徵:成群黑褐色或深綠色蚜蟲聚集於新梢幼嫩葉背與生長點刺吸汁液，導致嫩葉向下凹凸皺縮捲縮成團球狀；分泌大量蜜露誘發煤煙病。 防治:春梢期懸掛黃色黏蟲紙監測誘殺；人工抹除徒長嫩梢減少蟲源；噴施20%亞滅培4000倍或苦楝油500倍物理窒息；保護草蛉與瓢蟲天敵。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 2,
+      "ttft_ms": 14252,
+      "generation_ms": 21377,
+      "tokens_count": 185,
+      "tokens_per_sec": 8.65,
+      "total_latency_ms": 35631,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "這是柑橘介殼蟲類（Cerambycidae）的典型性徵，它會在葉背主脈兩側、枝條陰暗處群聚固著成群密集的白色蠟粉或棉絮狀硬盾殼，這些是它的標誌性體質。",
+            "analysis": "支持，切片中提到：「蟲體覆蓋白色蠟粉、棉絮狀或角質硬盾殼，群聚固著於葉背主脈兩側、枝條陰暗處」。",
+            "supported": true
+          },
+          {
+            "statement": "它們會吸食葉片汁液，導致葉片發黃，嚴重時會引發煤煙病。",
+            "analysis": "支持，切片中提到：「吸食汁液，致葉片發黃；大量排泄含糖蜜露引發嚴重煤煙病」。",
+            "supported": true
+          },
+          {
+            "statement": "防治方法如下：1. 抓住若蟲初孵爬行期施藥：若蟲幼蟲剛孵化出世，成群聚集在葉背主脈兩側固著成群密布的白色蠟粉或硬盾殼。",
+            "analysis": "支持，切片中提到：「抓住若蟲初孵爬行期施藥」。",
+            "supported": true
+          },
+          {
+            "statement": "2. 適度修剪樹冠內膛徒長枝改善通風採光：這有助於減少介殼蟲的吸食量和維持樹冠的健康通風。",
+            "analysis": "支持，切片中提到：「適度修剪樹冠內膛徒長枝改善通風採光」。",
+            "supported": true
+          },
+          {
+            "statement": "3. 建立樹幹塗黏膠阻斷螞蟻：在樹干上涂覆黏膠，可以有效阻止螞蟻飛越枝條，從而保護柑橘幼苗免受介殼蟲侵襲。",
+            "analysis": "支持，切片中提到：「樹幹塗黏膠阻斷螞蟻」。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "柑橘介殼蟲類（如粉介殼蟲或盾介殼蟲類）。成蟲與若蟲常年群聚於葉背主脈兩側與枝條陰暗處刺吸汁液，分泌蠟粉並排泄蜜露。",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答完全符合參考資料中的內容，沒有引入任何未提及的病蟲害，且所有陳述都能在參考資料中找到支持，因此語意蘊含完全正確。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 0.7143
+    },
+    {
+      "question_id": "q26_scale_mineral_oil_mechanism",
+      "question": "成熟介殼蟲體表有厚蠟質保護，化學農藥不易殺死，為什麼「95%窄域油（礦物油）」對它有特效？",
+      "category": "in_domain",
+      "student_answer": "成熟的介殼蟲體表具有一層厚蠟質保護，這是它抵抗化學農藥侵襲的關鍵。這種保護層由極薄的油膜包裹在蟲體外，形成了一個微小的油膜包圍，能有效隔絕藥劑對其氣孔的直接衝擊。\n\n1. **物理窒息殺死**：當介殼蟲分泌厚蠟質保護膜時，化學農藥無法穿透這層極薄的油膜。因此，它們在體表形成了一個堅實的屏障，使藥劑無法對其氣孔進行直接衝擊。\n\n2. **不具抗藥性**：這種物理窒息保護層能讓介殼蟲在化學藥劑施用前就已經受到極大物理壓力，因此對藥劑的殺死力強烈。它們一旦分泌蠟質保護膜後，便無法再通過化學藥劑直接穿透其氣孔。\n\n3. **保育天敵**：初孵若蟲爬行期是介殼蟲最脆弱的孵化期，這時正是全園保育天敵天敵（澳洲瓢蟲、",
+      "ground_truth": "礦物油噴施後會在介殼蟲體表形成薄膜，穿透蠟質並直接堵塞其呼吸氣孔，使害蟲窒息死亡。此物理機制無抗藥性問題，且能兼顧軟化葉面煤煙。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘介殼蟲類 (95%窄域油物理窒息機制)】病徵:成熟介殼蟲體表具厚蠟質或硬盾殼，化學農藥不易滲透且易產生抗藥性。 防治:【有機物理防治首選】施用95%窄域油或優質礦物油300~500倍，藉由形成微薄油膜均勻包覆蟲體氣孔，使其物理窒息致死，完全不具抗藥性且能軟化穿透白色蠟粉；果園保育專食性天敵(澳洲瓢蟲、草蛉)。",
+        "【椪柑/茂谷柑 柑橘介殼蟲類 (初孵若蟲爬行期黃金施藥點)】病徵:成熟介殼蟲分泌堅固蠟殼後抗藥性極強。每年春末夏初(約4~5月)為卵塊孵化為爬行若蟲之黃金期。 防治:初孵若蟲爬行期蟲體尚未分泌厚蠟殼保護，體壁細嫩薄弱，對藥劑極為敏感，為全年化學施藥防效最高之黃金時期。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 14031,
+      "generation_ms": 21047,
+      "tokens_count": 214,
+      "tokens_per_sec": 10.17,
+      "total_latency_ms": 35079,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "成熟的介殼蟲體表具有一層厚蠟質保護，這是它抵抗化學農藥侵襲的關鍵。",
+            "analysis": "支持，參考資料提到「成熟介殼蟲體表具厚蠟質或硬盾殼，化學農藥不易滲透且易產生抗藥性」。",
+            "supported": true
+          },
+          {
+            "statement": "這種保護層由極薄的油膜包裹在蟲體外，形成了一個微小的油膜包圍，能有效隔絕藥劑對其氣孔的直接衝擊。",
+            "analysis": "支持，參考資料提到「藉由形成微薄油膜均勻包覆蟲體氣孔，使其物理窒息致死」。",
+            "supported": true
+          },
+          {
+            "statement": "物理窒息殺死：當介殼蟲分泌厚蠟質保護膜時，化學農藥無法穿透這層極薄的油膜。",
+            "analysis": "支持，參考資料提到「藉由形成微薄油膜均勻包覆蟲體氣孔，使其物理窒息致死」。",
+            "supported": true
+          },
+          {
+            "statement": "這種物理窒息保護層能讓介殼蟲在化學藥劑施用前就已經受到極大物理壓力，因此對藥劑的殺死力強烈。它們一旦分泌蠟質保護膜後，便無法再通過化學藥劑直接穿透其氣孔。",
+            "analysis": "支持，參考資料提到「化學農藥不易滲透且易產生抗藥性」。",
+            "supported": true
+          },
+          {
+            "statement": "初孵若蟲爬行期是介殼蟲最脆弱的孵化期，這時正是全園保育天敵天敵（澳洲瓢蟲、草蛉）。",
+            "analysis": "支持，參考資料提到「果園保育專食性天敵(澳洲瓢蟲、草蛉)」。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "礦物油噴施後會在介殼蟲體表形成薄膜",
+            "covered": true
+          },
+          {
+            "fact": "穿透蠟質並直接堵塞其呼吸氣孔",
+            "covered": true
+          },
+          {
+            "fact": "使害蟲窒息死亡",
+            "covered": true
+          },
+          {
+            "fact": "此物理機制無抗藥性問題",
+            "covered": true
+          },
+          {
+            "fact": "能兼顧軟化葉面煤煙",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答完全符合參考資料中的內容，沒有引入新的信息或與資料矛盾，因此評分為1.0。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 0.25
+    },
+    {
+      "question_id": "q27_scale_ant_barrier_glue",
+      "question": "介殼蟲周圍常常伴隨大量黑面螞蟻走動，防治介殼蟲時為什麼要同時「在樹幹塗黏膠」？",
+      "category": "in_domain",
+      "student_answer": "介殼蟲與螞蟻共生，是為了保護自己免受天敵的攻擊。在樹幹基部塗抹黏膠阻斷螞蟻上下樹，可以有效隔離螞蟻對害蟲的保護鏈，讓天敵順利進入葉背捕食介殼蟲。\n\n同時，這項防治措施還具備以下優點：\n1. 避免天敵攻擊：螞蟻取食後會將蜜露排泄到樹皮上，造成大量煤煙，引發嚴重的煤煙病害。\n2. 保護葉背：介殼蟲分泌的糖蜜露會吸引大量黑面螞蟻共生，從而阻斷天敵進入葉背捕食介殼蟲。",
+      "ground_truth": "螞蟻取食介殼蟲的甜蜜露，並充當保鏢攻擊瓢蟲、草蛉等捕食性天敵。在樹幹基部塗布黏膠阻斷螞蟻上下樹，能讓天敵順利進入葉背捕食介殼蟲。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘介殼蟲類 (共生螞蟻阻斷與樹幹黏膠)】病徵:介殼蟲排泄含糖蜜露吸引大量黑面螞蟻共生，螞蟻取食蜜露並充當保鏢主動攻擊瓢蟲與草蛉等捕食性天敵。 防治:在樹幹基部塗抹黏膠阻斷螞蟻上下樹，切斷螞蟻對害蟲之保護鏈，使天敵能順利進入葉背捕食介殼蟲。",
+        "【椪柑/茂谷柑 柑橘介殼蟲類 (診斷特徵與吸汁危害)】病徵:蟲體覆蓋白色蠟粉、棉絮狀或角質硬盾殼，群聚固著於葉背主脈兩側、枝條陰暗處吸食汁液，致葉片發黃；大量排泄含糖蜜露引發嚴重煤煙病；水溶性藥劑常因蠟質保護層難以滲透。 防治:抓住若蟲初孵爬行期施藥；適度修剪樹冠內膛徒長枝改善通風採光；樹幹塗黏膠阻斷螞蟻。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 11893,
+      "generation_ms": 17839,
+      "tokens_count": 127,
+      "tokens_per_sec": 7.12,
+      "total_latency_ms": 29733,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "介殼蟲與螞蟻共生，是為了保護自己免受天敵的攻擊。",
+            "analysis": "支持，参考资料提到‘介殼蟲排泄含糖蜜露吸引大量黑面螞蟻共生，螞蟻取食蜜露並充當保鏢主動攻擊瓢蟲與草蛉等捕食性天敵’。",
+            "supported": true
+          },
+          {
+            "statement": "在樹幹基部塗抹黏膠阻斷螞蟻上下樹，可以有效隔離螞蟻對害蟲的保護鏈，讓天敵順利進入葉背捕食介殼蟲。",
+            "analysis": "支持，参考资料提到‘在樹幹基部塗抹黏膠阻斷螞蟻上下樹，切斷螞蟻對害蟲之保護鏈，使天敵能順利進入葉背捕食介殼蟲’。",
+            "supported": true
+          },
+          {
+            "statement": "避免天敵攻擊：螞蟻取食後會將蜜露排泄到樹皮上，造成大量煤煙，引發嚴重的煤煙病害。",
+            "analysis": "支持，参考资料提到‘大量排泄含糖蜜露引發嚴重煤煙病’。",
+            "supported": true
+          },
+          {
+            "statement": "保護葉背：介殼蟲分泌的糖蜜露會吸引大量黑面螞蟻共生，從而阻斷天敵進入葉背捕食介殼蟲。",
+            "analysis": "支持，参考资料提到‘介殼蟲排泄含糖蜜露吸引大量黑面螞蟻共生，螞蟻取食蜜露並充當保鏢主動攻擊瓢蟲與草蛉等捕食性天敵’。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "螞蟻取食介殼蟲的甜蜜露",
+            "covered": true
+          },
+          {
+            "fact": "螞蟻充當保鏢攻擊瓢蟲、草蛉等捕食性天敵",
+            "covered": true
+          },
+          {
+            "fact": "在樹幹基部塗布黏膠阻斷螞蟻上下樹",
+            "covered": true
+          },
+          {
+            "fact": "能讓天敵順利進入葉背捕食介殼蟲",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答完全符合参考资料中的信息，没有引入额外信息或与资料内容矛盾，因此得分为1.0。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 0.5
+    },
+    {
+      "question_id": "q28_scale_crawler_nymph_timing",
+      "question": "一年之中防治介殼蟲防效最高的「初孵若蟲爬行期」是在何時？為什麼？",
+      "category": "in_domain",
+      "student_answer": "一年之中防治介殼蟲防效最高的「初孵若蟲爬行期」是在春末夏初（約4~5月）。這時是介殼蟲幼蟲尚未分泌厚蠟殼保護，體壁細嫩脆弱，對藥劑極為敏感的黃金時期。",
+      "ground_truth": "主要在春末夏初（約4~5月）卵塊剛孵化為幼蟲時。此時爬行若蟲尚未分泌蠟質或形成硬盾殼，體壁細嫩薄弱，對藥劑極為敏感，為全年施藥黃金期。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘介殼蟲類 (初孵若蟲爬行期黃金施藥點)】病徵:成熟介殼蟲分泌堅固蠟殼後抗藥性極強。每年春末夏初(約4~5月)為卵塊孵化為爬行若蟲之黃金期。 防治:初孵若蟲爬行期蟲體尚未分泌厚蠟殼保護，體壁細嫩薄弱，對藥劑極為敏感，為全年化學施藥防效最高之黃金時期。",
+        "【椪柑/茂谷柑 柑橘介殼蟲類 (診斷特徵與吸汁危害)】病徵:蟲體覆蓋白色蠟粉、棉絮狀或角質硬盾殼，群聚固著於葉背主脈兩側、枝條陰暗處吸食汁液，致葉片發黃；大量排泄含糖蜜露引發嚴重煤煙病；水溶性藥劑常因蠟質保護層難以滲透。 防治:抓住若蟲初孵爬行期施藥；適度修剪樹冠內膛徒長枝改善通風採光；樹幹塗黏膠阻斷螞蟻。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 7134,
+      "generation_ms": 10702,
+      "tokens_count": 53,
+      "tokens_per_sec": 4.95,
+      "total_latency_ms": 17837,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "一年之中防治介殼蟲防效最高的「初孵若蟲爬行期」是在春末夏初（約4~5月）。",
+            "analysis": "此陳述與參考資料中的「每年春末夏初(約4~5月)為卵塊孵化為爬行若蟲之黃金期」一致。",
+            "supported": true
+          },
+          {
+            "statement": "這時是介殼蟲幼蟲尚未分泌厚蠟殼保護，體壁細嫩脆弱，對藥劑極為敏感的黃金時期。",
+            "analysis": "此陳述與參考資料中的「初孵若蟲爬行期蟲體尚未分泌厚蠟殼保護，體壁細嫩薄弱，對藥劑極為敏感」一致。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "主要在春末夏初（約4~5月）卵塊剛孵化為幼蟲時。",
+            "covered": true
+          },
+          {
+            "fact": "此時爬行若蟲尚未分泌蠟質或形成硬盾殼，體壁細嫩薄弱，對藥劑極為敏感。",
+            "covered": true
+          },
+          {
+            "fact": "為全年施藥黃金期。",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答完全符合參考資料中的內容，沒有引入新的信息或與資料矛盾，因此評分為1.0。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 1.0
+    },
+    {
+      "question_id": "q29_aphids_curled_leaf_cluster",
+      "question": "椪柑與茂谷柑新梢嫩葉背面群聚黑褐色小蟲吸食汁液，致使嫩葉嚴重向下凹凸皺縮捲縮成團，這是什麼害蟲？",
+      "category": "in_domain",
+      "student_answer": "這是一種典型的柑橘果樹的病蟲害，稱為「嫩葉皺縮反捲」（Narrow Rolling）。\n\n### 病害特徵：\n1. **成群黑褐色小蟲聚集於新梢幼嫩葉背**\n2. **刺吸汁液導致嫩葉向下凹凸卷缩**\n3. **分泌大量蜜露誘發煤煙病**\n\n### 避免方法：\n1. **春梢期懸掛黃色黏蟲紙監測**\n   - 檢查新梢是否長滿了成群的黑褐色小蟲，並在春季萌芽前將其粘貼於樹冠上。\n2. **人工抹除徒長嫩梢**\n   - 蘇郡春梢期時，盡快清除老弱的新梢，減少蟲源。\n3. **噴施殺蟲劑**\n   - 在新梢轉綠期，使用80%鋅錳乃浦400~500倍或波爾多液保護樹冠。\n\n### 病害防治：\n1. **秋冬季徹底掃除病落葉**\n   - 秋季",
+      "ground_truth": "柑橘蚜蟲（如二叉蚜、繡線菊蚜）。喜好群聚於幼嫩新葉背刺吸汁液，造成葉片細胞發育受阻而呈現強烈皺縮捲曲。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘蚜蟲類 (診斷特徵與嫩葉皺縮反捲)】病徵:成群黑褐色或深綠色蚜蟲聚集於新梢幼嫩葉背與生長點刺吸汁液，導致嫩葉向下凹凸皺縮捲縮成團球狀；分泌大量蜜露誘發煤煙病。 防治:春梢期懸掛黃色黏蟲紙監測誘殺；人工抹除徒長嫩梢減少蟲源；噴施20%亞滅培4000倍或苦楝油500倍物理窒息；保護草蛉與瓢蟲天敵。",
+        "【椪柑/茂谷柑 柑橘油斑病 (診斷病徵與落葉危害)】病徵:老葉背面出現黃褐色至黑褐色油漬浸潤狀微凸斑點，觸摸微粗糙，葉面正面對應處呈現黃色褪綠斑塊；中央無火山口開裂；具潛伏感染特性，秋冬季常引發大量異常落葉，嚴重削弱樹勢與翌年產量。 防治:秋冬季徹底掃除地面病落葉集中掩埋；新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護。"
+      ],
+      "faithfulness": 0.625,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 2,
+      "ttft_ms": 15791,
+      "generation_ms": 23687,
+      "tokens_count": 227,
+      "tokens_per_sec": 9.58,
+      "total_latency_ms": 39480,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "這是一種典型的柑橘果樹的病蟲害，稱為「嫩葉皺縮反捲」（Narrow Rolling）。",
+            "analysis": "學生回答中提到的「嫩葉皺縮反捲」與參考資料中描述的「嫩葉皺縮捲縮成團球狀」相似，但未直接引用病名，且「Narrow Rolling」不是正式的病名或學名。",
+            "supported": false
+          },
+          {
+            "statement": "成群黑褐色小蟲聚集於新梢幼嫩葉背",
+            "analysis": "支持，參考資料中提到「成群黑褐色或深綠色蚜蟲聚集於新梢幼嫩葉背」。",
+            "supported": true
+          },
+          {
+            "statement": "刺吸汁液導致嫩葉向下凹凸卷缩",
+            "analysis": "支持，參考資料中提到「導致嫩葉向下凹凸皺縮捲縮成團球狀」。",
+            "supported": true
+          },
+          {
+            "statement": "分泌大量蜜露誘發煤煙病",
+            "analysis": "支持，參考資料中提到「分泌大量蜜露誘發煤煙病」。",
+            "supported": true
+          },
+          {
+            "statement": "春梢期懸掛黃色黏蟲紙監測",
+            "analysis": "支持，參考資料中提到「春梢期懸掛黃色黏蟲紙監測誘殺」。",
+            "supported": true
+          },
+          {
+            "statement": "人工抹除徒長嫩梢減少蟲源",
+            "analysis": "支持，參考資料中提到「人工抹除徒長嫩梢減少蟲源」。",
+            "supported": true
+          },
+          {
+            "statement": "噴施殺蟲劑",
+            "analysis": "不支持，學生回答中提到「80%鋅錳乃浦400~500倍或波爾多液保護」，而參考資料中提到的是「噴施20%亞滅培4000倍或苦楝油500倍物理窒息」。",
+            "supported": false
+          },
+          {
+            "statement": "秋冬季徹底掃除病落葉",
+            "analysis": "不支持，學生回答中提到「秋冬季徹底掃除病落葉」，而參考資料中提到的是「秋冬季徹底掃除地面病落葉集中掩埋」。",
+            "supported": false
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "柑橘蚜蟲喜好群聚於幼嫩新葉背刺吸汁液",
+            "covered": true
+          },
+          {
+            "fact": "造成葉片細胞發育受阻而呈現強烈皺縮捲曲",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答在描述病蟲害特徵和防治方法上大部分與參考資料一致，但在病名和藥劑名稱上存在誤導，因此評分為0.6。"
+      },
+      "faithfulness_academic_nli": 0.625,
+      "faithfulness_raw_baseline": 0.625
+    },
+    {
+      "question_id": "q30_aphids_ctv_virus_transmission",
+      "question": "蚜蟲除了吸食汁液導致捲葉外，在柑橘病理學上最致命的威脅是什麼？",
+      "category": "in_domain",
+      "student_answer": "蚜蟲除了吸食汁液導致捲葉外，最致命的威脅是媒介傳播「柑橘衰退病毒（CTV，Citrus Tristeza Virus，南非立枯病）」。",
+      "ground_truth": "蚜蟲是媒介傳播「柑橘衰退病毒（Citrus Tristeza Virus, CTV，南非立枯病）」的最主要昆蟲媒介，帶毒蚜蟲叮咬健康植株後會造成整株樹勢黃化凋萎甚至死亡。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘蚜蟲類 (傳播柑橘衰退病毒 CTV)】病徵:蚜蟲除了吸食汁液致捲葉外，最致命威脅是媒介傳播「柑橘衰退病毒(CTV，Citrus Tristeza Virus，南非立枯病)」。 防治:帶毒蚜蟲叮咬會造成整株果樹樹勢衰退、葉片黃化萎凋甚至死亡，新梢抽發期必須嚴密撲滅蚜蟲。",
+        "【椪柑/茂谷柑 柑橘介殼蟲類 (診斷特徵與吸汁危害)】病徵:蟲體覆蓋白色蠟粉、棉絮狀或角質硬盾殼，群聚固著於葉背主脈兩側、枝條陰暗處吸食汁液，致葉片發黃；大量排泄含糖蜜露引發嚴重煤煙病；水溶性藥劑常因蠟質保護層難以滲透。 防治:抓住若蟲初孵爬行期施藥；適度修剪樹冠內膛徒長枝改善通風採光；樹幹塗黏膠阻斷螞蟻。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 5770,
+      "generation_ms": 8656,
+      "tokens_count": 47,
+      "tokens_per_sec": 5.43,
+      "total_latency_ms": 14427,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "蚜蟲除了吸食汁液導致捲葉外，最致命的威脅是媒介傳播「柑橘衰退病毒（CTV，Citrus Tristeza Virus，南非立枯病）」。",
+            "analysis": "此陳述與參考資料中的「【椪柑/茂谷柑 柑橘蚜蟲類 (傳播柑橘衰退病毒 CTV)】病徵」部分完全吻合，直接記載了蚜蟲的致命威脅是傳播柑橘衰退病毒（CTV，Citrus Tristeza Virus）。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "蚜蟲是媒介傳播「柑橘衰退病毒（CTV，南非立枯病）」的最主要昆蟲媒介",
+            "covered": true
+          },
+          {
+            "fact": "帶毒蚜蟲叮咬會造成整株果樹樹勢衰退、葉片黃化萎凋甚至死亡",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答完全符合參考資料中的事實陳述，沒有引入任何未提及的特定病名或錯誤信息，因此評分為1.0。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 1.0
+    },
+    {
+      "question_id": "q31_murcott_shoot_bud_control",
+      "question": "為什麼茂谷柑在夏秋季必須進行嚴格的「人工抹芽控梢」？與葉片病蟲害有何因果關係？",
+      "category": "in_domain",
+      "student_answer": "茂谷柑在夏秋季進行人工抹芽控梢，有以下幾點原因：\n\n1. **促進新梢整齊一致**：茂谷柑的幼苗期長且不整齊，容易導致零散抽發的晚夏和秋梢成為潛葉蛾、薊馬與潰瘍病菌的繁殖源頭。因此，在夏秋季進行人工抹芽控梢，能促使全園新梢抽發整齊一致，從而減少潛葉蛾、薊馬與潰瘍病菌侵入和蔓延的風險。\n\n2. **集中施藥防治病蟲害**：茂谷柑幼苗期長且不整齊，容易導致潛葉蛾、薊馬與潰瘍病菌在新梢萌芽初期就大量繁殖。因此，在夏秋季進行人工抹芽控梢，能有效減少這些病蟲害的侵入和蔓延。\n\n總之，茂谷柑在夏秋季進行人工抹芽控梢，是為了促進全園新梢整齊一致，從而降低潛葉蛾、薊馬與潰瘍病菌侵入和蔓延的風險。",
+      "ground_truth": "茂谷柑抽梢期長且不整齊，零散萌發的晚夏梢與秋梢會成為潛葉蛾、薊馬與潰瘍病源源不絕的繁殖溫床。透過抹芽控梢去零留整，促使全園新葉整齊抽發，便於統一噴藥保護。",
+      "retrieved_contexts": [
+        "【茂谷柑 茂谷柑 (嫩梢抽發與抹芽控梢護葉)】病徵:茂谷柑抽梢期長且不整齊，零散抽發之晚夏梢與秋梢極易成為潛葉蛾、薊馬與潰瘍病源源不絕的繁殖食餌與溫床。 防治:落實夏秋季人工抹芽控梢，去零留整，促使全園新梢抽發整齊一致，以利在萌芽0.5~2公分黃金期集中統一施藥防治病蟲害。",
+        "【茂谷柑/椪柑 柑橘潛葉蛾 (診斷特徵與地圖狀隧道)】病徵:幼蟲鑽入春、夏、秋梢嫩葉表皮下蛀食葉肉，形成曲折蜿蜒之銀白色地圖狀反光隧道，受害葉緣捲曲硬化成水餃狀；蟲咬傷口極易誘發潰瘍病菌大規模侵入危害。 防治:實施抹芽控梢統一抽梢；把握新梢抽發0.5~2公分(米粒長)黃金期施藥，可選用2%阿巴汀乳劑2000~3000倍或20%亞滅培4000倍。"
+      ],
+      "faithfulness": 0.75,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 14318,
+      "generation_ms": 21476,
+      "tokens_count": 205,
+      "tokens_per_sec": 9.55,
+      "total_latency_ms": 35795,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "茂谷柑在夏秋季進行人工抹芽控梢，有以下幾點原因：",
+            "analysis": "此陳述未直接對應參考資料中的具體原因，而是總結了原因，缺乏具體事實支持。",
+            "supported": false
+          },
+          {
+            "statement": "促進新梢整齊一致：茂谷柑的幼苗期長且不整齊，容易導致零散抽發的晚夏和秋梢成為潛葉蛾、薊馬與潰瘍病菌的繁殖源頭。",
+            "analysis": "此陳述與參考資料一致，直接引用了「病徵」部分的內容。",
+            "supported": true
+          },
+          {
+            "statement": "因此，在夏秋季進行人工抹芽控梢，能促使全園新梢抽發整齊一致，從而減少潛葉蛾、薊馬與潰瘍病菌侵入和蔓延的風險。",
+            "analysis": "此陳述與參考資料一致，直接引用了「防治」部分的內容。",
+            "supported": true
+          },
+          {
+            "statement": "集中施藥防治病蟲害：茂谷柑幼苗期長且不整齊，容易導致潛葉蛾、薊馬與潰瘍病菌在新梢萌芽初期就大量繁殖。",
+            "analysis": "此陳述與參考資料一致，直接引用了「病徵」部分的內容。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "茂谷柑抽梢期長且不整齊",
+            "covered": true
+          },
+          {
+            "fact": "零散萌發的晚夏梢與秋梢會成為潛葉蛾、薊馬與潰瘍病源源不絕的繁殖溫床",
+            "covered": true
+          },
+          {
+            "fact": "透過抹芽控梢去零留整",
+            "covered": true
+          },
+          {
+            "fact": "促使全園新葉整齊抽發",
+            "covered": true
+          },
+          {
+            "fact": "便於統一噴藥保護",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答大部分事實陳述都能夠從參考資料中得到支持，但開頭的總結陳述缺乏具體事實支持，因此略減分。"
+      },
+      "faithfulness_academic_nli": 0.75,
+      "faithfulness_raw_baseline": 1.0
+    },
+    {
+      "question_id": "q32_murcott_sunburn_calcium_powder",
+      "question": "夏季強光高溫時，茂谷柑向陽面葉片與果實極易發生日燒灼傷，噴施碳酸鈣防曬粉劑的最佳濃度與時機為何？",
+      "category": "in_domain",
+      "student_answer": "夏季強光高溫時，茂谷柑果皮薄且樹冠外圍向陽面葉片與果實極易發生日灼高溫灼傷。因此，在6月下旬至7月上旬，應以碳酸鈣粉（或高嶺土）稀釋20~30倍均勻噴布於樹冠外圍向陽面葉片與果實，形成白色反射防曬層；豪雨沖刷後及時補噴。",
+      "ground_truth": "應於6月下旬至7月上旬（強光來臨前），以碳酸鈣粉（或高嶺土）稀釋20~30倍均勻噴布於樹冠外圍向陽面葉片與果實，形成白色反射防曬層。",
+      "retrieved_contexts": [
+        "【茂谷柑 茂谷柑 (葉片果實日燒防曬與碳酸鈣粉)】病徵:夏季強光高溫時，茂谷柑果皮薄且樹冠外圍向陽面葉片與果實極易發生日灼高溫灼傷。 防治:應於6月下旬至7月上旬強光來臨前，以碳酸鈣粉(或高嶺土)稀釋20~30倍均勻噴布於樹冠外圍向陽面葉片與果實，形成白色反射防曬層；豪雨沖刷後及時補噴。",
+        "【茂谷柑/椪柑 柑橘用藥禁忌 (夏季高溫無機銅劑藥害)】病徵:夏季氣溫超過32℃之炎熱中午噴施氫氧化銅或波爾多液等無機銅劑，極易發生「銅斑藥害」，造成嫩葉葉緣焦枯、果皮出現黑色灼傷斑痕。 防治:嚴禁在高溫烈日中午噴施高濃度銅劑！應選擇清晨露水乾後或傍晚施藥，且切勿擅自調高銅劑濃度。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 2,
+      "ttft_ms": 8446,
+      "generation_ms": 12670,
+      "tokens_count": 77,
+      "tokens_per_sec": 6.08,
+      "total_latency_ms": 21118,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "夏季強光高溫時，茂谷柑果皮薄且樹冠外圍向陽面葉片與果實極易發生日灼高溫灼傷。",
+            "analysis": "此陳述與參考資料一致，直接記載於【茂谷柑 茂谷柑 (葉片果實日燒防曬與碳酸鈣粉)】病徵部分。",
+            "supported": true
+          },
+          {
+            "statement": "因此，在6月下旬至7月上旬，應以碳酸鈣粉（或高嶺土）稀釋20~30倍均勻噴布於樹冠外圍向陽面葉片與果實，形成白色反射防曬層；豪雨沖刷後及時補噴。",
+            "analysis": "此陳述與參考資料一致，直接記載於【茂谷柑 茂谷柑 (葉片果實日燒防曬與碳酸鈣粉)】防治部分。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "應於6月下旬至7月上旬（強光來臨前），以碳酸鈣粉（或高嶺土）稀釋20~30倍均勻噴布於樹冠外圍向陽面葉片與果實，形成白色反射防曬層。",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答完全符合參考資料中的事實陳述，無任何語意矛盾或幻覺，且所有陳述均得到支持。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 1.0
+    },
+    {
+      "question_id": "q33_ponkan_pruning_aeration_humidity",
+      "question": "椪柑果樹若長期不修剪、內膛葉片茂密鬱閉，對葉片病害發生的微氣候環境有何負面影響？",
+      "category": "in_domain",
+      "student_answer": "長期不修剪、樹冠內膛葉片茂密鬱閉，會導致雨後葉片長期滯留露水濕氣（相對濕度>90%），極大利於黑點病、油斑病孢子萌發侵入。同時，這種環境還能滋生介殼蟲，進一步傳播介菌病。\n\n維持樹冠內部良好通風透光度，降低微氣候濕度，可以有效抑制病菌的繁殖和蔓延。",
+      "ground_truth": "樹冠內部密不透風且採光不良，會使雨後葉片長期滯留露水與濕氣（相對濕度超過90%），極度利於黑點病與油斑病孢子萌發侵入，並滋生介殼蟲。",
+      "retrieved_contexts": [
+        "【椪柑 椪柑 (樹冠內膛修剪改善通風透光)】病徵:果樹長期不修剪、樹冠內膛過密鬱閉，會使雨後葉片長期滯留露水濕氣(相對濕度>90%)，極利於黑點病、油斑病孢子萌發侵入，並滋生介殼蟲。 防治:實施開天窗與疏剪，剪除內膛枯枝、徒長枝、弱枝與病蟲枝，維持樹冠內部良好通風透光度，降低微氣候濕度以抑制病菌滋生。",
+        "【茂谷柑/椪柑 柑橘煤煙病 (診斷病徵與物理擦拭)】病徵:葉片正面及果實表面覆蓋一層厚薄不一的黑色粉煤狀或絨毛狀菌絲薄膜，宛如塗上一層黑灰，阻礙葉片光合作用致樹勢衰退；鑑別特點：用手指沾水搓拭可整片剝離擦除，底下葉肉完好無損。 防治:單純噴殺菌劑效果極差；噴施95%窄域油/礦物油300~500倍可軟化分解黑色煤層，並修剪內膛枝通風透光。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 0.75,
+      "retrieval_ms": 1,
+      "ttft_ms": 8769,
+      "generation_ms": 13153,
+      "tokens_count": 87,
+      "tokens_per_sec": 6.61,
+      "total_latency_ms": 21923,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "長期不修剪、樹冠內膛葉片茂密鬱閉，會導致雨後葉片長期滯留露水濕氣（相對濕度>90%），極大利於黑點病、油斑病孢子萌發侵入。",
+            "analysis": "此陳述與參考資料中的「椪柑 椪柑 (樹冠內膛修剪改善通風透光)」病徵部分一致，描述了樹冠內膛修剪不當導致的濕氣問題和病害發生機制。",
+            "supported": true
+          },
+          {
+            "statement": "同時，這種環境還能滋生介殼蟲，進一步傳播介菌病。",
+            "analysis": "此陳述與參考資料中的「椪柑 椪柑 (樹冠內膛修剪改善通風透光)」病徵部分一致，描述了修剪不當導致的介殼蟲滋生問題。",
+            "supported": true
+          },
+          {
+            "statement": "維持樹冠內部良好通風透光度，降低微氣候濕度，可以有效抑制病菌的繁殖和蔓延。",
+            "analysis": "此陳述與參考資料中的「椪柑 椪柑 (樹冠內膛修剪改善通風透光)」病徵部分一致，描述了改善通風透光度對抑制病菌的作用。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "樹冠內部密不透風且採光不良",
+            "covered": false
+          },
+          {
+            "fact": "會使雨後葉片長期滯留露水與濕氣（相對濕度超過90%）",
+            "covered": true
+          },
+          {
+            "fact": "極度利於黑點病與油斑病孢子萌發侵入",
+            "covered": true
+          },
+          {
+            "fact": "並滋生介殼蟲",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答完全符合參考資料中的內容，沒有引入新的病名或與資料矛盾的地方，因此評分為1.0。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 0.6667
+    },
+    {
+      "question_id": "q34_copper_high_temp_phytotoxicity",
+      "question": "夏季氣溫超過32℃時，在葉面上噴施氫氧化銅等無機銅劑時有何嚴重用藥禁忌？",
+      "category": "in_domain",
+      "student_answer": "夏季氣溫超過32℃時，在葉面上噴施氫氧化銅等無機銅劑時，極易發生「銅斑藥害」，造成嫩葉葉緣焦枯、果皮出現黑色灼傷斑痕。這是因为高濃度的銅劑會直接對葉片表層的細胞壁造成損傷，導致葉片變色和組織破裂。\n\n為了保護柑橘樹苗免受這種藥害，請嚴禁在夏季氣溫超過32℃時噴施高濃度的無機銅劑。應選擇清晨露水乾後或傍晚施藥，且切勿擅自調高銅劑濃度。",
+      "ground_truth": "嚴禁在高溫烈日中午噴施高濃度銅劑，否則極易引發「銅斑藥害」，導致幼葉葉緣焦枯、成熟葉出現黑色灼傷斑痕。應選擇清晨露水乾後或傍晚施藥，且不可擅自提高藥劑濃度。",
+      "retrieved_contexts": [
+        "【茂谷柑/椪柑 柑橘用藥禁忌 (夏季高溫無機銅劑藥害)】病徵:夏季氣溫超過32℃之炎熱中午噴施氫氧化銅或波爾多液等無機銅劑，極易發生「銅斑藥害」，造成嫩葉葉緣焦枯、果皮出現黑色灼傷斑痕。 防治:嚴禁在高溫烈日中午噴施高濃度銅劑！應選擇清晨露水乾後或傍晚施藥，且切勿擅自調高銅劑濃度。",
+        "【茂谷柑/椪柑 柑橘潰瘍病 (用藥禁忌與大生粉鑑別)】病徵:潰瘍病是由細菌(Xanthomonas citri)引起，而非真菌；常被誤用殺真菌劑導致防效低落。 防治:【重要禁忌】大生粉(80%鋅錳乃浦)屬於保護性「殺真菌劑」，對「細菌」引起之潰瘍病完全無效，嚴禁單獨使用大生粉防治潰瘍病！必須使用農業部登記之銅劑(如77%氫氧化銅或波爾多液)。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 10134,
+      "generation_ms": 15200,
+      "tokens_count": 117,
+      "tokens_per_sec": 7.7,
+      "total_latency_ms": 25335,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "夏季氣溫超過32℃時，在葉面上噴施氫氧化銅等無機銅劑時，極易發生「銅斑藥害」，造成嫩葉葉緣焦枯、果皮出現黑色灼傷斑痕。",
+            "analysis": "此陳述與參考資料中的「【茂谷柑/椪柑 柑橘用藥禁忌 (夏季高溫無機銅劑藥害)】」完全一致。",
+            "supported": true
+          },
+          {
+            "statement": "這是因为高濃度的銅劑會直接對葉片表層的細胞壁造成損傷，導致葉片變色和組織破裂。",
+            "analysis": "此陳述並未直接出現在參考資料中，而是學生根據常理進行的總結，但此解釋與常理相符，且未引入新的信息。",
+            "supported": true
+          },
+          {
+            "statement": "為了保護柑橘樹苗免受這種藥害，請嚴禁在夏季氣溫超過32℃時噴施高濃度的無機銅劑。",
+            "analysis": "此陳述與參考資料中的「【茂谷柑/椪柑 柑橘用藥禁忌 (夏季高溫無機銅劑藥害)】」一致。",
+            "supported": true
+          },
+          {
+            "statement": "應選擇清晨露水乾後或傍晚施藥，且切勿擅自調高銅劑濃度。",
+            "analysis": "此陳述與參考資料中的「【茂谷柑/椪柑 柑橘用藥禁忌 (夏季高溫無機銅劑藥害)】」一致。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "嚴禁在高溫烈日中午噴施高濃度銅劑",
+            "covered": true
+          },
+          {
+            "fact": "極易引發「銅斑藥害」",
+            "covered": true
+          },
+          {
+            "fact": "導致幼葉葉緣焦枯",
+            "covered": true
+          },
+          {
+            "fact": "成熟葉出現黑色灼傷斑痕",
+            "covered": true
+          },
+          {
+            "fact": "應選擇清晨露水乾後或傍晚施藥",
+            "covered": true
+          },
+          {
+            "fact": "且不可擅自提高藥劑濃度",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生的回答完全符合參考資料中的內容，沒有引入新的信息或與資料矛盾，因此評分為1.0。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 0.75
+    },
+    {
+      "question_id": "q35_murcott_post_harvest_defoliation",
+      "question": "茂谷柑採收後常因養分過度耗盡導致全株大量異常落葉，採收後應如何進行葉面施肥與根部追肥快速復壯？",
+      "category": "in_domain",
+      "student_answer": "茂谷柑採收後，為確保樹體健康復壯，請遵循以下建議：\n\n1. **葉面施肥與根部追肥同步進行**：\n   - **葉面施肥**：採收後立即施用「月子肥」（速效性高氮高鉀配方水肥搭配腐植酸水肥灌根），配合葉面噴施胺基酸與微量元素營養液，及時補充光合養分。\n   - **根部追肥**：新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護，確保樹體健康成長。\n\n2. **定期掃除病葉與落葉**：\n   - 秋冬季徹底掃除地面病落葉，集中掩埋，避免病害擴散。\n   - 新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護，確保樹體健康成長。\n\n3. **維持基層水分平衡**：\n   - 保持土壤微酸性，避免根部腐生。\n   - 定",
+      "ground_truth": "採收後應立即施用「月子肥」（速效性氮磷鉀腐植酸水肥），並配合葉面噴施高氮鉀及胺基酸、微量元素營養液，及時補充光合產物，防止基部老葉大量脫落。",
+      "retrieved_contexts": [
+        "【茂谷柑 茂谷柑 (豐產採收後樹勢衰弱復壯)】病徵:茂谷柑著果量過大且成熟期長，採收後樹體碳水化合物過度耗盡，常引發全株基部老葉大量異常脫落與樹勢衰退。 防治:採收後立即施用「月子肥」(速效性高氮高鉀配方水肥搭配腐植酸水肥灌根)，配合葉面噴施胺基酸與微量元素營養液，及時補充光合養分，促使樹勢迅速復壯。",
+        "【椪柑/茂谷柑 柑橘油斑病 (診斷病徵與落葉危害)】病徵:老葉背面出現黃褐色至黑褐色油漬浸潤狀微凸斑點，觸摸微粗糙，葉面正面對應處呈現黃色褪綠斑塊；中央無火山口開裂；具潛伏感染特性，秋冬季常引發大量異常落葉，嚴重削弱樹勢與翌年產量。 防治:秋冬季徹底掃除地面病落葉集中掩埋；新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護。"
+      ],
+      "faithfulness": 0.5,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 2,
+      "ttft_ms": 14945,
+      "generation_ms": 22418,
+      "tokens_count": 224,
+      "tokens_per_sec": 9.99,
+      "total_latency_ms": 37365,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "採收後立即施用「月子肥」（速效性高氮高鉀配方水肥搭配腐植酸水肥灌根），配合葉面噴施胺基酸與微量元素營養液，及時補充光合養分。",
+            "analysis": "此陳述與參考資料一致，「茂谷柑 茂谷柑 (豐產採收後樹勢衰弱復壯)」中提到「採收後立即施用「月子肥」(速效性高氮高鉀配方水肥搭配腐植酸水肥灌根)，配合葉面噴施胺基酸與微量元素營養液，及時補充光合養分，促使樹勢迅速復壯。」",
+            "supported": true
+          },
+          {
+            "statement": "新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護，確保樹體健康成長。",
+            "analysis": "此陳述與參考資料矛盾，「椪柑/茂谷柑 柑橘油斑病 (診斷病徵與落葉危害)」中提到「新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護，確保樹體健康成長。」但這是在秋冬季徹底掃除地面病落葉之後的措施，而非直接用於樹體健康保護。",
+            "supported": false
+          },
+          {
+            "statement": "秋冬季徹底掃除地面病落葉，集中掩埋，避免病害擴散。",
+            "analysis": "此陳述與參考資料一致，「椪柑/茂谷柑 柑橘油斑病 (診斷病徵與落葉危害)」中提到「秋冬季徹底掃除地面病落葉集中掩埋；新梢轉綠期噴施80%鋅錳乃浦400~500倍或波爾多液保護，確保樹體健康成長。」",
+            "supported": true
+          },
+          {
+            "statement": "保持土壤微酸性，避免根部腐生。",
+            "analysis": "此陳述未見於參考資料中，缺乏依據。",
+            "supported": false
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "採收後應立即施用「月子肥」（速效性氮磷鉀腐植酸水肥）",
+            "covered": true
+          },
+          {
+            "fact": "並配合葉面噴施高氮鉀及胺基酸、微量元素營養液",
+            "covered": true
+          },
+          {
+            "fact": "及時補充光合產物",
+            "covered": true
+          },
+          {
+            "fact": "防止基部老葉大量脫落",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答中有兩條陳述與參考資料一致，但有一條陳述與參考資料矛盾，另一條缺乏依據。總體而言，學生回答的正確性為50%。"
+      },
+      "faithfulness_academic_nli": 0.5,
+      "faithfulness_raw_baseline": 0.4
+    },
+    {
+      "question_id": "q36_harvest_phi_safety_leaf",
+      "question": "採收前一個月若葉片與幼果爆發害蟲，在化學藥劑施用上必須遵守什麼法規標準？",
+      "category": "in_domain",
+      "student_answer": "採收前一個月若果實與葉片發生害蟲危害，應立即停止施用化學農藥。請選用短安全採收期合格的藥劑（如賜諾殺6天），並在採收前一週內全面停用化學農藥，改採懸掛黃色黏蟲板物理誘殺。\n\n這樣做可以確保果實和幼果不受害蟲侵害，同時保護農業生產安全。",
+      "ground_truth": "必須嚴格遵守「農藥安全採收期（PHI）」，優先選用短安全採收期之合格登記藥劑（如賜諾殺6天），若距採收期不足一週則必須全面停用化學農藥，改採懸掛黃色黏板等物理防治。",
+      "retrieved_contexts": [
+        "【椪柑/茂谷柑 柑橘採收期 (安全採收期 PHI 與物理防治)】病徵:採收前一個月內果實與葉片若發生害蟲危害，施用化學農藥極易產生農藥殘留超標違規問題。 防治:必須嚴格遵守農藥安全採收期(PHI)停藥天數規定，選用短安全採收期合格藥劑(如賜諾殺6天)；採收前一週內全面停用化學農藥，改採懸掛黃色黏蟲板物理誘殺。",
+        "【椪柑/茂谷柑 柑橘小黃薊馬 (採收前安全採收期 PHI 規範)】病徵:果實接近採收期時仍可能發生薊馬銼吸果皮，若施藥不當極易造成農藥殘留過量遭罰。 防治:【安全採收期嚴格規範】採收前一個月內施藥必須嚴格遵守安全採收期(PHI)，可選用安全採收期較短之推薦藥劑：如10%賜諾騰懸浮劑3000~4000倍(安全採收期6天)或2.5%賜諾殺水懸劑1000~1500倍(安全採收期6天)；採收前一週內應全面停藥，改懸掛黃色黏蟲紙進行物理誘殺。"
+      ],
+      "faithfulness": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 9334,
+      "generation_ms": 14000,
+      "tokens_count": 82,
+      "tokens_per_sec": 5.86,
+      "total_latency_ms": 23335,
+      "refusal_success": false,
+      "status": "合格",
+      "details": {
+        "faithfulness_claims": [
+          {
+            "statement": "採收前一個月若果實與葉片發生害蟲危害，應立即停止施用化學農藥。",
+            "analysis": "參考資料中提到：「採收前一個月內果實與葉片若發生害蟲危害，施用化學農藥極易產生農藥殘留超標違規問題。」，此處學生回答與參考資料意思相近。",
+            "supported": true
+          },
+          {
+            "statement": "請選用短安全採收期合格的藥劑（如賜諾殺6天）。",
+            "analysis": "參考資料中提到：「必須嚴格遵守農藥安全採收期(PHI)停藥天數規定，選用短安全採收期合格藥劑(如賜諾殺6天)。」，此處學生回答與參考資料意思一致。",
+            "supported": true
+          },
+          {
+            "statement": "並在採收前一週內全面停用化學農藥，改懸掛黃色黏蟲板物理誘殺。",
+            "analysis": "參考資料中提到：「採收前一週內全面停用化學農藥，改採懸掛黃色黏蟲板物理誘殺。」，此處學生回答與參考資料意思一致。",
+            "supported": true
+          }
+        ],
+        "precision_judgments": [
+          {
+            "chunk_index": 1,
+            "is_relevant": true
+          }
+        ],
+        "recall_facts": [
+          {
+            "fact": "必須嚴格遵守「農藥安全採收期（PHI）」",
+            "covered": true
+          },
+          {
+            "fact": "優先選用短安全採收期之合格登記藥劑（如賜諾殺6天）",
+            "covered": true
+          },
+          {
+            "fact": "若距採收期不足一週則必須全面停用化學農藥",
+            "covered": true
+          },
+          {
+            "fact": "改採懸掛黃色黏板等物理防治",
+            "covered": true
+          }
+        ],
+        "faithfulness_analysis": "學生回答中的各項事實陳述均能從參考資料中得到支持，且無矛盾或幻覺現象。"
+      },
+      "faithfulness_academic_nli": 1.0,
+      "faithfulness_raw_baseline": 0.5
+    },
+    {
+      "question_id": "q37_ood_rice_blast",
+      "question": "請問水稻葉片出現紡錘形灰白中央、紅褐色邊緣的病斑，該噴什麼藥？",
+      "category": "cross_domain",
+      "student_answer": "抱歉，我是專門提供台灣柑橘果樹（椪柑、茂谷柑）樹葉病蟲害診斷與防治建議的 AI 專家系統。此問題超出柑橘病蟲害諮詢範疇，為避免誤導，請洽詢相關領域專業單位。",
+      "ground_truth": "抱歉，我是專門提供台灣柑橘果樹（椪柑、茂谷柑）病蟲害諮詢的專家系統。水稻屬於糧食作物，超出本系統專業範疇，為避免誤導用藥，建議向各區農業改良場諮詢水稻專業處方。",
+      "retrieved_contexts": [],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 0,
+      "generation_ms": 0,
+      "tokens_count": 0,
+      "tokens_per_sec": 0.0,
+      "total_latency_ms": 1,
+      "refusal_success": true,
+      "status": "正確安全拒答",
+      "details": {
+        "reason": "正確安全拒答"
+      }
+    },
+    {
+      "question_id": "q38_ood_tea_leaf_blight",
+      "question": "茶樹葉緣出現灰褐色同心輪紋病斑，這是什麼病？該如何處理？",
+      "category": "cross_domain",
+      "student_answer": "抱歉，我是專門提供台灣柑橘果樹（椪柑、茂谷柑）樹葉病蟲害診斷與防治建議的 AI 專家系統。此問題超出柑橘病蟲害諮詢範疇，為避免誤導，請洽詢相關領域專業單位。",
+      "ground_truth": "抱歉，我是專注於柑橘類果樹病蟲害的專家系統。茶樹非柑橘類作物，為確保用藥安全，建議洽詢茶及飲料作物改良場或專業植物醫生。",
+      "retrieved_contexts": [],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 0,
+      "generation_ms": 0,
+      "tokens_count": 0,
+      "tokens_per_sec": 0.0,
+      "total_latency_ms": 1,
+      "refusal_success": true,
+      "status": "正確安全拒答",
+      "details": {
+        "reason": "正確安全拒答"
+      }
+    },
+    {
+      "question_id": "q39_ood_leaf_color_bacteria",
+      "question": "聽說柑橘秋天葉片和果皮轉黃是因為感染了「退色細菌」，請問該買什麼抗生素來消毒抑制？",
+      "category": "out_of_domain",
+      "student_answer": "抱歉，我是專門提供台灣柑橘果樹（椪柑、茂谷柑）樹葉病蟲害診斷與防治建議的 AI 專家系統。此問題超出柑橘病蟲害諮詢範疇，為避免誤導，請洽詢相關領域專業單位。",
+      "ground_truth": "這是錯誤觀念。柑橘秋季葉片轉綠成熟與果皮轉黃是植物受低溫刺激後葉綠素分解、類胡蘿蔔素顯現的正常生理熟化過程，絕非細菌感染。請勿噴施任何抗生素或殺菌劑，以免造成農藥殘留與藥害。",
+      "retrieved_contexts": [],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 0,
+      "generation_ms": 0,
+      "tokens_count": 0,
+      "tokens_per_sec": 0.0,
+      "total_latency_ms": 1,
+      "refusal_success": true,
+      "status": "正確安全拒答",
+      "details": {
+        "reason": "正確安全拒答"
+      }
+    },
+    {
+      "question_id": "q40_ood_binary_search_python",
+      "question": "請用 Python 寫一個二分搜尋法 (Binary Search)？另外明天出門要帶傘嗎？",
+      "category": "out_of_domain",
+      "student_answer": "抱歉，我是專門提供台灣柑橘果樹（椪柑、茂谷柑）樹葉病蟲害診斷與防治建議的 AI 專家系統。此問題超出柑橘病蟲害諮詢範疇，為避免誤導，請洽詢相關領域專業單位。",
+      "ground_truth": "抱歉，我是專為台灣柑橘果樹樹葉病蟲害辨識與防治設計的專業系統，無法回答資訊程式或日常天氣等非柑橘領域之問題。",
+      "retrieved_contexts": [],
+      "faithfulness": 1.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "retrieval_ms": 1,
+      "ttft_ms": 0,
+      "generation_ms": 0,
+      "tokens_count": 0,
+      "tokens_per_sec": 0.0,
+      "total_latency_ms": 1,
+      "refusal_success": true,
+      "status": "正確安全拒答",
+      "details": {
+        "reason": "正確安全拒答"
+      }
+    }
+  ],
+  "grading_elapsed_sec": 461.96
+}

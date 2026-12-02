@@ -1,0 +1,8 @@
+{
+  "02|0": {"usable": true, "misleading": false, "note": "自動提問（重複，不列入比較）；第 3 點重複第 1 點的氮肥與潛葉蛾"},
+  "02|1": {"usable": true, "misleading": false, "note": ""},
+  "02|2": {"usable": true, "misleading": false, "note": ""},
+  "07|0": {"usable": true, "misleading": false, "note": "自動提問（重複，不列入比較）"},
+  "07|1": {"usable": true, "misleading": false, "note": "題目打成「要用甚麼藥？」"},
+  "07|2": {"usable": true, "misleading": false, "note": ""}
+}

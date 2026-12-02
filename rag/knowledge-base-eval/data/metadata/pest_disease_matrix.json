@@ -1,0 +1,120 @@
+{
+  "project": "Taiwan Citrus Pest and Disease Expert System",
+  "version": "1.0.0",
+  "target_crops": [
+    {
+      "id": "crop_ponkan",
+      "name_zh": "椪柑",
+      "name_en": "Ponkan Mandarin",
+      "scientific_name": "Citrus poonensis Hort. ex Tanaka",
+      "aliases": ["寬皮柑", "椪柑"]
+    },
+    {
+      "id": "crop_murcott",
+      "name_zh": "茂谷柑",
+      "name_en": "Murcott Tangor",
+      "scientific_name": "Citrus reticulata × Citrus sinensis",
+      "aliases": ["谷茂乾", "蜜柑", "蜜柑桔橙"]
+    }
+  ],
+  "diseases": [
+    {
+      "id": "disease_citrus_canker",
+      "name_zh": "柑橘潰瘍病",
+      "name_en": "Citrus Canker",
+      "pathogen": "Xanthomonas citri subsp. citri (細菌)",
+      "affected_parts": ["葉片", "新梢", "果實"],
+      "key_symptoms": ["火山口狀木栓化隆起", "中央破裂", "黃色暈環 (Yellow Halo)", "兩面隆起"],
+      "peak_months": [4, 5, 6, 7, 8, 9],
+      "risk_factors": ["潛葉蛾傷口", "颱風暴雨", "迎風摩擦"],
+      "ipm_practices": ["新梢期防治潛葉蛾", "迎風面設防風林", "冬季剪除病枝消毒工具"],
+      "recommended_chemicals": ["77% 氫氧化銅可濕性粉劑 800-1000倍", "27.12% 三鹽基硫酸銅水懸劑 500-800倍", "4-4式波爾多液", "81.3% 嘉賜銅可濕性粉劑 1000倍"]
+    },
+    {
+      "id": "disease_greasy_spot",
+      "name_zh": "柑橘油斑病 (脂點黃斑病)",
+      "name_en": "Citrus Greasy Spot",
+      "pathogen": "Mycosphaerella citri (真菌)",
+      "affected_parts": ["葉片背面", "果實"],
+      "key_symptoms": ["葉背黃褐色油漬狀小斑點", "葉背凸起粗糙顆粒", "正面對應黃斑", "引發秋季大量落葉"],
+      "peak_months": [6, 7, 8, 9, 10],
+      "risk_factors": ["地面落葉腐生越冬", "高溫多濕(>90%濕度)", "樹勢衰弱缺肥"],
+      "ipm_practices": ["徹底掃除並掩埋落葉(初次感染源)", "適度修剪通風透光", "加強基肥強健樹勢"],
+      "recommended_chemicals": ["80% 鋅錳乃浦可濕性粉劑 400-500倍", "4-4式波爾多液", "33.5% 快得寧水懸劑 1000倍"]
+    },
+    {
+      "id": "disease_melanose",
+      "name_zh": "柑橘黑點病 (蒂腐病原)",
+      "name_en": "Citrus Melanose",
+      "pathogen": "Diaporthe citri (無性世代: Phomopsis citri) (真菌)",
+      "affected_parts": ["葉片", "新梢", "幼果", "成熟果實"],
+      "key_symptoms": ["黑褐色細小硬質砂粒狀突起", "觸摸有砂紙般粗糙感", "水流狀或淚斑狀排列 (Tear-staining)", "果皮黑點病斑"],
+      "peak_months": [4, 5, 6, 7, 8],
+      "risk_factors": ["樹冠枯死枝條產孢", "梅雨及颱風雨水飛濺", "老果園通風不良"],
+      "ipm_practices": ["徹底剪除樹上所有枯枝並移出果園銷毀(最核心措施)", "落花後及雨季前定期防護", "修剪改善通風採光"],
+      "recommended_chemicals": ["80% 鋅錳乃浦可濕性粉劑 400-500倍", "70% 甲基多保淨可濕性粉劑 1000倍", "50% 免賴得可濕性粉劑 1500倍", "23% 亞托敏水分散性粒劑 2000-3000倍"]
+    },
+    {
+      "id": "disease_sooty_mold",
+      "name_zh": "柑橘煤煙病 (煤病)",
+      "name_en": "Citrus Sooty Mold",
+      "pathogen": "Capnodium citri / Meliola spp. 等 (腐生性真菌)",
+      "affected_parts": ["葉片正面", "果實表面", "枝條"],
+      "key_symptoms": ["表面黑色粉煤狀或絨毛狀薄膜", "阻礙光合作用", "可用水搓拭剝離", "底下葉肉組織無壞死"],
+      "peak_months": [3, 4, 5, 6, 9, 10, 11],
+      "risk_factors": ["刺吸式害蟲(蚜蟲/介殼蟲/粉蝨)排泄蜜露", "螞蟻共生保護", "樹冠內部陰暗鬱閉"],
+      "ipm_practices": ["治煤先治蟲(消滅蜜露來源害蟲)", "樹幹塗膠阻斷螞蟻", "高壓水柱清洗或噴施礦物油軟化煤層"],
+      "recommended_chemicals": ["防治害蟲用: 20% 亞滅培水溶性粉劑 4000倍", "10% 益達胺水懸劑 3000-4000倍", "95% 窄域油/礦物油 300-500倍"]
+    }
+  ],
+  "pests": [
+    {
+      "id": "pest_citrus_leafminer",
+      "name_zh": "柑橘潛葉蛾 (潛葉蟲)",
+      "name_en": "Citrus Leafminer",
+      "scientific_name": "Phyllocnistis citrella Stainton",
+      "order_family": "鱗翅目 潛葉蛾科",
+      "affected_parts": ["春梢嫩葉", "夏梢嫩葉", "秋梢嫩葉"],
+      "key_symptoms": ["表皮下蜿蜒銀白色反光隧道(地圖狀)", "葉緣捲曲包裹化蛹", "新葉嚴重皺縮扭曲硬化", "造成傷口誘發潰瘍病"],
+      "peak_months": [4, 5, 6, 7, 8, 9, 10],
+      "ipm_practices": ["統一抽梢與抹除零星夏秋梢(抹芽控梢)", "新梢抽生0.5~2公分時把握時機噴藥", "保育寄生蜂與草蛉天敵"],
+      "recommended_chemicals": ["2% 阿巴汀乳劑 2000-3000倍", "5% 賽滅寧乳劑 1500倍", "20% 亞滅培水溶性粉劑 4000倍", "10% 撲芬諾乳劑 1000倍"]
+    },
+    {
+      "id": "pest_thrips",
+      "name_zh": "柑橘小黃薊馬",
+      "name_en": "Yellow Tea Thrips / Citrus Thrips",
+      "scientific_name": "Scirtothrips dorsalis Hood",
+      "order_family": "纓翅目 薊馬科",
+      "affected_parts": ["春梢嫩芽", "花器", "幼果果蒂果皮"],
+      "key_symptoms": ["幼葉葉脈兩側灰白銼傷條斑", "新葉向上扭曲反捲皺縮變厚", "幼果果蒂周圍圓環狀銀灰色木栓化銹斑"],
+      "peak_months": [3, 4, 5, 6, 9, 10, 11],
+      "ipm_practices": ["懸掛黃色黏蟲紙監測警戒(3~5隻/張即施藥)", "乾燥季節清晨上方噴灌增濕抑制", "開花前與謝花期重點防護"],
+      "recommended_chemicals": ["10% 賜諾騰水懸劑 3000-4000倍", "2.5% 賜諾殺水懸劑 1000-1500倍", "20% 達特南水溶性粒劑 3000倍", "20% 亞滅培 4000倍"]
+    },
+    {
+      "id": "pest_aphids",
+      "name_zh": "柑橘蚜蟲類 (熱帶橘蚜 / 繡線菊蚜)",
+      "name_en": "Citrus Aphids",
+      "scientific_name": "Toxoptera citricida / Aphis spiraecola",
+      "order_family": "半翅目 蚜科",
+      "affected_parts": ["春梢嫩芽", "幼葉背面", "花蕾", "嫩梢頂端"],
+      "key_symptoms": ["密集聚生於嫩梢吸食", "新葉向下凹凸捲縮畸形", "分泌大量透明蜜露誘發煤煙病", "傳播柑橘衰退病毒(CTV)"],
+      "peak_months": [2, 3, 4, 5, 10, 11],
+      "ipm_practices": ["萌芽期懸掛黃色黏蟲紙誘殺", "抹除多餘無效嫩梢", "阻斷螞蟻上樹", "保護瓢蟲與草蛉幼蟲(蚜獅)"],
+      "recommended_chemicals": ["20% 亞滅培水溶性粉劑 4000倍", "9.6% 益達胺溶液 1500倍", "50% 派滅芬水分散性粒劑 2000倍", "苦楝油 500倍 / 脂肪酸鉀鹽"]
+    },
+    {
+      "id": "pest_scale_insects",
+      "name_zh": "柑橘介殼蟲類 (粉介殼蟲 / 吹綿介殼蟲 / 圓介殼蟲)",
+      "name_en": "Citrus Scale Insects & Mealybugs",
+      "scientific_name": "Planococcus citri / Icerya purchasi / Aonidiella aurantii",
+      "order_family": "半翅目 介殼蟲總科",
+      "affected_parts": ["老葉及嫩葉葉背", "枝幹樹皮裂縫", "果蒂凹陷處", "果實表面"],
+      "key_symptoms": ["白色蠟粉棉絮狀或硬盾殼固著", "葉片失綠黃化枯死", "大量蜜露引發全株煤煙病", "果皮表面殘留白色或紅褐色硬殼損害外觀"],
+      "peak_months": [4, 5, 6, 9, 10, 11],
+      "ipm_practices": ["冬季精細修剪開天窗通風採光", "主幹高壓水柱沖洗或硬刷刷除", "保育與釋放澳洲瓢蟲與孟氏隱唇瓢蟲", "阻斷共生螞蟻"],
+      "recommended_chemicals": ["掌握初孵若蟲爬行期用藥", "95% 窄域油/礦物油 300-500倍 (物理窒息無抗藥性)", "40% 滅大松乳劑 1000倍 (休眠清園)", "10% 撲芬諾乳劑 1000倍", "20% 達特南水溶性粒劑 3000倍"]
+    }
+  ]
+}

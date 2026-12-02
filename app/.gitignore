@@ -1,0 +1,79 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+.env
+.env.*
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Android Gradle / Kotlin build outputs (not covered by /build/ above)
+/android/build/
+/android/app/build/
+/android/.kotlin/
+
+# ==========================================
+# 模型權重（超過 GitHub 單檔 100 MB 上限，不進版控）
+# 取得方式見 README.md「模型權重」一節
+# ==========================================
+# Qwen2.5-0.5B-Instruct Q4_K_M（491 MB）
+*.gguf
+
+# 預防日後誤加入的大型權重格式
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# 階段性評測的相關度輸入（5 MB），可由 tools/sft/metrics_items.py 重建
+tools/sft/runs/stage_0810/rel_items.jsonl
+
+# ==========================================
+# 正式簽章金鑰（0.10.0 起）：金鑰檔與密碼都不進版控，金鑰放在 repo 外並另外備份
+# android/.gitignore 也有同樣的規則，這裡防止放在其他資料夾時被誤加入
+# ==========================================
+*.jks
+*.keystore
+key.properties

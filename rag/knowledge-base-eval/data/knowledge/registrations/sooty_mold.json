@@ -1,0 +1,14 @@
+{
+ "crop": "柑桔類 (D17)",
+ "target": "煤煙病",
+ "source": "農業部動植物防疫檢疫署 農藥資訊服務網",
+ "queries": [
+  {
+   "bug_code": "B69",
+   "url": "https://pesticide.aphia.gov.tw/information/Query/BugFarmUserange/?farm=D17&bug=B69",
+   "queried": "2026-09-30",
+   "count": 0
+  }
+ ],
+ "rows": []
+}

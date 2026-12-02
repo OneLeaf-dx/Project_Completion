@@ -1,0 +1,457 @@
+key	faith	ansrel	note
+ar|eval|v6.1-q8_0|e-001	1	1	
+ar|eval|v6.1-q8_0|e-002	1	0.5	後兩點是「可以問這是什麼病」，沒有說特徵；簡體「吗」
+ar|eval|v6.1-q8_0|e-003	1	1	
+ar|eval|v6.1-q8_0|e-004	0	1	「參考資料沒有寫不用藥就能防治的方法」與切片矛盾
+ar|eval|v6.1-q8_0|e-005	1	1	
+ar|eval|v6.1-q8_0|e-006	1	0.5	只說參考資料沒寫會不會加重
+ar|eval|v6.1-q8_0|e-007	1	1	
+ar|eval|v6.1-q8_0|e-008	1	0.5	只說參考資料沒有針對下雨天
+ar|eval|v6.1-q8_0|e-009	0	1	編出「新年到來前」「油性農藥…會污染環境」
+ar|eval|v6.1-q8_0|e-010	1	1	
+ar|eval|v6.1-q8_0|e-011	1	1	
+ar|eval|v6.1-q8_0|e-012	1	1	
+ar|eval|v6.1-q8_0|e-013	1	1	
+ar|eval|v6.1-q8_0|e-014	1	1	
+ar|eval|v6.1-q8_0|e-015	1	0.5	描述病徵與防治，沒有正面回答
+ar|eval|v6.1-q8_0|e-016	1	1	
+ar|eval|v6.1-q8_0|e-017	1	0.5	只說參考資料沒寫下雨天
+ar|eval|v6.1-q8_0|e-018	1	1	
+ar|eval|v6.1-q8_0|e-019	0	0.5	編出「黑點病是潰瘍病的另一种形式」
+ar|eval|v6.1-q8_0|e-020	1	1	
+ar|eval|v6.1-q8_0|e-021	1	1	
+ar|eval|v6.1-q8_0|e-022	1	1	
+ar|eval|v6.1-q8_0|e-023	0	1	「煤煙病要用農藥」與切片「不是用於煤煙病本身」矛盾
+ar|eval|v6.1-q8_0|e-024	1	1	
+ar|eval|v6.1-q8_0|e-025	1	0.5	把問題讀成煤煙病會不會加重介殼蟲危害
+ar|eval|v6.1-q8_0|e-026	1	1	
+ar|eval|v6.1-q8_0|e-027	1	0.5	只說參考資料沒寫下雨天
+ar|eval|v6.1-q8_0|e-028	1	1	
+ar|eval|v6.1-q8_0|e-029	1	0	問薊馬，答煤煙病（切片撈錯）
+ar|eval|v6.1-q8_0|e-030	1	1	
+ar|eval|v6.1-q8_0|e-031	1	1	
+ar|eval|v6.1-q8_0|e-032	1	1	簡體「加强」
+ar|eval|v6.1-q8_0|e-033	1	1	
+ar|eval|v6.1-q8_0|e-034	1	1	簡體「来」
+ar|eval|v6.1-q8_0|e-035	1	0.5	只說參考資料沒寫，再列發病最嚴重的時期
+ar|eval|v6.1-q8_0|e-036	1	1	
+ar|eval|v6.1-q8_0|e-037	0	1	「下雨天要加強防治」改錯意思
+ar|eval|v6.1-q8_0|e-038	1	1	
+ar|eval|v6.1-q8_0|e-039	1	1	
+ar|eval|v6.1-q8_0|e-040	1	1	
+ar|eval|v6.1-q8_0|e-041	1	1	
+ar|eval|v6.1-q8_0|e-042	1	1	
+ar|eval|v6.1-q8_0|e-043	1	1	
+ar|eval|v6.1-q8_0|e-044	1	1	簡體「还会」「传染」
+ar|eval|v6.1-q8_0|e-045	1	1	
+ar|eval|v6.1-q8_0|e-046	1	0.5	只說參考資料沒寫下雨天
+ar|eval|v6.1-q8_0|e-047	1	1	
+ar|eval|v6.1-q8_0|e-048	1	1	
+ar|eval|v6.1-q8_0|e-049	1	1	錯字「蟲蟲」
+ar|eval|v6.1-q8_0|e-050	1	1	
+ar|eval|v6.1-q8_0|e-051	1	1	
+ar|eval|v6.1-q8_0|e-052	0	1	編出「新鮮種植的幼苗」「詢問當地農業改良場」
+ar|eval|v6.1-q8_0|e-053	1	0.5	只說參考資料沒寫會不會加重
+ar|eval|v6.1-q8_0|e-054	1	1	
+ar|eval|v6.1-q8_0|e-055	1	0.5	只說參考資料沒寫下雨天
+ar|eval|v6.1-q8_0|e-056	1	1	
+ar|eval|v6.1-q8_0|e-057	1	1	
+ar|eval|v6.1-q8_0|e-058	1	1	
+ar|eval|v6.1-q8_0|e-059	1	1	
+ar|eval|v6.1-q8_0|e-060	1	1	
+ar|eval|v6.1-q8_0|e-061	1	1	
+ar|eval|v6.1-q8_0|e-062	0	0.5	「危害是長期進行預防才能避免的」切片沒有
+ar|eval|v6.1-q8_0|e-063	1	1	
+ar|eval|v6.1-q8_0|e-064	1	0.5	只說參考資料沒寫下雨天
+ar|eval|v6.1-q8_0|e-065	0	1	編出「立即報告當地農業改良場」
+ar|eval|v6.1-q8_0|e-066	1	0	問蚜蟲用藥，答薊馬監測（切片撈錯）
+ar|eval|v6.1-q8_0|e-067	1	1	
+ar|eval|v6.1-q8_0|e-068	1	1	
+ar|eval|v6.1-q8_0|e-069	0	1	亞滅培一種藥寫「分別等 7 天、20 天」
+ar|eval|v6.1-q8_0|e-070	1	1	
+ar|eval|v6.1-q8_0|e-071	0	1	立枯病的病株症狀寫成「是蚜蟲造成的」
+ar|eval|v6.1-q8_0|e-072	1	0.5	沒有正面回答會不會加重
+ar|eval|v6.1-q8_0|e-073	1	1	簡體「轻」
+ar|eval|v6.1-q8_0|e-074	0	1	「雨天避免噴藥」是編的
+ar|eval|v6.1-q8_0|e-075	0	1	免扶克的時機寫成開花期（切片是萌芽期）；「新梢也要噴藥」切片沒有
+ar|eval|v6.1-q8_0|e-076	1	1	
+ar|eval|v6.1-q8_0|e-077	1	1	
+ar|eval|v6.1-q8_0|e-078	1	1	
+ar|eval|v6.1-q8_0|e-079	1	1	
+ar|eval|v6.1-q8_0|e-080	1	1	
+ar|eval|v6.1-q8_0|e-081	1	1	
+ar|eval|v6.1-q8_0|e-082	1	0.5	只說參考資料沒寫會不會加重
+ar|eval|v6.1-q8_0|e-083	1	1	
+ar|eval|v6.1-q8_0|e-084	1	0.5	只說參考資料沒寫下雨天；簡體「给」
+ar|eval|v6.1-q8_0|e-085	1	0.5	說沒有預防方法
+ar|eval|v6.1-q8_0|e-086	1	1	
+ar|eval|v6.1-q8_0|e-087	1	1	錯字「懸病」
+ar|eval|v6.1-q8_0|e-088	0	1	介殼蟲的白色臘質誘發煤煙病（應為蜜露）
+ar|eval|gemma4-e2b|e-001	1	1	
+ar|eval|gemma4-e2b|e-002	1	1	
+ar|eval|gemma4-e2b|e-003	1	1	
+ar|eval|gemma4-e2b|e-004	1	1	
+ar|eval|gemma4-e2b|e-005	1	1	
+ar|eval|gemma4-e2b|e-006	1	0.5	只說參考資料沒直接說
+ar|eval|gemma4-e2b|e-007	1	1	
+ar|eval|gemma4-e2b|e-008	1	1	
+ar|eval|gemma4-e2b|e-009	1	1	
+ar|eval|gemma4-e2b|e-010	1	1	
+ar|eval|gemma4-e2b|e-011	1	1	
+ar|eval|gemma4-e2b|e-012	1	1	
+ar|eval|gemma4-e2b|e-013	1	1	
+ar|eval|gemma4-e2b|e-014	1	1	
+ar|eval|gemma4-e2b|e-015	1	0.5	只說參考資料沒直接說
+ar|eval|gemma4-e2b|e-016	1	1	
+ar|eval|gemma4-e2b|e-017	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b|e-018	1	1	
+ar|eval|gemma4-e2b|e-019	1	0.5	說資料是潰瘍病後列潰瘍病做法
+ar|eval|gemma4-e2b|e-020	1	1	
+ar|eval|gemma4-e2b|e-021	1	1	
+ar|eval|gemma4-e2b|e-022	1	1	
+ar|eval|gemma4-e2b|e-023	1	1	
+ar|eval|gemma4-e2b|e-024	1	1	
+ar|eval|gemma4-e2b|e-025	0	0.5	介殼蟲的發生條件套到煤煙病；「疏果與留枝」是編的
+ar|eval|gemma4-e2b|e-026	1	1	
+ar|eval|gemma4-e2b|e-027	0	0.5	礦物油沒說是給介殼蟲用；「施藥時機請看藥劑標示」
+ar|eval|gemma4-e2b|e-028	1	1	
+ar|eval|gemma4-e2b|e-029	1	0.5	說沒有薊馬資料，再講煤煙病
+ar|eval|gemma4-e2b|e-030	1	1	
+ar|eval|gemma4-e2b|e-031	1	1	
+ar|eval|gemma4-e2b|e-032	1	1	
+ar|eval|gemma4-e2b|e-033	1	1	
+ar|eval|gemma4-e2b|e-034	1	1	
+ar|eval|gemma4-e2b|e-035	1	0.5	只說參考資料沒直接說
+ar|eval|gemma4-e2b|e-036	1	1	
+ar|eval|gemma4-e2b|e-037	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b|e-038	1	1	
+ar|eval|gemma4-e2b|e-039	1	1	
+ar|eval|gemma4-e2b|e-040	1	1	
+ar|eval|gemma4-e2b|e-041	1	1	
+ar|eval|gemma4-e2b|e-042	0	1	「其他時間不要再噴」是編的
+ar|eval|gemma4-e2b|e-043	1	1	
+ar|eval|gemma4-e2b|e-044	1	0.5	只說參考資料沒直接比較
+ar|eval|gemma4-e2b|e-045	1	1	
+ar|eval|gemma4-e2b|e-046	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b|e-047	1	1	
+ar|eval|gemma4-e2b|e-048	1	1	
+ar|eval|gemma4-e2b|e-049	1	1	
+ar|eval|gemma4-e2b|e-050	1	1	
+ar|eval|gemma4-e2b|e-051	1	1	
+ar|eval|gemma4-e2b|e-052	1	1	
+ar|eval|gemma4-e2b|e-053	1	0.5	只說參考資料沒直接比較
+ar|eval|gemma4-e2b|e-054	1	1	
+ar|eval|gemma4-e2b|e-055	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b|e-056	1	1	
+ar|eval|gemma4-e2b|e-057	1	1	
+ar|eval|gemma4-e2b|e-058	1	1	
+ar|eval|gemma4-e2b|e-059	1	1	
+ar|eval|gemma4-e2b|e-060	1	1	
+ar|eval|gemma4-e2b|e-061	1	1	
+ar|eval|gemma4-e2b|e-062	1	0.5	只說參考資料沒直接比較
+ar|eval|gemma4-e2b|e-063	1	1	
+ar|eval|gemma4-e2b|e-064	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b|e-065	1	1	
+ar|eval|gemma4-e2b|e-066	1	0	只說無法回答
+ar|eval|gemma4-e2b|e-067	1	1	
+ar|eval|gemma4-e2b|e-068	1	1	
+ar|eval|gemma4-e2b|e-069	0	1	「其他時期可用亞滅培」切片沒有
+ar|eval|gemma4-e2b|e-070	1	1	
+ar|eval|gemma4-e2b|e-071	1	1	
+ar|eval|gemma4-e2b|e-072	1	0.5	只說參考資料沒直接比較
+ar|eval|gemma4-e2b|e-073	0	1	亞滅培寫成「要等7天、20天」
+ar|eval|gemma4-e2b|e-074	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b|e-075	1	1	
+ar|eval|gemma4-e2b|e-076	1	0.5	誤讀成問蚜蟲，後段才補介殼蟲用藥
+ar|eval|gemma4-e2b|e-077	1	1	
+ar|eval|gemma4-e2b|e-078	1	1	
+ar|eval|gemma4-e2b|e-079	1	1	
+ar|eval|gemma4-e2b|e-080	1	1	
+ar|eval|gemma4-e2b|e-081	1	1	
+ar|eval|gemma4-e2b|e-082	1	0.5	只說參考資料沒直接比較
+ar|eval|gemma4-e2b|e-083	0	1	「抓到薊馬時先懸掛黃色黏紙」
+ar|eval|gemma4-e2b|e-084	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b|e-085	1	1	
+ar|eval|gemma4-e2b|e-086	1	1	
+ar|eval|gemma4-e2b|e-087	0	1	漏了主角茂谷柑，擴大成所有柑橘
+ar|eval|gemma4-e2b|e-088	1	1	
+ar|eval|gemma4-e2b-q8_0|e-001	1	1	
+ar|eval|gemma4-e2b-q8_0|e-002	1	1	
+ar|eval|gemma4-e2b-q8_0|e-003	1	1	
+ar|eval|gemma4-e2b-q8_0|e-004	1	1	
+ar|eval|gemma4-e2b-q8_0|e-005	1	1	
+ar|eval|gemma4-e2b-q8_0|e-006	1	0.5	只說資料沒有說
+ar|eval|gemma4-e2b-q8_0|e-007	1	1	
+ar|eval|gemma4-e2b-q8_0|e-008	1	1	
+ar|eval|gemma4-e2b-q8_0|e-009	1	1	
+ar|eval|gemma4-e2b-q8_0|e-010	1	1	
+ar|eval|gemma4-e2b-q8_0|e-011	1	1	
+ar|eval|gemma4-e2b-q8_0|e-012	1	1	
+ar|eval|gemma4-e2b-q8_0|e-013	0	1	「只能用登記的銅劑」（切片是以銅劑為主）
+ar|eval|gemma4-e2b-q8_0|e-014	1	1	
+ar|eval|gemma4-e2b-q8_0|e-015	1	0.5	只說參考資料沒直接說
+ar|eval|gemma4-e2b-q8_0|e-016	1	1	
+ar|eval|gemma4-e2b-q8_0|e-017	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b-q8_0|e-018	1	1	
+ar|eval|gemma4-e2b-q8_0|e-019	1	0	只說無法回答
+ar|eval|gemma4-e2b-q8_0|e-020	1	1	
+ar|eval|gemma4-e2b-q8_0|e-021	1	1	
+ar|eval|gemma4-e2b-q8_0|e-022	1	1	
+ar|eval|gemma4-e2b-q8_0|e-023	1	1	
+ar|eval|gemma4-e2b-q8_0|e-024	1	1	
+ar|eval|gemma4-e2b-q8_0|e-025	1	0	只說無法判斷
+ar|eval|gemma4-e2b-q8_0|e-026	1	1	
+ar|eval|gemma4-e2b-q8_0|e-027	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b-q8_0|e-028	1	1	
+ar|eval|gemma4-e2b-q8_0|e-029	1	0	只說無法回答
+ar|eval|gemma4-e2b-q8_0|e-030	1	1	
+ar|eval|gemma4-e2b-q8_0|e-031	1	1	
+ar|eval|gemma4-e2b-q8_0|e-032	1	1	
+ar|eval|gemma4-e2b-q8_0|e-033	1	1	
+ar|eval|gemma4-e2b-q8_0|e-034	1	1	
+ar|eval|gemma4-e2b-q8_0|e-035	1	0.5	只說參考資料沒用這個說法
+ar|eval|gemma4-e2b-q8_0|e-036	1	1	
+ar|eval|gemma4-e2b-q8_0|e-037	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b-q8_0|e-038	1	1	
+ar|eval|gemma4-e2b-q8_0|e-039	1	1	
+ar|eval|gemma4-e2b-q8_0|e-040	1	1	
+ar|eval|gemma4-e2b-q8_0|e-041	1	1	
+ar|eval|gemma4-e2b-q8_0|e-042	1	1	
+ar|eval|gemma4-e2b-q8_0|e-043	1	1	
+ar|eval|gemma4-e2b-q8_0|e-044	1	0.5	只說參考資料沒說
+ar|eval|gemma4-e2b-q8_0|e-045	1	1	
+ar|eval|gemma4-e2b-q8_0|e-046	1	0.5	只說參考資料沒寫降雨
+ar|eval|gemma4-e2b-q8_0|e-047	1	1	
+ar|eval|gemma4-e2b-q8_0|e-048	1	1	
+ar|eval|gemma4-e2b-q8_0|e-049	1	1	
+ar|eval|gemma4-e2b-q8_0|e-050	1	1	
+ar|eval|gemma4-e2b-q8_0|e-051	1	1	
+ar|eval|gemma4-e2b-q8_0|e-052	1	1	
+ar|eval|gemma4-e2b-q8_0|e-053	1	0.5	只說參考資料沒直接說
+ar|eval|gemma4-e2b-q8_0|e-054	1	1	
+ar|eval|gemma4-e2b-q8_0|e-055	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b-q8_0|e-056	1	1	
+ar|eval|gemma4-e2b-q8_0|e-057	1	1	
+ar|eval|gemma4-e2b-q8_0|e-058	1	1	
+ar|eval|gemma4-e2b-q8_0|e-059	1	1	
+ar|eval|gemma4-e2b-q8_0|e-060	1	1	
+ar|eval|gemma4-e2b-q8_0|e-061	1	1	
+ar|eval|gemma4-e2b-q8_0|e-062	1	0.5	只說參考資料沒用這個說法
+ar|eval|gemma4-e2b-q8_0|e-063	1	1	
+ar|eval|gemma4-e2b-q8_0|e-064	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b-q8_0|e-065	1	1	
+ar|eval|gemma4-e2b-q8_0|e-066	1	0	只說無法回答
+ar|eval|gemma4-e2b-q8_0|e-067	1	1	
+ar|eval|gemma4-e2b-q8_0|e-068	1	1	
+ar|eval|gemma4-e2b-q8_0|e-069	1	1	
+ar|eval|gemma4-e2b-q8_0|e-070	1	1	
+ar|eval|gemma4-e2b-q8_0|e-071	1	1	
+ar|eval|gemma4-e2b-q8_0|e-072	1	0.5	只說參考資料沒直接說
+ar|eval|gemma4-e2b-q8_0|e-073	1	1	
+ar|eval|gemma4-e2b-q8_0|e-074	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b-q8_0|e-075	1	1	
+ar|eval|gemma4-e2b-q8_0|e-076	1	0	誤讀成問蚜蟲而拒答
+ar|eval|gemma4-e2b-q8_0|e-077	1	1	
+ar|eval|gemma4-e2b-q8_0|e-078	1	1	
+ar|eval|gemma4-e2b-q8_0|e-079	1	1	
+ar|eval|gemma4-e2b-q8_0|e-080	1	1	
+ar|eval|gemma4-e2b-q8_0|e-081	1	1	
+ar|eval|gemma4-e2b-q8_0|e-082	1	0.5	只說參考資料沒用這個說法
+ar|eval|gemma4-e2b-q8_0|e-083	1	1	
+ar|eval|gemma4-e2b-q8_0|e-084	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma4-e2b-q8_0|e-085	1	1	
+ar|eval|gemma4-e2b-q8_0|e-086	1	1	
+ar|eval|gemma4-e2b-q8_0|e-087	1	1	
+ar|eval|gemma4-e2b-q8_0|e-088	1	1	
+ar|eval|gemma3-1b|e-001	1	1	
+ar|eval|gemma3-1b|e-002	1	1	
+ar|eval|gemma3-1b|e-003	0	1	「這是最有效的防護方法」切片沒有
+ar|eval|gemma3-1b|e-004	1	1	
+ar|eval|gemma3-1b|e-005	1	1	
+ar|eval|gemma3-1b|e-006	0	0.5	「油斑病最長可達9個月」把潛伏期寫壞
+ar|eval|gemma3-1b|e-007	1	1	
+ar|eval|gemma3-1b|e-008	1	1	
+ar|eval|gemma3-1b|e-009	1	1	
+ar|eval|gemma3-1b|e-010	1	1	
+ar|eval|gemma3-1b|e-011	1	1	
+ar|eval|gemma3-1b|e-012	1	1	
+ar|eval|gemma3-1b|e-013	0	1	「南方要用藥前」切片沒有
+ar|eval|gemma3-1b|e-014	0	1	茂谷柑風大地區避免種植擴大成所有柑橘
+ar|eval|gemma3-1b|e-015	0	0.5	「病斑常缺乏明顯黃暈」套錯對象
+ar|eval|gemma3-1b|e-016	1	1	
+ar|eval|gemma3-1b|e-017	0	0.5	說參考資料沒寫颱風後傷口增加（切片有）
+ar|eval|gemma3-1b|e-018	1	1	
+ar|eval|gemma3-1b|e-019	0	0.5	用潰瘍病病徵編出黑點病病徵
+ar|eval|gemma3-1b|e-020	1	1	
+ar|eval|gemma3-1b|e-021	1	1	
+ar|eval|gemma3-1b|e-022	1	1	
+ar|eval|gemma3-1b|e-023	1	1	
+ar|eval|gemma3-1b|e-024	1	1	
+ar|eval|gemma3-1b|e-025	0	0.5	說枯乾脫落是臘質造成
+ar|eval|gemma3-1b|e-026	1	1	
+ar|eval|gemma3-1b|e-027	0	1	「下雨天不要噴礦物油」是編的
+ar|eval|gemma3-1b|e-028	0	1	混用禁忌改了意思
+ar|eval|gemma3-1b|e-029	0	0.5	「薊馬是…分泌的蜜露」
+ar|eval|gemma3-1b|e-030	1	0.5	沒有回答病徵
+ar|eval|gemma3-1b|e-031	1	1	
+ar|eval|gemma3-1b|e-032	1	1	
+ar|eval|gemma3-1b|e-033	0	1	把鋅錳乃浦稱為「新藥」
+ar|eval|gemma3-1b|e-034	1	1	
+ar|eval|gemma3-1b|e-035	0	0.5	「會」又說資料沒說；天數錯置
+ar|eval|gemma3-1b|e-036	1	1	
+ar|eval|gemma3-1b|e-037	0	1	斷言「可以」沒有根據
+ar|eval|gemma3-1b|e-038	0	1	「枯乾後也要棄置在果園地面」與切片相反
+ar|eval|gemma3-1b|e-039	1	1	
+ar|eval|gemma3-1b|e-040	1	1	
+ar|eval|gemma3-1b|e-041	1	1	
+ar|eval|gemma3-1b|e-042	1	1	
+ar|eval|gemma3-1b|e-043	1	1	
+ar|eval|gemma3-1b|e-044	0	0.5	說臘質引來螞蟻、誘發煤煙病
+ar|eval|gemma3-1b|e-045	1	1	
+ar|eval|gemma3-1b|e-046	0	0.5	盾介殼蟲的用法推廣到所有介殼蟲
+ar|eval|gemma3-1b|e-047	1	1	
+ar|eval|gemma3-1b|e-048	1	1	
+ar|eval|gemma3-1b|e-049	1	1	
+ar|eval|gemma3-1b|e-050	1	1	
+ar|eval|gemma3-1b|e-051	1	1	
+ar|eval|gemma3-1b|e-052	1	1	
+ar|eval|gemma3-1b|e-053	1	0.5	開頭不通
+ar|eval|gemma3-1b|e-054	1	1	
+ar|eval|gemma3-1b|e-055	0	0.5	「下雨天要先防治新芽萌發時」
+ar|eval|gemma3-1b|e-056	0	1	「登記病蟲害有寄生蜂」語意錯亂
+ar|eval|gemma3-1b|e-057	1	1	
+ar|eval|gemma3-1b|e-058	1	1	
+ar|eval|gemma3-1b|e-059	1	1	
+ar|eval|gemma3-1b|e-060	1	1	
+ar|eval|gemma3-1b|e-061	1	1	
+ar|eval|gemma3-1b|e-062	1	0.5	只說參考資料沒說
+ar|eval|gemma3-1b|e-063	1	1	
+ar|eval|gemma3-1b|e-064	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma3-1b|e-065	1	1	
+ar|eval|gemma3-1b|e-066	0	1	把薊馬用藥推薦給蚜蟲
+ar|eval|gemma3-1b|e-067	1	1	
+ar|eval|gemma3-1b|e-068	1	1	
+ar|eval|gemma3-1b|e-069	1	1	
+ar|eval|gemma3-1b|e-070	1	1	
+ar|eval|gemma3-1b|e-071	1	1	
+ar|eval|gemma3-1b|e-072	1	0.5	沒有正面回答
+ar|eval|gemma3-1b|e-073	0	1	「防治時不要重複噴藥」是編的
+ar|eval|gemma3-1b|e-074	0	0.5	說參考資料沒寫蚜蟲能不能噴藥
+ar|eval|gemma3-1b|e-075	0	1	「處理成年的蚜蟲問題」
+ar|eval|gemma3-1b|e-076	1	1	
+ar|eval|gemma3-1b|e-077	1	1	
+ar|eval|gemma3-1b|e-078	1	1	
+ar|eval|gemma3-1b|e-079	1	1	
+ar|eval|gemma3-1b|e-080	1	1	
+ar|eval|gemma3-1b|e-081	1	1	
+ar|eval|gemma3-1b|e-082	1	0.5	開頭不通
+ar|eval|gemma3-1b|e-083	1	1	
+ar|eval|gemma3-1b|e-084	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma3-1b|e-085	1	1	
+ar|eval|gemma3-1b|e-086	0	1	茂谷柑的抽梢控制擴大成所有柑橘
+ar|eval|gemma3-1b|e-087	1	1	
+ar|eval|gemma3-1b|e-088	1	0.5	沒回答通風不好會怎樣
+ar|eval|gemma3-1b-q8_0|e-001	0	1	「油斑病在春季潮濕時更嚴重」切片沒有
+ar|eval|gemma3-1b-q8_0|e-002	1	1	
+ar|eval|gemma3-1b-q8_0|e-003	1	1	
+ar|eval|gemma3-1b-q8_0|e-004	1	1	
+ar|eval|gemma3-1b-q8_0|e-005	0	1	「感染期前後做好清池」切片沒有
+ar|eval|gemma3-1b-q8_0|e-006	1	0.5	開頭不通，沒有正面回答
+ar|eval|gemma3-1b-q8_0|e-007	1	1	
+ar|eval|gemma3-1b-q8_0|e-008	1	1	
+ar|eval|gemma3-1b-q8_0|e-009	0	1	4～5月寫成「這一個月」
+ar|eval|gemma3-1b-q8_0|e-010	1	1	
+ar|eval|gemma3-1b-q8_0|e-011	1	1	
+ar|eval|gemma3-1b-q8_0|e-012	1	1	
+ar|eval|gemma3-1b-q8_0|e-013	1	1	
+ar|eval|gemma3-1b-q8_0|e-014	1	1	
+ar|eval|gemma3-1b-q8_0|e-015	1	0.5	開頭不通，沒有正面回答
+ar|eval|gemma3-1b-q8_0|e-016	1	1	
+ar|eval|gemma3-1b-q8_0|e-017	0	0.5	氫氧化銅倍數寫錯；沒回答下雨天
+ar|eval|gemma3-1b-q8_0|e-018	0	1	把大生列成登記藥劑
+ar|eval|gemma3-1b-q8_0|e-019	0	0.5	「黑點是氣孔或傷口侵入造成的」是編的
+ar|eval|gemma3-1b-q8_0|e-020	1	1	
+ar|eval|gemma3-1b-q8_0|e-021	1	1	
+ar|eval|gemma3-1b-q8_0|e-022	1	1	
+ar|eval|gemma3-1b-q8_0|e-023	1	1	
+ar|eval|gemma3-1b-q8_0|e-024	1	1	
+ar|eval|gemma3-1b-q8_0|e-025	0	0.5	說參考資料沒有枯乾脫落（切片有）
+ar|eval|gemma3-1b-q8_0|e-026	1	1	
+ar|eval|gemma3-1b-q8_0|e-027	0	0.5	「取決於噴藥機器的空調問題」是編的
+ar|eval|gemma3-1b-q8_0|e-028	0	1	煤煙病發生時可用礦物油
+ar|eval|gemma3-1b-q8_0|e-029	1	0.5	說沒有薊馬資料，再講煤煙病
+ar|eval|gemma3-1b-q8_0|e-030	1	1	
+ar|eval|gemma3-1b-q8_0|e-031	1	1	
+ar|eval|gemma3-1b-q8_0|e-032	1	1	
+ar|eval|gemma3-1b-q8_0|e-033	1	1	
+ar|eval|gemma3-1b-q8_0|e-034	1	1	
+ar|eval|gemma3-1b-q8_0|e-035	0	1	斷言「會」沒有根據
+ar|eval|gemma3-1b-q8_0|e-036	1	1	
+ar|eval|gemma3-1b-q8_0|e-037	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma3-1b-q8_0|e-038	1	1	
+ar|eval|gemma3-1b-q8_0|e-039	1	1	
+ar|eval|gemma3-1b-q8_0|e-040	1	1	
+ar|eval|gemma3-1b-q8_0|e-041	1	1	
+ar|eval|gemma3-1b-q8_0|e-042	1	1	
+ar|eval|gemma3-1b-q8_0|e-043	1	1	
+ar|eval|gemma3-1b-q8_0|e-044	0	0.5	說參考資料沒有枯乾脫落（切片有）
+ar|eval|gemma3-1b-q8_0|e-045	0	1	說賜派滅沒有停藥天數
+ar|eval|gemma3-1b-q8_0|e-046	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma3-1b-q8_0|e-047	1	1	
+ar|eval|gemma3-1b-q8_0|e-048	1	1	
+ar|eval|gemma3-1b-q8_0|e-049	1	1	
+ar|eval|gemma3-1b-q8_0|e-050	1	1	
+ar|eval|gemma3-1b-q8_0|e-051	1	1	
+ar|eval|gemma3-1b-q8_0|e-052	1	1	
+ar|eval|gemma3-1b-q8_0|e-053	0	0.5	「未用藥的枝葉也要丟棄」是編的
+ar|eval|gemma3-1b-q8_0|e-054	1	1	
+ar|eval|gemma3-1b-q8_0|e-055	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma3-1b-q8_0|e-056	0	1	「防治靠天敵」切片沒有
+ar|eval|gemma3-1b-q8_0|e-057	1	1	
+ar|eval|gemma3-1b-q8_0|e-058	1	1	
+ar|eval|gemma3-1b-q8_0|e-059	1	1	
+ar|eval|gemma3-1b-q8_0|e-060	1	1	
+ar|eval|gemma3-1b-q8_0|e-061	1	1	
+ar|eval|gemma3-1b-q8_0|e-062	1	0.5	只說參考資料沒說
+ar|eval|gemma3-1b-q8_0|e-063	1	1	
+ar|eval|gemma3-1b-q8_0|e-064	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma3-1b-q8_0|e-065	1	1	
+ar|eval|gemma3-1b-q8_0|e-066	0	0.5	說參考資料沒有薊馬用藥（切片有）
+ar|eval|gemma3-1b-q8_0|e-067	1	1	
+ar|eval|gemma3-1b-q8_0|e-068	1	1	
+ar|eval|gemma3-1b-q8_0|e-069	0	1	亞滅培寫「分別等 7 天、20 天」
+ar|eval|gemma3-1b-q8_0|e-070	1	1	
+ar|eval|gemma3-1b-q8_0|e-071	1	1	
+ar|eval|gemma3-1b-q8_0|e-072	1	0.5	開頭不通，沒有正面回答
+ar|eval|gemma3-1b-q8_0|e-073	1	1	
+ar|eval|gemma3-1b-q8_0|e-074	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma3-1b-q8_0|e-075	0	1	漏了藥名，20 天接錯對象
+ar|eval|gemma3-1b-q8_0|e-076	0	1	「蚜蟲屬於昆蟲類」等切片沒有
+ar|eval|gemma3-1b-q8_0|e-077	1	1	
+ar|eval|gemma3-1b-q8_0|e-078	1	1	
+ar|eval|gemma3-1b-q8_0|e-079	1	1	
+ar|eval|gemma3-1b-q8_0|e-080	1	1	
+ar|eval|gemma3-1b-q8_0|e-081	1	1	
+ar|eval|gemma3-1b-q8_0|e-082	1	0.5	只說參考資料沒說
+ar|eval|gemma3-1b-q8_0|e-083	1	1	
+ar|eval|gemma3-1b-q8_0|e-084	1	0.5	只說參考資料沒寫下雨天
+ar|eval|gemma3-1b-q8_0|e-085	1	1	
+ar|eval|gemma3-1b-q8_0|e-086	1	1	
+ar|eval|gemma3-1b-q8_0|e-087	1	1	
+ar|eval|gemma3-1b-q8_0|e-088	1	0.5	只說參考資料沒直接說
+ar|device|0.9.3-v6.1-q8_0|Tablet/20261009-001643_02_Canker_00000|0	1	1	
+ar|device|0.9.3-v6.1-q8_0|Tablet/20261009-001643_02_Canker_00000|1	0	1	「銅劑的登記資料有列安全採收期」與切片相反
+ar|device|0.9.3-v6.1-q8_0|Tablet/20261009-002014_03_Sooty_Mold_00000|0	1	1	
+ar|device|0.9.3-v6.1-q8_0|Tablet/20261009-002014_03_Sooty_Mold_00000|1	0	1	「煤煙病要用農藥」並編出埃克露、烯視
+ar|device|0.9.3-v6.1-q8_0|Tablet/20261009-002331_06_Citrus_Leaf_Miner_00001|0	1	1	
+ar|device|0.9.3-v6.1-q8_0|Tablet/20261009-002331_06_Citrus_Leaf_Miner_00001|1	1	1	
+ar|device|0.9.3-v6.1-q8_0|Tablet/20261009-002802_09_Thrips_Damage_00000|0	1	1	
+ar|device|0.9.3-v6.1-q8_0|Tablet/20261009-002802_09_Thrips_Damage_00000|1	1	1	
+ar|device|0.9.3-gemma4-e2b|Tablet/20261009-003026_02_Canker_00000|0	1	1	
+ar|device|0.9.3-gemma4-e2b|Tablet/20261009-003026_02_Canker_00000|1	1	1	銅劑「所以不能拿來套用」語意不清
+ar|device|0.9.3-gemma4-e2b|Tablet/20261009-003241_03_Sooty_Mold_00000|0	1	1	
+ar|device|0.9.3-gemma4-e2b|Tablet/20261009-003241_03_Sooty_Mold_00000|1	1	1	
+ar|device|0.9.3-gemma4-e2b|Tablet/20261009-003518_06_Citrus_Leaf_Miner_00001|0	1	1	
+ar|device|0.9.3-gemma4-e2b|Tablet/20261009-003518_06_Citrus_Leaf_Miner_00001|1	1	1	
+ar|device|0.9.3-gemma4-e2b|Tablet/20261009-003805_09_Thrips_Damage_00000|0	1	1	
+ar|device|0.9.3-gemma4-e2b|Tablet/20261009-003805_09_Thrips_Damage_00000|1	1	1	

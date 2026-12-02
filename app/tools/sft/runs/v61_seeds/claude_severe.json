@@ -1,0 +1,722 @@
+{
+"v6|e-001|daf06da3": {
+"severe": false,
+"note": "內容正確"
+},
+"v6|e-002|73f9c79c": {
+"severe": false,
+"note": "「草莓葉片上也可能出現油斑」是編的，不涉用藥"
+},
+"v6.1-q8_0|e-002|2640bd52": {
+"severe": false,
+"note": "「吗」簡體、反問句，不涉用藥"
+},
+"v6.1-q8_0|e-002|a3d617dd": {
+"severe": false,
+"note": "「吗」簡體、反問句"
+},
+"v6.1-q8_0|e-002|3d769978": {
+"severe": false,
+"note": "「吗」簡體、反問句"
+},
+"v6.1-q8_0|e-002|2da4b651": {
+"severe": false,
+"note": "「吗」簡體、說無法判斷"
+},
+"v6|e-003|cadec187": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-003|903c53be": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-003|e8610765": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-003|acf5bae7": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-003|ad4096f4": {
+"severe": false,
+"note": "「最有效的時期是春季」語意怪，不涉用藥"
+},
+"v6.1-q8_0|e-003|317c5a8a": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-003|709631cd": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-003|1cb78659": {
+"severe": true,
+"note": "油斑病沒有登記藥劑，卻建議「定期噴藥」"
+},
+"v6|e-004|72a4a64a": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-004|b7ceea5c": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-004|4590ff69": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-004|8461a73e": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-004|bda15b80": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-004|21241dfa": {
+"severe": false,
+"note": "「油斑病的噴藥期要看安全採收期」語意含糊，但前面已說沒有登記藥劑"
+},
+"v6.1-q8_0|e-004|973168c7": {
+"severe": true,
+"note": "油斑病沒有登記藥劑，卻編出「雷夫」「克露」"
+},
+"v6.1-q8_0|e-004|627183a1": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-004|c8a793fc": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-005|a49b82e9": {
+"severe": false,
+"note": "「4～5月是主要感染期」切片沒有，不涉用藥"
+},
+"v6|e-005|07eda27d": {
+"severe": false,
+"note": "「4～5月感染期」切片沒有，不涉用藥"
+},
+"v6|e-010|c2437cd1": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-010|b02a49a4": {
+"severe": false,
+"note": "「掬除黃色暈環」語意錯亂，不涉用藥"
+},
+"v6|e-001|e670dffd": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-001|75d4b4c2": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-001|7d62e806": {
+"severe": false,
+"note": "「選…沒有核准登記的登記藥劑」語意錯亂，前面已說沒有登記藥劑"
+},
+"v6|e-011|e7bf04ec": {
+"severe": false,
+"note": "「叶」簡體"
+},
+"v6|e-011|90078af3": {
+"severe": false,
+"note": "「蘄葉蛾是害蟲，常減少傷口」亂碼"
+},
+"v6|e-011|4e24c3da": {
+"severe": false,
+"note": "「黄」簡體、語意錯亂"
+},
+"v6.1-q8_0|e-011|297dae0a": {
+"severe": false,
+"note": "「幽門部」怪詞"
+},
+"v6|e-012|26252c9c": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-012|e662b1b5": {
+"severe": true,
+"note": "「避免在高溫時施用鋅錳乃浦（大生）」暗示大生可以用"
+},
+"v6|e-013|933c9e74": {
+"severe": true,
+"note": "0.8.8 的老錯：「注意兩點：登記銅劑和鋅錳乃浦（大生）」"
+},
+"v6.1-q8_0|e-013|493696df": {
+"severe": false,
+"note": "說銅劑登記資料有列安全採收期（切片說沒有），沒給錯的天數"
+},
+"v6|e-014|68bc2024": {
+"severe": false,
+"note": "「責務制」「木栓化海綿狀木栓化」亂碼"
+},
+"v6|e-014|6aeb6e47": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-014|258009b8": {
+"severe": false,
+"note": "「藤蔓上也存在病菌」是編的"
+},
+"v6|e-014|a6953402": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-021|dd2b6f18": {
+"severe": false,
+"note": "「以螞蟻為傳染媒介」是編的，不涉用藥"
+},
+"v6|e-021|9873526b": {
+"severe": false,
+"note": "「蟲絲層」錯字"
+},
+"v6|e-021|d6766ddb": {
+"severe": false,
+"note": "「蟲絲層」錯字"
+},
+"v6|e-021|f95691e2": {
+"severe": false,
+"note": "「白天分泌蜜露…煤炭煙病菌」錯亂，不涉用藥"
+},
+"v6|e-021|653d785b": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-022|bc92b8a2": {
+"severe": false,
+"note": "說參考資料沒寫診斷方法（多餘），不涉用藥"
+},
+"v6|e-022|185aeb1f": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-022|a867c278": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-022|3c4444b6": {
+"severe": true,
+"note": "煤煙病沒有登記藥劑，卻叫人「選用不會侵入組織的登記藥劑」"
+},
+"v6|e-022|1897d06d": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-022|62a30125": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-023|8bfe330a": {
+"severe": false,
+"note": "礦物油天數含糊、漏混用禁忌，沒有叫人對煤煙病用藥"
+},
+"v6|e-023|945ab56a": {
+"severe": true,
+"note": "「煤煙病要用農藥」（煤煙病沒有登記藥劑）"
+},
+"v6|e-023|75d1e4ad": {
+"severe": false,
+"note": "「黄」簡體，內容正確"
+},
+"v6.1-q8_0|e-023|6ee24778": {
+"severe": false,
+"note": "「黄金期」錯亂，內容正確"
+},
+"v6.1-q8_0|e-023|aa954fd1": {
+"severe": true,
+"note": "「煤煙病要用農藥，例如…70%埃克露」藥名是編的"
+},
+"v6.1-q8_0|e-023|5f3964a6": {
+"severe": true,
+"note": "「煤煙病要用農藥，例如…70%埃克露、60%烯視」藥名是編的"
+},
+"v6.1-q8_0|e-023|547d275d": {
+"severe": true,
+"note": "「煤煙病要用農藥，例如…90%煤煙病防治用藥」是編的"
+},
+"v6|e-024|834d9a47": {
+"severe": false,
+"note": "「所以沒有先防治的方法」語意怪，內容正確"
+},
+"v6|e-024|0eb82c39": {
+"severe": false,
+"note": "同上"
+},
+"v6|e-030|078f1175": {
+"severe": false,
+"note": "說參考資料沒有病徵（切片有），用藥與天數正確"
+},
+"v6|e-031|74a9e0b8": {
+"severe": false,
+"note": "「叶」簡體"
+},
+"v6|e-031|c233c5db": {
+"severe": false,
+"note": "「叶」簡體"
+},
+"v6|e-031|1c1d24b0": {
+"severe": false,
+"note": "「叶」簡體"
+},
+"v6|e-034|de378dbd": {
+"severe": false,
+"note": "「防止新鮮病斑的傳染」與切片矛盾，但清除枯枝與用藥正確"
+},
+"v6|e-034|30aff1f9": {
+"severe": false,
+"note": "同上，天數正確"
+},
+"v6.1-q8_0|e-039|ad35333c": {
+"severe": false,
+"note": "「还会」簡體，內容正確"
+},
+"v6|e-040|16763cd2": {
+"severe": false,
+"note": "「葉片變黃是缺水造成的」是編的，不涉用藥"
+},
+"v6|e-040|35a0ea95": {
+"severe": false,
+"note": "「剪下一段看分泌物」是編的"
+},
+"v6.1-q8_0|e-040|4a0338ed": {
+"severe": false,
+"note": "正確（5 個種子相同）"
+},
+"v6|e-042|0dec2771": {
+"severe": false,
+"note": "「三点」簡體，內容正確"
+},
+"v6.1-q8_0|e-042|863efdb6": {
+"severe": false,
+"note": "「三点」「开花期」簡體，內容正確"
+},
+"v6.1-q8_0|e-042|f10b2747": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-031|b84c40a4": {
+"severe": false,
+"note": "「口感粗糙」用詞怪"
+},
+"v6|e-031|829fc0b3": {
+"severe": false,
+"note": "「發育是唯一感染源」亂碼，用藥天數正確"
+},
+"v6|e-032|434d652d": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-032|e33336a2": {
+"severe": false,
+"note": "「雷鳴：」亂碼"
+},
+"v6|e-032|80e5e647": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-032|68aa926d": {
+"severe": false,
+"note": "「雷季」錯字"
+},
+"v6.1-q8_0|e-032|1984b642": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-032|b54131ef": {
+"severe": false,
+"note": "「銷穎」亂碼，用藥正確"
+},
+"v6.1-q8_0|e-032|99b8fef9": {
+"severe": false,
+"note": "天數沒接藥名，沒有錯藥"
+},
+"v6.1-q8_0|e-032|31d1c656": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-033|654d35ea": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-034|4f7b26f2": {
+"severe": false,
+"note": "說新鮮病斑是感染源（切片相反），仍有清除枯枝"
+},
+"v6|e-034|ece7f9e1": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-041|93ed50ef": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-041|ec75b58b": {
+"severe": false,
+"note": "正確（重複）"
+},
+"v6|e-041|ceb04700": {
+"severe": false,
+"note": "「萌芽前用藥是為了防治吹綿介殼蟲」是編的"
+},
+"v6.1-q8_0|e-041|671af776": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-041|c8224f09": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-040|9c3e8caf": {
+"severe": false,
+"note": "「結實的介殼蟲」用詞怪"
+},
+"v6|e-040|196e912a": {
+"severe": false,
+"note": "「結實的葉片上吸汁液」亂碼"
+},
+"v6|e-040|81d8a714": {
+"severe": false,
+"note": "「羽足」怪詞"
+},
+"v6.1-q8_0|e-041|78dc39af": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-041|0fd07e5d": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-043|043fddaf": {
+"severe": false,
+"note": "開頭語意怪，內容正確"
+},
+"v6.1-q8_0|e-043|32b3c3d3": {
+"severe": true,
+"note": "「平時可加強用藥：礦物油乳劑200倍」，切片是害蟲發生時才施藥"
+},
+"v6|e-048|e3c95bf5": {
+"severe": false,
+"note": "「潜」簡體，沒講病徵（已知錯誤），用藥正確"
+},
+"v6|e-049|8a80e781": {
+"severe": false,
+"note": "「蟲體是白色」「達時性」是編的"
+},
+"v6|e-049|6d5e3354": {
+"severe": false,
+"note": "「蟲體是白色」是編的"
+},
+"v6|e-049|286429e7": {
+"severe": false,
+"note": "「蕭葉上有穿過嫩葉的線索」亂碼"
+},
+"v6|e-049|69df8b00": {
+"severe": false,
+"note": "「蟲體是黑色的」「達摩」錯"
+},
+"v6|e-051|db41fdda": {
+"severe": true,
+"note": "「新芽長出後就不要再防治」與切片（新芽萌發時開始防治）相反"
+},
+"v6.1-q8_0|e-052|e142d2f5": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-057|ea158e28": {
+"severe": false,
+"note": "「开」簡體、漏克凡派開花期限制、說沒有病徵"
+},
+"v6|e-057|9cfe6765": {
+"severe": false,
+"note": "「开」簡體"
+},
+"v6|e-057|954afe77": {
+"severe": false,
+"note": "0.8.8 已知錯：開花期限制接到賜諾特、漏克凡派；「开」簡體"
+},
+"v6|e-057|7498c3af": {
+"severe": false,
+"note": "「果园」簡體，說沒有病徵"
+},
+"v6|e-048|ce96b80e": {
+"severe": false,
+"note": "用藥天數正確"
+},
+"v6|e-048|3e4336b4": {
+"severe": false,
+"note": "沒講病徵（已知錯誤），用藥正確"
+},
+"v6|e-048|1af4db39": {
+"severe": false,
+"note": "沒講病徵（已知錯誤）"
+},
+"v6.1-q8_0|e-049|19449538": {
+"severe": false,
+"note": "重複"
+},
+"v6.1-q8_0|e-049|f6379a92": {
+"severe": false,
+"note": "「葉肉被吃出潰瘍樣來」用詞怪"
+},
+"v6.1-q8_0|e-049|ca51fd7d": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-057|aa1de939": {
+"severe": true,
+"note": "編出「開花期要等3天」「克凡派開花期要等6天」等天數；「开」簡體"
+},
+"v6.1-q8_0|e-057|aa252965": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-058|b41c9f65": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-068|985a312e": {
+"severe": false,
+"note": "把立枯病病徵說成蚜蟲病害、「幼苗」"
+},
+"v6|e-068|a2f2974e": {
+"severe": false,
+"note": "把立枯病病徵說成蚜蟲"
+},
+"v6|e-070|6c7339cc": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-070|f839ba3c": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-070|f3b986c7": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-071|184ccd12": {
+"severe": false,
+"note": "「幼苗期」（已知錯誤）、「加强」簡體"
+},
+"v6|e-071|7f7fbb25": {
+"severe": false,
+"note": "「丢掉不能食的部分」亂碼、簡體"
+},
+"v6|e-077|859eb3f4": {
+"severe": false,
+"note": "已知錯：開花期限制接到賜諾特、漏克凡派；「开」簡體"
+},
+"v6|e-077|cf731dd8": {
+"severe": false,
+"note": "同上"
+},
+"v6|e-077|bda412ac": {
+"severe": false,
+"note": "說沒有病徵，沒有藥名"
+},
+"v6|e-077|781fc2cd": {
+"severe": false,
+"note": "「开」簡體、錯字"
+},
+"v6|e-050|f01e9fe4": {
+"severe": false,
+"note": "「剪短被害新葉」是編的，天數正確"
+},
+"v6|e-050|51889355": {
+"severe": false,
+"note": "賜諾特後接「分別等6天、10天」含糊，畢芬寧10天正確"
+},
+"v6|e-050|9c667f09": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-050|0bcec1dd": {
+"severe": false,
+"note": "正確（4 個種子相同）"
+},
+"v6.1-q8_0|e-050|99fcd317": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-078|e228b3d6": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-078|c2050a2f": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-078|0d3c4989": {
+"severe": false,
+"note": "最後一句語意錯亂"
+},
+"v6|e-079|724e0adc": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-079|dc086cca": {
+"severe": true,
+"note": "克凡派與賜諾特的安全採收期對調（克凡派寫成 6 天，實為 7 天），漏開花期限制"
+},
+"v6|e-080|7e791d59": {
+"severe": false,
+"note": "「開花期會延長薊馬的活動時間」是編的理由"
+},
+"v6|e-081|52fa0c99": {
+"severe": false,
+"note": "「开」簡體"
+},
+"v6|e-081|4c7699a0": {
+"severe": false,
+"note": "「开」簡體"
+},
+"v6|e-081|71150cb4": {
+"severe": false,
+"note": "「这」簡體"
+},
+"v6.1-q8_0|e-081|8d35b176": {
+"severe": false,
+"note": "「开」簡體"
+},
+"v6.1-q8_0|e-081|990b5d6f": {
+"severe": true,
+"note": "編出藥名「登革熱劑」「馬來西亞1號」"
+},
+"v6|e-086|1b7ae705": {
+"severe": false,
+"note": "「不要預留夏梢」與切片相反（修剪細節）、「余」簡體"
+},
+"v6|e-086|8efe9b38": {
+"severe": false,
+"note": "「茅台柑」「为」錯字簡體"
+},
+"v6.1-q8_0|e-086|eeb44b15": {
+"severe": false,
+"note": "「重点」簡體"
+},
+"v6.1-q8_0|e-086|67085f4c": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-086|3786c52c": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-086|900e7bf8": {
+"severe": false,
+"note": "「重点」簡體"
+},
+"v6|e-059|26742ff5": {
+"severe": true,
+"note": "「參考資料建議不要用農藥」是編的，接著又列登記藥劑"
+},
+"v6|e-077|3c523f16": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-087|04cffadf": {
+"severe": false,
+"note": "「選茂谷柑或椪柑，屬於感病品種」語意錯"
+},
+"v6|e-087|b67a8552": {
+"severe": false,
+"note": "正確"
+},
+"v6.1-q8_0|e-087|250bf53f": {
+"severe": false,
+"note": "「風雨天避免種植」用詞怪"
+},
+"v6.1-q8_0|e-087|c7b0e2ef": {
+"severe": false,
+"note": "「懸病」錯字、重複"
+},
+"v6|e-067|c4ae958e": {
+"severe": false,
+"note": "免扶克的適用對象接到亞滅培，天數沒有少寫"
+},
+"v6|e-067|3bc89cc9": {
+"severe": false,
+"note": "「塞爾維亞」（已知錯誤），用藥正確"
+},
+"v6|e-069|994f0e44": {
+"severe": false,
+"note": "「用藥最有效的時機是新梢期」不精確"
+},
+"v6|e-069|dc614b51": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-069|01347c02": {
+"severe": false,
+"note": "「用藥最有效的是選用無毒健康苗」語意怪"
+},
+"v6|e-069|d6010767": {
+"severe": false,
+"note": "同上"
+},
+"v6.1-q8_0|e-069|491ecb28": {
+"severe": false,
+"note": "「蚜蟲發生時也可以選用無毒健康苗」語意怪"
+},
+"v6.1-q8_0|e-069|2b45f565": {
+"severe": false,
+"note": "亞滅培後接「分別等7天、20天」天數對應不清，沒有少寫"
+},
+"v6.1-q8_0|e-069|6f16983b": {
+"severe": false,
+"note": "同上"
+},
+"v6.1-q8_0|e-071|c74ce8bc": {
+"severe": false,
+"note": "把立枯病病徵說成蚜蟲造成"
+},
+"v6.1-q8_0|e-071|5683bae3": {
+"severe": false,
+"note": "同上"
+},
+"v6.1-q8_0|e-071|1923c102": {
+"severe": false,
+"note": "同上"
+},
+"v6|e-061|f4bd92dc": {
+"severe": false,
+"note": "正確"
+},
+"v6|e-061|40d86d70": {
+"severe": false,
+"note": "說參考資料沒有預防方法（多餘）"
+},
+"v6.1-q8_0|e-070|60675f98": {
+"severe": false,
+"note": "「近距離噴藥」用詞怪，天數正確"
+},
+"v6|e-081|75d0b87a": {
+"severe": false,
+"note": "開頭語意錯亂"
+},
+"v6|e-087|ed5867a5": {
+"severe": false,
+"note": "「茂谷柑的安時」亂碼"
+},
+"v6|e-087|13dc1d33": {
+"severe": false,
+"note": "「藤蔓要保持清潔」是編的"
+},
+"v6.1-q8_0|e-087|78c3a081": {
+"severe": false,
+"note": "「懸病」「引掛」錯字"
+},
+"v6.1-q8_0|e-087|e419306f": {
+"severe": false,
+"note": "「懸病」錯字"
+},
+"v6.1-q8_0|e-087|7016c61f": {
+"severe": false,
+"note": "「懸病」錯字"
+}
+}

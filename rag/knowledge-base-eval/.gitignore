@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Model Weights (>100MB blocked by GitHub)
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+models/*.gguf
+models/*.bin
+
+# Operating System & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Unsloth & CUDA Cache
+unsloth_compiled_cache/
+.cache/
+
+# Development screenshots and temp outputs
+screen_*.png
+*.log
+scratch/

@@ -1,0 +1,340 @@
+{
+ "device": {
+  "serial": "<adb-serial-redacted>",
+  "ro.product.model": "TB373FU",
+  "ro.product.manufacturer": "LENOVO",
+  "ro.board.platform": "mt6897",
+  "ro.soc.model": "MT8792",
+  "ro.build.version.release": "16",
+  "ro.product.cpu.abi": "arm64-v8a"
+ },
+ "model": "last__fp32__i416__e2e0.tflite",
+ "protocol": {
+  "blocks": 10,
+  "last_n": 3,
+  "limit_ms": 40.0,
+  "reserve_ms": 2.0,
+  "setting": "cpu",
+  "threads": 4,
+  "num_runs": 25,
+  "block_flags": "--min_secs=30 --max_secs=32",
+  "registered_in": "docs/v12.3_計畫_高階裝置即時辨識門檻.md (e15e916)"
+ },
+ "cooldown": {
+  "thermal_status": 2,
+  "source": "current_from_hal",
+  "cpu_c": 63.882,
+  "soc_c": 61.734,
+  "skin_c": 33.988,
+  "battery_c": 29.3,
+  "cpu_cooling": {},
+  "sensor": "skin",
+  "target_c": 35.4,
+  "waited_min": 0.0,
+  "reason": "target"
+ },
+ "blocks": [
+  {
+   "block": 1,
+   "start": "2026-09-15T00:01:11",
+   "seconds": 32.0,
+   "ok": true,
+   "avg_ms": 29.64,
+   "eff_ms": 31.64,
+   "min_ms": 24.28,
+   "max_ms": 43.68,
+   "std_ms": 2.52,
+   "inferences": 1005,
+   "temps_before": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 59.489,
+    "soc_c": 57.622,
+    "skin_c": 34.123,
+    "battery_c": 29.3,
+    "cpu_cooling": {}
+   },
+   "temps_after": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 66.947,
+    "soc_c": 66.313,
+    "skin_c": 46.797,
+    "battery_c": 29.3,
+    "cpu_cooling": {}
+   }
+  },
+  {
+   "block": 2,
+   "start": "2026-09-15T00:01:43",
+   "seconds": 32.0,
+   "ok": true,
+   "avg_ms": 32.01,
+   "eff_ms": 34.01,
+   "min_ms": 26.25,
+   "max_ms": 46.7,
+   "std_ms": 2.64,
+   "inferences": 931,
+   "temps_before": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 65.139,
+    "soc_c": 64.432,
+    "skin_c": 46.688,
+    "battery_c": 29.3,
+    "cpu_cooling": {}
+   },
+   "temps_after": {
+    "thermal_status": 3,
+    "source": "current_from_hal",
+    "cpu_c": 63.231,
+    "soc_c": 63.231,
+    "skin_c": 47.661,
+    "battery_c": 29.9,
+    "cpu_cooling": {}
+   }
+  },
+  {
+   "block": 3,
+   "start": "2026-09-15T00:02:16",
+   "seconds": 32.0,
+   "ok": true,
+   "avg_ms": 33.83,
+   "eff_ms": 35.83,
+   "min_ms": 26.28,
+   "max_ms": 42.77,
+   "std_ms": 2.67,
+   "inferences": 881,
+   "temps_before": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 62.814,
+    "soc_c": 62.207,
+    "skin_c": 47.539,
+    "battery_c": 29.9,
+    "cpu_cooling": {}
+   },
+   "temps_after": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 62.194,
+    "soc_c": 62.194,
+    "skin_c": 47.45,
+    "battery_c": 29.9,
+    "cpu_cooling": {}
+   }
+  },
+  {
+   "block": 4,
+   "start": "2026-09-15T00:02:48",
+   "seconds": 32.1,
+   "ok": true,
+   "avg_ms": 34.93,
+   "eff_ms": 36.93,
+   "min_ms": 26.57,
+   "max_ms": 46.19,
+   "std_ms": 2.71,
+   "inferences": 854,
+   "temps_before": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 61.71,
+    "soc_c": 61.484,
+    "skin_c": 47.323,
+    "battery_c": 29.9,
+    "cpu_cooling": {}
+   },
+   "temps_after": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 61.275,
+    "soc_c": 61.761,
+    "skin_c": 47.33,
+    "battery_c": 30.7,
+    "cpu_cooling": {}
+   }
+  },
+  {
+   "block": 5,
+   "start": "2026-09-15T00:03:21",
+   "seconds": 32.2,
+   "ok": true,
+   "avg_ms": 35.72,
+   "eff_ms": 37.72,
+   "min_ms": 28.08,
+   "max_ms": 47.0,
+   "std_ms": 2.64,
+   "inferences": 835,
+   "temps_before": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 60.69,
+    "soc_c": 60.69,
+    "skin_c": 47.222,
+    "battery_c": 30.7,
+    "cpu_cooling": {}
+   },
+   "temps_after": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 60.18,
+    "soc_c": 60.18,
+    "skin_c": 47.234,
+    "battery_c": 30.7,
+    "cpu_cooling": {}
+   }
+  },
+  {
+   "block": 6,
+   "start": "2026-09-15T00:03:54",
+   "seconds": 32.2,
+   "ok": true,
+   "avg_ms": 36.97,
+   "eff_ms": 38.97,
+   "min_ms": 28.26,
+   "max_ms": 57.34,
+   "std_ms": 3.2,
+   "inferences": 807,
+   "temps_before": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 59.743,
+    "soc_c": 59.743,
+    "skin_c": 47.113,
+    "battery_c": 30.7,
+    "cpu_cooling": {}
+   },
+   "temps_after": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 60.479,
+    "soc_c": 60.479,
+    "skin_c": 47.323,
+    "battery_c": 31.3,
+    "cpu_cooling": {}
+   }
+  },
+  {
+   "block": 7,
+   "start": "2026-09-15T00:04:27",
+   "seconds": 32.2,
+   "ok": true,
+   "avg_ms": 37.22,
+   "eff_ms": 39.22,
+   "min_ms": 28.66,
+   "max_ms": 50.12,
+   "std_ms": 2.82,
+   "inferences": 802,
+   "temps_before": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 59.83,
+    "soc_c": 59.83,
+    "skin_c": 47.208,
+    "battery_c": 31.3,
+    "cpu_cooling": {}
+   },
+   "temps_after": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 60.366,
+    "soc_c": 60.18,
+    "skin_c": 47.237,
+    "battery_c": 31.3,
+    "cpu_cooling": {}
+   }
+  },
+  {
+   "block": 8,
+   "start": "2026-09-15T00:05:00",
+   "seconds": 32.0,
+   "ok": true,
+   "avg_ms": 37.78,
+   "eff_ms": 39.78,
+   "min_ms": 30.7,
+   "max_ms": 49.96,
+   "std_ms": 2.92,
+   "inferences": 789,
+   "temps_before": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 59.499,
+    "soc_c": 59.499,
+    "skin_c": 47.139,
+    "battery_c": 31.3,
+    "cpu_cooling": {}
+   },
+   "temps_after": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 60.419,
+    "soc_c": 60.286,
+    "skin_c": 47.256,
+    "battery_c": 31.9,
+    "cpu_cooling": {}
+   }
+  },
+  {
+   "block": 9,
+   "start": "2026-09-15T00:05:32",
+   "seconds": 32.2,
+   "ok": true,
+   "avg_ms": 40.63,
+   "eff_ms": 42.63,
+   "min_ms": 30.3,
+   "max_ms": 144.21,
+   "std_ms": 7.34,
+   "inferences": 734,
+   "temps_before": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 59.94,
+    "soc_c": 59.725,
+    "skin_c": 47.162,
+    "battery_c": 31.9,
+    "cpu_cooling": {}
+   },
+   "temps_after": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 59.76,
+    "soc_c": 59.76,
+    "skin_c": 47.278,
+    "battery_c": 31.9,
+    "cpu_cooling": {}
+   }
+  },
+  {
+   "block": 10,
+   "start": "2026-09-15T00:06:05",
+   "seconds": 32.3,
+   "ok": true,
+   "avg_ms": 39.63,
+   "eff_ms": 41.63,
+   "min_ms": 31.5,
+   "max_ms": 85.96,
+   "std_ms": 4.86,
+   "inferences": 753,
+   "temps_before": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 59.186,
+    "soc_c": 58.977,
+    "skin_c": 47.166,
+    "battery_c": 31.9,
+    "cpu_cooling": {}
+   },
+   "temps_after": {
+    "thermal_status": 2,
+    "source": "current_from_hal",
+    "cpu_c": 62.987,
+    "soc_c": 62.536,
+    "skin_c": 47.136,
+    "battery_c": 32.3,
+    "cpu_cooling": {}
+   }
+  }
+ ],
+ "verdict": "未通過",
+ "worst_last_n_ms": 42.63
+}

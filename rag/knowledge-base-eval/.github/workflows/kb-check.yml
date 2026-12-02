@@ -1,0 +1,33 @@
+name: kb-check
+
+on:
+  pull_request:
+    paths:
+      - 'data/knowledge/**'
+      - 'scripts/validate_kb.py'
+      - '.github/workflows/kb-check.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/knowledge/**'
+      - 'scripts/validate_kb.py'
+      - '.github/workflows/kb-check.yml'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: 檢查知識庫、出處與登記用藥
+        run: python3 scripts/validate_kb.py
+
+      - name: 檢查 PR 的 commit 訊息有附來源
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/validate_kb.py --commits "${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}"
+
+      - name: 檢查 push 的 commit 訊息有附來源
+        if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
+        run: python3 scripts/validate_kb.py --commits "${{ github.event.before }}..${{ github.sha }}"
