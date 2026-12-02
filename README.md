@@ -54,7 +54,11 @@ The division of work is in section 13 of the final report.
 
 ## License
 
-[To be decided]
+- Source code: [MIT](LICENSE).
+- Documents and figures written by the team (`docs/`, `detection/docs/`, `detection/Benchmark/report/`): [CC BY 4.0](LICENSE-docs).
+- Detection model weights (`detection/weight/v13/`, `app/assets/models/`) were trained with Ultralytics YOLO and are provided under AGPL-3.0; the fine-tuned language model follows Qwen2.5-0.5B-Instruct's Apache 2.0; quoted excerpts in the knowledge base keep their sources' terms; the dataset is not included.
+
+Details and attribution: [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 ---
 
@@ -112,4 +116,8 @@ The division of work is in section 13 of the final report.
 
 ## 授權
 
-【待定】
+- 原始碼：[MIT](LICENSE)。
+- 團隊撰寫的文件與圖表（`docs/`、`detection/docs/`、`detection/Benchmark/report/`）：[CC BY 4.0](LICENSE-docs)。
+- 偵測模型權重（`detection/weight/v13/`、`app/assets/models/`）以 Ultralytics YOLO 訓練，採 AGPL-3.0；微調的語言模型依 Qwen2.5-0.5B-Instruct 的 Apache 2.0；知識庫中引用的原文摘錄依各來源規定；資料集不在本儲存庫。
+
+細節與標示方式見 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
